@@ -13,7 +13,8 @@ you when it starts.
 - **Settings:** calendars to hide, all-day and declined events, only meetings
   with a link or with other people, the reminder lead time, auto-join (the
   meeting you're in, never a tentative or unanswered invite), a full-screen
-  alert, how the title shows in the menu bar, and opening calls in their apps.
+  alert, how the title shows in the menu bar, opening calls in their apps, and
+  a mark in the menu bar as a meeting comes up and starts.
 - **Commands:** Join Next Meeting, Copy Next Meeting Link, Today's
   Meetings, Add Calendar Event ("Lunch with Sam tomorrow 1pm for 45m",
   "Offsite fri" for all day; it shows the event and lets you pick the
@@ -47,6 +48,15 @@ crowded afternoon coming.
 ### On your desktop too
 A widget keeps what's next in view without opening anything.
 <!-- preview: widget -->
+
+## What's new in 1.8.0
+
+- An optional mark in the menu bar as a meeting comes up and again as it
+  starts, for the moments meetings get missed. Turn it on in Settings → Mark
+  in the menu bar, pick any emoji or up to ten characters of text (a red
+  circle by default), and set when each shows. A click while it shows mutes
+  it for that meeting. Thanks to @mckh-bullish, whose Up Next Flash
+  (stackbar-plugins #96) this comes from.
 
 ## What's new in 1.7.0
 

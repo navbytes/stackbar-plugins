@@ -36,6 +36,36 @@ final class UpNextTests: XCTestCase {
         await supervisor.stop()
     }
 
+    func testTheMarkShowsWhenOnAndAClickMutesIt() async throws {
+        let now = Date()
+        let host = Host(self, system: SimulatedSystem(events: [
+            CalendarEvent(id: "soon", title: "Standup", start: now.addingTimeInterval(4 * 60), end: now.addingTimeInterval(30 * 60), calendar: "Work", participation: .accepted, attendees: 3),
+        ]))
+        let supervisor = try await host.start("UpNext")
+        let off = await supervisor.views[.menuBar]?.plainText ?? ""
+        XCTAssertFalse(off.contains("🔴"), "the mark is off until it's turned on: \(off)")
+        let plainClick = await supervisor.menuBarClick
+        XCTAssertNil(plainClick, "without a mark a click opens the panel")
+
+        await supervisor.press("toggle/flash-enabled", value: .bool(true))
+        // The starting mark from 5 minutes before overlaps the coming-up one from 10.
+        let pickers = await waitUntil(5) { await supervisor.views[.settings]?.plainText.contains("Starting") == true }
+        XCTAssertTrue(pickers, "the mark's settings show once it's on")
+        await supervisor.press("picker/flash-soon", value: .text("10 min before"))
+        await supervisor.press("picker/flash-now", value: .text("5 min before"))
+        let shown = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == true }
+        XCTAssertTrue(shown, "the mark shows four minutes before")
+
+        let click = try XCTUnwrap(await supervisor.menuBarClick, "a click mutes the mark while it shows")
+        await supervisor.press(click.action)
+        let muted = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == false }
+        let after = await supervisor.views[.menuBar]?.plainText ?? ""
+        XCTAssertTrue(muted, "muting the starting mark doesn't hand over to the coming-up one: \(after)")
+        let afterClick = await supervisor.menuBarClick
+        XCTAssertNil(afterClick, "once muted, a click opens the panel again")
+        await supervisor.stop()
+    }
+
     func testQuickAddAndSnooze() async throws {
         let now = Date()
         let system = SimulatedSystem(events: [
