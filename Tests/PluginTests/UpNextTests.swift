@@ -49,10 +49,13 @@ final class UpNextTests: XCTestCase {
 
         await supervisor.press("toggle/flash-enabled", value: .bool(true))
         // The starting mark from 5 minutes before overlaps the coming-up one from 10.
-        let pickers = await waitUntil(5) { await supervisor.views[.settings]?.plainText.contains("Starting") == true }
-        XCTAssertTrue(pickers, "the mark's settings show once it's on")
-        await supervisor.press("picker/flash-soon", value: .text("10 min before"))
-        await supervisor.press("picker/flash-now", value: .text("5 min before"))
+        let shownPickers = await waitUntil(5) { await supervisor.views[.settings]?.pickers.count ?? 0 >= 2 }
+        XCTAssertTrue(shownPickers, "the mark's settings show once it's on")
+        let pickers = await supervisor.views[.settings]?.pickers ?? []
+        let soon = try XCTUnwrap(pickers.first { $0.options.contains("Off") }, "the coming-up picker").action
+        let starting = try XCTUnwrap(pickers.first { $0.options.contains("As it starts") }, "the starting picker").action
+        await supervisor.press(soon, value: .text("10 min before"))
+        await supervisor.press(starting, value: .text("5 min before"))
         let shown = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == true }
         XCTAssertTrue(shown, "the mark shows four minutes before")
 
