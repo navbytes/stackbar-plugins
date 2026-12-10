@@ -56,7 +56,8 @@ final class UpNextTests: XCTestCase {
         let shown = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == true }
         XCTAssertTrue(shown, "the mark shows four minutes before")
 
-        let click = try XCTUnwrap(await supervisor.menuBarClick, "a click mutes the mark while it shows")
+        let shownClick = await supervisor.menuBarClick
+        let click = try XCTUnwrap(shownClick, "a click mutes the mark while it shows")
         await supervisor.press(click.action)
         let muted = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == false }
         let after = await supervisor.views[.menuBar]?.plainText ?? ""
