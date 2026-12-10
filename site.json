@@ -3075,6 +3075,12 @@
       "changes": [
         {
           "notes": [
+            "An optional mark in the menu bar as a meeting comes up and again as it starts, for the moments meetings get missed. Turn it on in Settings \u2192 Mark in the menu bar, pick any emoji or up to ten characters of text (a red circle by default), and set when each shows. A click while it shows mutes it for that meeting. Thanks to @mckh-bullish, whose Up Next Flash (stackbar-plugins #96) this comes from."
+          ],
+          "version": "1.8.0"
+        },
+        {
+          "notes": [
             "Join on time opens only the meeting you're in, in the Zoom or Teams app if you chose that, and never a tentative one.",
             "Joining from a reminder or alert counts, so auto-join won't open that call again, even after a restart.",
             "Add Calendar Event understands \"at 5 pm\", \"at 1\" (1 pm), \"at 12\", \"for 30 minutes\", \"for 3 days\" (an all-day event spanning them), \"10.30am\" and \"friday\" anywhere in the text. It shows the event before adding it, with a choice of calendar, and adds it once.",
@@ -3149,7 +3155,7 @@
         },
         {
           "label": "Settings",
-          "text": "calendars to hide, all-day and declined events, only meetings with a link or with other people, the reminder lead time, auto-join (the meeting you're in, never a tentative or unanswered invite), a full-screen alert, how the title shows in the menu bar, and opening calls in their apps."
+          "text": "calendars to hide, all-day and declined events, only meetings with a link or with other people, the reminder lead time, auto-join (the meeting you're in, never a tentative or unanswered invite), a full-screen alert, how the title shows in the menu bar, opening calls in their apps, and a mark in the menu bar as a meeting comes up and starts."
         },
         {
           "label": "Commands",
@@ -3168,7 +3174,7 @@
           "text": "Stackbar 0.27.0 or later."
         }
       ],
-      "version": "1.7.0"
+      "version": "1.8.0"
     }
   },
   "demos": {
@@ -5870,6 +5876,16 @@
         "panel": {
           "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.7.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.7.0/light/panel.png"
+        }
+      },
+      "1.8.0": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/panel.png"
         }
       }
     }
@@ -10312,6 +10328,29 @@
         {
           "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.7.0/dark/previews/widget/widget.png",
           "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.7.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "What's next, on your desktop"
+        }
+      ],
+      "1.8.0": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Your next meeting, one click from joining"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/previews/week/window.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/previews/week/window.png",
+          "name": "week",
+          "surface": "window",
+          "title": "The day and the week's meeting load"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "What's next, on your desktop"
