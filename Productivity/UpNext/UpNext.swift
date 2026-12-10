@@ -14,7 +14,7 @@ final class UpNext: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.up-next",
         name: "Up Next",
-        version: "1.7.0",
+        version: "1.8.0",
         summary: "Your next meeting in the menu bar, with a countdown and one-click join.",
         surfaces: [.menuBar, .panel, .window, .widget, .settings],
         triggers: [.launch, .every(.seconds(30)), .wake],
@@ -190,6 +190,18 @@ final class UpNext: StackbarPlugin {
     @Stored("hiddenEvents") var hiddenEvents: [String] = []
     /// The last calls joined, by event id, so a restart doesn't open one again.
     @Stored("joinedEvents") var joinedEvents: [String] = []
+    /// Whether the menu bar shows a mark as a meeting comes up and as it starts.
+    @Stored("flashEnabled") var flashEnabled = false
+    /// The coming-up mark shows this many minutes before a meeting (0: off).
+    @Stored("flashSoonMinutes") var flashSoonMinutes = 5.0
+    /// The starting mark shows from this many minutes before (0: as it starts).
+    @Stored("flashNowMinutes") var flashNowMinutes = 0.0
+    /// The mark: an emoji or short text of the user's choosing.
+    @Stored("flashIcon") var flashIcon = "🔴"
+    /// Meetings whose coming-up mark a click muted, by event id.
+    @Stored("flashMutedSoon") var flashMutedSoon: [String] = []
+    /// Meetings whose starting mark a click muted, by event id.
+    @Stored("flashMutedNow") var flashMutedNow: [String] = []
 
     var events: [CalendarEvent] = [] {
         didSet { eventsVersion += 1 }
@@ -238,6 +250,12 @@ final class UpNext: StackbarPlugin {
             if hiddenEvents.count > 100, !all.isEmpty {
                 let ids = Set(all.map(\.id))
                 hiddenEvents = hiddenEvents.filter(ids.contains)
+            }
+            // Muted marks for meetings that have left the week go the same way.
+            if max(flashMutedSoon.count, flashMutedNow.count) > 100, !all.isEmpty {
+                let ids = Set(all.map(\.id))
+                flashMutedSoon = flashMutedSoon.filter(ids.contains)
+                flashMutedNow = flashMutedNow.filter(ids.contains)
             }
             readProblem = nil
             loaded = true
@@ -854,6 +872,59 @@ final class UpNext: StackbarPlugin {
         return parts.joined(separator: " · ")
     }
 
+    // MARK: Flash marks
+
+    /// When the coming-up mark can show; 0 turns it off.
+    static let flashSoonChoices: [(title: String, minutes: Double)] = [
+        ("60 min before", 60), ("30 min before", 30), ("15 min before", 15), ("10 min before", 10),
+        ("5 min before", 5), ("1 min before", 1), ("Off", 0),
+    ]
+    /// When the starting mark can show; it lasts until two minutes in.
+    static let flashNowChoices: [(title: String, minutes: Double)] = [
+        ("5 min before", 5), ("1 min before", 1), ("As it starts", 0),
+    ]
+
+    /// Whether the coming-up mark shows for `event`: on, inside its window
+    /// and not muted.
+    func flashesSoon(_ event: CalendarEvent, now: Date) -> Bool {
+        let until = event.start.timeIntervalSince(now)
+        return flashEnabled && flashSoonMinutes > 0 && until > 0 && until <= flashSoonMinutes * 60 && !flashMutedSoon.contains(event.id)
+    }
+
+    /// Whether the starting mark shows for `event`: on, from its moment until
+    /// two minutes after the start, and not muted.
+    func flashesNow(_ event: CalendarEvent, now: Date) -> Bool {
+        let until = event.start.timeIntervalSince(now)
+        return flashEnabled && until <= flashNowMinutes * 60 && now < min(event.end, event.start.addingTimeInterval(2 * 60)) && !flashMutedNow.contains(event.id)
+    }
+
+    /// The mark, as text: the menu bar draws emoji and text as given but
+    /// strips colors and symbol effects.
+    var flashMark: String {
+        let trimmed = flashIcon.trimmingCharacters(in: .whitespaces)
+        return trimmed.isEmpty ? "🔴" : trimmed
+    }
+
+    /// Sets the mark from what was typed: trimmed, at most ten characters
+    /// (so an emoji is never cut in half), the red circle when empty.
+    func setFlashIcon(_ text: String) {
+        let trimmed = text.trimmingCharacters(in: .whitespaces)
+        flashIcon = trimmed.isEmpty ? "🔴" : String(trimmed.prefix(10))
+    }
+
+    /// Mutes the mark a click stopped. Muting the coming-up mark leaves the
+    /// starting one; muting the starting one mutes both, so a starting mark
+    /// set before the start doesn't hand over to the coming-up one.
+    func muteFlash(_ id: String, started: Bool) {
+        flashMutedSoon = flashMutedSoon.filter { $0 != id } + [id]
+        if started {
+            flashMutedNow = flashMutedNow.filter { $0 != id } + [id]
+            Stackbar.hud("Mark muted")
+        } else {
+            Stackbar.hud("Mark muted until the meeting starts")
+        }
+    }
+
     // MARK: Surfaces
 
     let theme = Theme.red
@@ -863,13 +934,34 @@ final class UpNext: StackbarPlugin {
             Label("", symbol: "calendar.badge.exclamationmark").role(.warning)
         } else if let event = focus(), menuBarHours == 0 || event.start.timeIntervalSinceNow <= menuBarHours * 3600 {
             let symbol = Self.meetingLink(for: event) != nil ? "video" : "calendar"
-            let until = event.start.timeIntervalSinceNow
-            if until > 0, until <= 10 * 60 {
+            let now = Date()
+            let until = event.start.timeIntervalSince(now)
+            if flashesNow(event, now: now) {
+                HStack(spacing: Space.xs) {
+                    Text(flashMark)
+                    Image(systemName: symbol)
+                    if showTitle { Text(shortTitle(event.title) + " ·") }
+                    Text(countdown(event, now: now))
+                }
+                .foreground(.role(.critical))
+            } else if flashesSoon(event, now: now) {
+                HStack(spacing: Space.xs) {
+                    Text(flashMark)
+                    Image(systemName: symbol)
+                    if showTitle { Text(shortTitle(event.title) + " ·") }
+                    if until <= 10 * 60 {
+                        TimerText(TimeRange(start: now, end: event.start))
+                    } else {
+                        Text(countdown(event, now: now))
+                    }
+                }
+                .foreground(.role(.warning))
+            } else if until > 0, until <= 10 * 60 {
                 // The host counts down, so it never says "in 1m" as the call starts.
                 HStack(spacing: Space.xs) {
                     Image(systemName: symbol)
                     if showTitle { Text(shortTitle(event.title) + " ·") }
-                    TimerText(TimeRange(start: Date(), end: event.start))
+                    TimerText(TimeRange(start: now, end: event.start))
                 }
                 .foreground(.role(.warning))
             } else {
@@ -878,6 +970,20 @@ final class UpNext: StackbarPlugin {
         } else {
             Label("", symbol: "calendar").role(.secondary)
         }
+    }
+
+    /// While a mark shows, a left click mutes it; otherwise the click opens
+    /// the panel as usual.
+    var menuBarClick: MenuBarAction? {
+        let now = Date()
+        guard let event = focus(now: now) else { return nil }
+        if flashesNow(event, now: now) {
+            return MenuBarAction("Mute the mark") { self.muteFlash(event.id, started: true) }
+        }
+        if flashesSoon(event, now: now) {
+            return MenuBarAction("Mute the mark") { self.muteFlash(event.id, started: false) }
+        }
+        return nil
     }
 
     var panel: ViewContent {
@@ -1244,6 +1350,19 @@ final class UpNext: StackbarPlugin {
                 if choice.length > 0 { self.titleLength = choice.length }
             }
             Slider(menuBarHours == 0 ? "Menu bar: any meeting today" : "Menu bar: meetings within \(Int(menuBarHours))h", value: menuBarHours, in: 0...8, step: 1, key: "menu-hours") { self.menuBarHours = $0 }
+        }
+        Section("Mark in the menu bar") {
+            Toggle("Show a mark as a meeting comes up and starts", isOn: flashEnabled, key: "flash-enabled") { self.flashEnabled = $0 }
+            if flashEnabled {
+                TextField("Mark: emoji or text", text: flashMark) { self.setFlashIcon($0) }
+                Picker("Coming up", options: Self.flashSoonChoices.map(\.title), selection: Self.flashSoonChoices.first { $0.minutes == flashSoonMinutes }?.title ?? "5 min before", key: "flash-soon") { title in
+                    self.flashSoonMinutes = Self.flashSoonChoices.first { $0.title == title }?.minutes ?? self.flashSoonMinutes
+                }
+                Picker("Starting", options: Self.flashNowChoices.map(\.title), selection: Self.flashNowChoices.first { $0.minutes == flashNowMinutes }?.title ?? "As it starts", key: "flash-now") { title in
+                    self.flashNowMinutes = Self.flashNowChoices.first { $0.title == title }?.minutes ?? self.flashNowMinutes
+                }
+                Text("A click on the menu bar while the mark shows mutes it for that meeting.").role(.secondary).typography(.caption)
+            }
         }
         Section("Which events") {
             Toggle("Show all-day events", isOn: showAllDay) { self.showAllDay = $0 }

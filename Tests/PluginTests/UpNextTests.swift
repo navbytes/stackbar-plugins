@@ -36,6 +36,40 @@ final class UpNextTests: XCTestCase {
         await supervisor.stop()
     }
 
+    func testTheMarkShowsWhenOnAndAClickMutesIt() async throws {
+        let now = Date()
+        let host = Host(self, system: SimulatedSystem(events: [
+            CalendarEvent(id: "soon", title: "Standup", start: now.addingTimeInterval(4 * 60), end: now.addingTimeInterval(30 * 60), calendar: "Work", participation: .accepted, attendees: 3),
+        ]))
+        let supervisor = try await host.start("UpNext")
+        let off = await supervisor.views[.menuBar]?.plainText ?? ""
+        XCTAssertFalse(off.contains("🔴"), "the mark is off until it's turned on: \(off)")
+        let plainClick = await supervisor.menuBarClick
+        XCTAssertNil(plainClick, "without a mark a click opens the panel")
+
+        await supervisor.press("toggle/flash-enabled", value: .bool(true))
+        // The starting mark from 5 minutes before overlaps the coming-up one from 10.
+        let shownPickers = await waitUntil(5) { await supervisor.views[.settings]?.pickers.contains { $0.options.contains("As it starts") } == true }
+        XCTAssertTrue(shownPickers, "the mark's settings show once it's on")
+        let pickers = await supervisor.views[.settings]?.pickers ?? []
+        let soon = try XCTUnwrap(pickers.first { $0.options.contains("Off") }, "the coming-up picker").action
+        let starting = try XCTUnwrap(pickers.first { $0.options.contains("As it starts") }, "the starting picker").action
+        await supervisor.press(soon, value: .text("10 min before"))
+        await supervisor.press(starting, value: .text("5 min before"))
+        let shown = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == true }
+        XCTAssertTrue(shown, "the mark shows four minutes before")
+
+        let shownClick = await supervisor.menuBarClick
+        let click = try XCTUnwrap(shownClick, "a click mutes the mark while it shows")
+        await supervisor.press(click.action)
+        let muted = await waitUntil(5) { await supervisor.views[.menuBar]?.plainText.contains("🔴") == false }
+        let after = await supervisor.views[.menuBar]?.plainText ?? ""
+        XCTAssertTrue(muted, "muting the starting mark doesn't hand over to the coming-up one: \(after)")
+        let afterClick = await supervisor.menuBarClick
+        XCTAssertNil(afterClick, "once muted, a click opens the panel again")
+        await supervisor.stop()
+    }
+
     func testQuickAddAndSnooze() async throws {
         let now = Date()
         let system = SimulatedSystem(events: [
