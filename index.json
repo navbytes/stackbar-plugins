@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-15T02:54:44Z",
+  "generated" : "2026-12-15T07:36:13Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -8951,5 +8951,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "xohjk0/jIwLJgZnWThzCzlPcNt7++IOuBjKquvkCniSoiDGTzLzUObZeCcdedxjX4aQ0WLfahZTKeg16EbzMDg=="
+  "signature" : "AL8zQZDtVOELRGTgPkNxtaKcD324KoDUU1E2pE8r0MG74v7FGB7C+klra9OlrddcDiOw+KNRnCAdQ4/EQyXcDw=="
 }
