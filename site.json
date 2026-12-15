@@ -833,6 +833,12 @@
       "changes": [
         {
           "notes": [
+            "Fixes ahead/behind counts parsed from `git for-each-ref` when brackets are present, and fixes folder-grant matching for repositories inside symlinked paths."
+          ],
+          "version": "1.4.1"
+        },
+        {
+          "notes": [
             "While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later)."
           ],
           "version": "1.4.0"
@@ -905,7 +911,7 @@
           "text": "`repo_status` lists each repository's state."
         }
       ],
-      "version": "1.4.0"
+      "version": "1.4.1"
     },
     "io.navbytes.stackbar.plugins.homebrew": {
       "changes": [
@@ -1417,6 +1423,12 @@
       "changes": [
         {
           "notes": [
+            "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small focuses on album art, title and Play/Pause; large shows large artwork, album info, scrubber and full transport controls."
+          ],
+          "version": "1.6.0"
+        },
+        {
+          "notes": [
             "Songs and streams whose titles contain line breaks or tabs now show up, instead of \"Nothing playing\".",
             "Play, Pause and Skip respond faster.",
             "With the player paused, it checks every 15 seconds instead of every 5. Any click still updates it right away.",
@@ -1479,7 +1491,7 @@
           "text": "`now_playing` describes the current track."
         }
       ],
-      "version": "1.5.0"
+      "version": "1.6.0"
     },
     "io.navbytes.stackbar.plugins.notes": {
       "changes": [
@@ -1587,6 +1599,12 @@
       "changes": [
         {
           "notes": [
+            "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the countdown dial, current tag and Start/Pause; large adds cycle progress, today's totals and the weekly focus chart."
+          ],
+          "version": "1.9.0"
+        },
+        {
+          "notes": [
             "Start a Focus Session and Take a Break take lengths like \"45 minutes\", \"45m\", \"1h\" or \"1 hour\", not only a bare number.",
             "Reset and Skip from the palette, a hotkey or a Shortcut now ask first once a session is a minute in: run it again within 30 seconds to confirm.",
             "A daily goal: pick 4 to 12 sessions in Settings, see \"3/8\" under the timer and a goal line on the week chart.",
@@ -1673,7 +1691,7 @@
           "text": "Stackbar 0.26.0 or later."
         }
       ],
-      "version": "1.8.0"
+      "version": "1.9.0"
     },
     "io.navbytes.stackbar.plugins.ports": {
       "changes": [
@@ -2035,6 +2053,13 @@
       "changes": [
         {
           "notes": [
+            "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the ring cluster and key numbers; large adds CPU history, pressure, network speed and top processes.",
+            "Lighter process polling on macOS (`ps -Ac`) and protection against overlapping reads when Top Processes opens during a scheduled refresh."
+          ],
+          "version": "1.11.0"
+        },
+        {
+          "notes": [
             "While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later)."
           ],
           "version": "1.10.0"
@@ -2144,7 +2169,7 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
-      "version": "1.10.0"
+      "version": "1.11.0"
     },
     "io.navbytes.stackbar.plugins.timers": {
       "changes": [
@@ -2564,6 +2589,12 @@
       "changes": [
         {
           "notes": [
+            "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows your featured city on a full-bleed sky background; large lists up to five cities with live clocks and working-hours bars."
+          ],
+          "version": "1.8.0"
+        },
+        {
+          "notes": [
             "The desktop widget's times keep up on their own. They used to show the time of the plugin's last refresh until macOS redrew the widget."
           ],
           "version": "1.7.1"
@@ -2642,10 +2673,16 @@
           "text": "`times` returns the time in every city."
         }
       ],
-      "version": "1.7.1"
+      "version": "1.8.0"
     },
     "io.navbytes.stackbar.pr-cockpit": {
       "changes": [
+        {
+          "notes": [
+            "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small highlights your review queue count and top pull request; large lists up to five open pull requests with CI and review status."
+          ],
+          "version": "1.21.0"
+        },
         {
           "notes": [
             "Search Pull Requests waits for a pause in typing through Stackbar's own debounce; the first search when the view opens is no longer delayed."
@@ -2835,7 +2872,7 @@
           "text": "`review_queue`, `my_pull_requests` and `my_issues`."
         }
       ],
-      "version": "1.20.1"
+      "version": "1.21.0"
     },
     "io.navbytes.stackbar.quicklinks": {
       "changes": [
@@ -3294,6 +3331,12 @@
         "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.8.0/light/demo/136e9e2e0dae/panel.png",
         "seconds": 4.0,
         "surface": "panel"
+      },
+      "1.9.0": {
+        "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/demo/136e9e2e0dae/panel.png",
+        "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/demo/136e9e2e0dae/panel.png",
+        "seconds": 4.0,
+        "surface": "panel"
       }
     },
     "io.navbytes.stackbar.plugins.system-commands": {
@@ -3360,6 +3403,12 @@
         "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.7.1/light/demo/6b74b0a73db2/panel.png",
         "seconds": 5.75,
         "surface": "panel"
+      },
+      "1.8.0": {
+        "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/demo/6b74b0a73db2/panel.png",
+        "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/demo/6b74b0a73db2/panel.png",
+        "seconds": 5.75,
+        "surface": "panel"
       }
     },
     "io.navbytes.stackbar.pr-cockpit": {
@@ -3384,6 +3433,12 @@
       "1.20.1": {
         "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/dark/demo/cbb7eda2f6be/panel.png",
         "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/light/demo/cbb7eda2f6be/panel.png",
+        "seconds": 5.0,
+        "surface": "panel"
+      },
+      "1.21.0": {
+        "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/demo/cbb7eda2f6be/panel.png",
+        "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/demo/cbb7eda2f6be/panel.png",
         "seconds": 5.0,
         "surface": "panel"
       }
@@ -4047,6 +4102,16 @@
           "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.0/dark/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.0/light/panel.png"
         }
+      },
+      "1.4.1": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/panel.png"
+        }
       }
     },
     "io.navbytes.stackbar.plugins.homebrew": {
@@ -4585,6 +4650,16 @@
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.5.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.5.0/light/panel.png"
         }
+      },
+      "1.6.0": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/light/panel.png"
+        }
       }
     },
     "io.navbytes.stackbar.plugins.notes": {
@@ -4720,6 +4795,16 @@
         "panel": {
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.8.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.8.0/light/panel.png"
+        }
+      },
+      "1.9.0": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/panel.png"
         }
       }
     },
@@ -4944,6 +5029,16 @@
         "panel": {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.10.0/dark/panel.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.10.0/light/panel.png"
+        }
+      },
+      "1.11.0": {
+        "menuBar": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/menuBar.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/panel.png"
         }
       },
       "1.2.0": {
@@ -5401,6 +5496,16 @@
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.7.1/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.7.1/light/panel.png"
         }
+      },
+      "1.8.0": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/panel.png"
+        }
       }
     },
     "io.navbytes.stackbar.pr-cockpit": {
@@ -5532,6 +5637,16 @@
         "panel": {
           "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/dark/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/light/panel.png"
+        }
+      },
+      "1.21.0": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/panel.png"
         }
       },
       "1.4.0": {
@@ -7196,6 +7311,36 @@
           "surface": "widget",
           "title": "Behind and unpushed at a glance"
         }
+      ],
+      "1.4.1": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/previews/hero/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Which repositories are behind, and one click to update them"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/previews/worktrees/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/previews/worktrees/panel.png",
+          "name": "worktrees",
+          "surface": "panel",
+          "title": "Every worktree under its repository, and the merged ones to clean up"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/previews/dashboard/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/previews/dashboard/window.png",
+          "name": "dashboard",
+          "surface": "window",
+          "title": "Repositories, worktrees and stale branches"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/previews/widget/widget.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Behind and unpushed at a glance"
+        }
       ]
     },
     "io.navbytes.stackbar.plugins.homebrew": {
@@ -7977,6 +8122,22 @@
           "surface": "widget",
           "title": "Now playing, on your desktop"
         }
+      ],
+      "1.6.0": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "What's playing, with controls a click away"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.music/1.6.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Now playing, on your desktop"
+        }
       ]
     },
     "io.navbytes.stackbar.plugins.notes": {
@@ -8232,6 +8393,29 @@
         {
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.8.0/dark/previews/widget/widget.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.8.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your focus timer on the desktop"
+        }
+      ],
+      "1.9.0": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Twenty-five focused minutes, counting down"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/previews/break/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/previews/break/panel.png",
+          "name": "break",
+          "surface": "panel",
+          "title": "A real break between sessions"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.pomodoro/1.9.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your focus timer on the desktop"
@@ -8629,6 +8813,36 @@
         {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.10.0/dark/previews/widget/widget.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.10.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your Mac's load on the desktop"
+        }
+      ],
+      "1.11.0": [
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/previews/hero/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "CPU, memory and disk at a glance"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/previews/memory/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/previews/memory/panel.png",
+          "name": "memory",
+          "surface": "panel",
+          "title": "Find what is eating your memory"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/previews/sensors/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/previews/sensors/panel.png",
+          "name": "sensors",
+          "surface": "panel",
+          "title": "Temperatures and fans, as the Mac reports them"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/previews/widget/widget.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your Mac's load on the desktop"
@@ -9353,6 +9567,36 @@
           "surface": "menuBar",
           "title": "In place of the macOS clock"
         }
+      ],
+      "1.8.0": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Every city you work with, and their working hours"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/previews/plan/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/previews/plan/panel.png",
+          "name": "plan",
+          "surface": "panel",
+          "title": "Slide to find a time that works everywhere"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your cities on the desktop"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/dark/previews/menu-bar/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.world-clock/1.8.0/light/previews/menu-bar/menuBar.png",
+          "name": "menu-bar",
+          "surface": "menuBar",
+          "title": "In place of the macOS clock"
+        }
       ]
     },
     "io.navbytes.stackbar.pr-cockpit": {
@@ -9832,6 +10076,43 @@
         {
           "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/dark/previews/widget/widget.png",
           "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.20.1/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your review queue on the desktop"
+        }
+      ],
+      "1.21.0": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/hero/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Every pull request waiting on you"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/mine/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/mine/panel.png",
+          "name": "mine",
+          "surface": "panel",
+          "title": "Your own PRs: checks, reviews and conflicts"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/checks/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/checks/panel.png",
+          "name": "checks",
+          "surface": "panel",
+          "title": "Why a check failed, and its preview deploy, without leaving the menu bar"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/dashboard/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/dashboard/window.png",
+          "name": "dashboard",
+          "surface": "window",
+          "title": "Both lists, what merged and how long reviews wait"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/widget/widget.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your review queue on the desktop"
