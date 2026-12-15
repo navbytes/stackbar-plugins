@@ -55,6 +55,11 @@ fans.
 A widget shows your Mac's load without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.11.0
+
+- Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the ring cluster and key numbers; large adds CPU history, pressure, network speed and top processes.
+- Lighter process polling on macOS (`ps -Ac`) and protection against overlapping reads when Top Processes opens during a scheduled refresh.
+
 ## What's new in 1.10.0
 
 - While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later).

@@ -14,7 +14,7 @@ final class Music: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.music",
         name: "Music",
-        version: "1.5.0",
+        version: "1.6.0",
         summary: "What's playing in Music or Spotify, with play, pause, skip and volume.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .every(.seconds(5)), .wake],
@@ -23,7 +23,7 @@ final class Music: StackbarPlugin {
         // Album art: Spotify names its own image URL; for Music the cover
         // is looked up in the iTunes catalog by artist and album.
         capabilities: [.run(commands: ["osascript"]), .network("itunes.apple.com", "*.mzstatic.com", "i.scdn.co")],
-        minimumStackbar: "0.22.0",
+        minimumStackbar: "0.42.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Music",
         accent: .pink,
         symbol: "music.note"
@@ -449,6 +449,57 @@ final class Music: StackbarPlugin {
             }
             if let track, track.playing, track.duration > 0 {
                 ProgressBar(timing: timing(track)).foreground(.onMedia)
+            }
+        }
+    }
+
+    func widget(_ size: WidgetSize) -> ViewContent {
+        switch size {
+        case .small:
+            Backdrop(imageURL: cover(track), theme: theme, height: 155, blur: 28) {
+                HStack(alignment: .center) {
+                    artwork(track, size: 50)
+                    Spacer()
+                    IconButton(track?.playing == true ? "pause.fill" : "play.fill", label: track?.playing == true ? "Pause" : "Play",
+                               prominence: .onMedia, size: 30, key: "widget-small-playpause") { try await self.tell("playpause") }
+                }
+                Spacer(minLength: 0)
+                VStack(spacing: 2) {
+                    if let track {
+                        Text(Self.clipped(track.name, 18)).typography(.headline)
+                        if !track.artist.isEmpty { Text(Self.clipped(track.artist, 20)).typography(.caption).opacity(0.85) }
+                    } else {
+                        Text("Nothing playing").typography(.headline)
+                    }
+                }
+                .frame(fillWidth: true, alignment: .leading)
+                if let track, track.playing, track.duration > 0 {
+                    ProgressBar(timing: timing(track)).foreground(.onMedia)
+                }
+            }
+        case .medium:
+            widget
+        case .large:
+            Backdrop(imageURL: cover(track), theme: theme, height: 345, blur: 36, alignment: .center) {
+                artwork(track, size: 132)
+                VStack(alignment: .center, spacing: Space.xxs) {
+                    if let track {
+                        liveMark(track)
+                        Text(Self.clipped(track.name, 36)).typography(Typography(size: 17, weight: .bold))
+                        if !track.artist.isEmpty { Text(Self.clipped(track.artist, 36)).typography(.body).opacity(0.9) }
+                        if !track.album.isEmpty { Text(Self.clipped(track.album, 38)).typography(.caption).opacity(0.75) }
+                    } else {
+                        Text("Nothing playing").typography(.title)
+                        Text("Start something in Music or Spotify, or press play.").typography(.caption).opacity(0.85)
+                    }
+                }
+                if let track, track.duration > 0 { scrubber(track) }
+                GlassBar(spacing: Space.m) {
+                    IconButton("backward.fill", label: "Previous", prominence: .onMedia, size: 34, key: "widget-large-prev") { try await self.tell("previous track") }
+                    IconButton(track?.playing == true ? "pause.fill" : "play.fill", label: track?.playing == true ? "Pause" : "Play",
+                               theme: theme, prominence: .filled, size: 42, key: "widget-large-playpause") { try await self.tell("playpause") }
+                    IconButton("forward.fill", label: "Next", prominence: .onMedia, size: 34, key: "widget-large-next") { try await self.tell("next track") }
+                }
             }
         }
     }

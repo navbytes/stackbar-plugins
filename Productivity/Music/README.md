@@ -18,6 +18,10 @@ pause; right-click for the panel with the track, Previous, Next and volume.
   Current Track, Skip Forward 15 Seconds and Skip Back 15 Seconds.
 - **Agent tool:** `now_playing` describes the current track.
 
+## What's new in 1.6.0
+
+- Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small focuses on album art, title and Play/Pause; large shows large artwork, album info, scrubber and full transport controls.
+
 ## What's new in 1.5.0
 
 - Songs and streams whose titles contain line breaks or tabs now show up, instead of "Nothing playing".

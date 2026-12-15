@@ -65,6 +65,10 @@ up the merged ones.
 A widget with what's behind and unpushed, and an Update button.
 <!-- preview: widget -->
 
+## What's new in 1.4.1
+
+- Fixes ahead/behind counts parsed from `git for-each-ref` when brackets are present, and fixes folder-grant matching for repositories inside symlinked paths.
+
 ## What's new in 1.4.0
 
 - While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later).

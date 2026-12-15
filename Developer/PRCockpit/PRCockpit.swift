@@ -25,12 +25,12 @@ final class PRCockpit: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.pr-cockpit",
         name: "PR Cockpit",
-        version: "1.20.1",
+        version: "1.21.0",
         summary: "Your pull requests, reviews and issues with CI and review state, and your repositories a keystroke away.",
         surfaces: [.menuBar, .panel, .window, .widget, .settings],
         triggers: [.launch, .every(.seconds(20)), .wake],
         capabilities: [.network("api.github.com"), .secret(name: "GITHUB_TOKEN"), .run(commands: ["gh"]), .userServer(secret: "GITHUB_ENTERPRISE_URL")],
-        minimumStackbar: "0.37.0",
+        minimumStackbar: "0.42.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/PRCockpit",
         accent: .violet,
         symbol: "arrow.triangle.pull"
@@ -2205,6 +2205,60 @@ final class PRCockpit: StackbarPlugin {
             }
         }
         .frame(fillWidth: true, fillHeight: true)
+    }
+
+    func widget(_ size: WidgetSize) -> ViewContent {
+        switch size {
+        case .small:
+            VStack(spacing: Space.xs) {
+                Text("TO REVIEW").typography(.overline).foreground(theme.textPaint)
+                Text("\(shownReview.count)").typography(Typography(size: 36, weight: .bold, design: .rounded, monospacedDigit: true))
+                HStack(spacing: Space.xs) {
+                    Text("\(shownMine.count) mine").role(.secondary).typography(.caption)
+                    if failingMine > 0 {
+                        Text("· \(failingMine) failing").role(.critical).typography(.caption)
+                    } else if shownMine.contains(where: \.readyToMerge) {
+                        Text("· \(shownMine.filter(\.readyToMerge).count) ready").role(.success).typography(.caption)
+                    }
+                }
+                Spacer(minLength: 0)
+                if let pr = shownReview.first ?? shownMine.first {
+                    Text(pr.title).typography(.caption)
+                } else {
+                    Text("All caught up").role(.secondary).typography(.caption)
+                }
+            }
+            .frame(fillWidth: true, fillHeight: true, alignment: .leading)
+        case .medium:
+            widget
+        case .large:
+            let featured = Array((shownReview + shownMine).prefix(5))
+            VStack(spacing: Space.s) {
+                HStack(spacing: Space.s) {
+                    StatTile("To review", value: "\(shownReview.count)", theme: theme, emphasized: !shownReview.isEmpty)
+                    StatTile("Mine", value: "\(shownMine.count)")
+                    if failingMine > 0 {
+                        StatTile("Failing", value: "\(failingMine)", theme: .critical, emphasized: true)
+                    } else {
+                        StatTile("Ready", value: "\(shownMine.filter(\.readyToMerge).count)", theme: .success, emphasized: shownMine.contains(where: \.readyToMerge))
+                    }
+                }
+                if featured.isEmpty {
+                    EmptyState("All caught up", symbol: "checkmark", message: "No open pull requests waiting.", theme: .success)
+                } else {
+                    VStack(spacing: Space.xs) {
+                        ForEach(featured) { pr in
+                            let repo = pr.repo.split(separator: "/").last.map(String.init) ?? pr.repo
+                            let badge: (String, Role) = pr.checksFailed ? ("Failing", .critical) : pr.readyToMerge ? ("Ready", .success) : pr.isDraft ? ("Draft", .secondary) : ("Review", .accent)
+                            Row(pr.title, subtitle: "\(repo)\(pr.author.map { " · \($0.login)" } ?? "") · \(Self.ago(pr.updatedAt))", symbol: "arrow.triangle.pull", key: "widget-pr-\(pr.url)")
+                                .badge(badge.0, role: badge.1)
+                                .action("Open in browser") { Stackbar.open(pr.url) }
+                        }
+                    }
+                }
+            }
+            .frame(fillWidth: true, fillHeight: true)
+        }
     }
 
     var tabs: [Tab] { showInbox ? Tab.allCases : [.review, .mine, .issues] }

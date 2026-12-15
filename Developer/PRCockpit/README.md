@@ -102,6 +102,10 @@ how long reviews have waited.
 A widget keeps the review queue in view.
 <!-- preview: widget -->
 
+## What's new in 1.21.0
+
+- Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small highlights your review queue count and top pull request; large lists up to five open pull requests with CI and review status.
+
 ## What's new in 1.20.1
 
 - Search Pull Requests waits for a pause in typing through Stackbar's own debounce; the first search when the view opens is no longer delayed.

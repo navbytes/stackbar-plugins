@@ -12,11 +12,11 @@ final class Pomodoro: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.pomodoro",
         name: "Pomodoro",
-        version: "1.8.0",
+        version: "1.9.0",
         summary: "A focus timer with presets, a progress ring, tags, long breaks and a week of focus in a chart.",
         surfaces: [.menuBar, .panel, .settings, .widget],
         triggers: [.launch, .every(.seconds(1)), .wake],
-        minimumStackbar: "0.26.0",
+        minimumStackbar: "0.42.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Pomodoro",
         accent: .red,
         symbol: "timer"
@@ -38,7 +38,9 @@ final class Pomodoro: StackbarPlugin {
         },
         PreviewScene("widget", "Your focus timer on the desktop", surface: .widget) { plugin in
             plugin.session = Session(mode: .focus, minutes: 25, tag: "Deep Work", started: Date().addingTimeInterval(-498), remaining: 25 * 60)
-            plugin.days = [plugin.dayKey: Day(sessions: 3, minutes: 75)]
+            plugin.days = sampleWeek(plugin)
+            plugin.cycle = 2
+            plugin.dailyGoal = 8
         },
     ]
 
@@ -241,6 +243,52 @@ final class Pomodoro: StackbarPlugin {
             .frame(fillWidth: true, alignment: .leading)
         }
         .frame(fillWidth: true, fillHeight: true)
+    }
+
+    func widget(_ size: WidgetSize) -> ViewContent {
+        let running = session?.started != nil
+        let buttonTitle = running ? "Pause" : session == nil ? "Start" : "Resume"
+        let buttonSymbol = running ? "pause.fill" : "play.fill"
+        switch size {
+        case .small:
+            VStack(alignment: .center, spacing: Space.xs) {
+                dial(size: 82, lineWidth: 7, timeSize: 18, showTag: false)
+                Text(currentTag).role(.secondary).typography(.caption)
+                Button(buttonTitle, symbol: buttonSymbol, key: "widget-small-toggle") { self.toggle() }
+            }
+            .frame(fillWidth: true, fillHeight: true)
+        case .medium:
+            widget
+        case .large:
+            VStack(spacing: Space.m) {
+                HStack(spacing: Space.l) {
+                    dial(size: 104, lineWidth: 8, timeSize: 22, showTag: false)
+                    VStack(spacing: Space.xxs) {
+                        Text(mode.rawValue.uppercased()).typography(.overline).foreground(theme.textPaint)
+                        Text(currentTag).typography(.title)
+                        cycleDots
+                        Button(buttonTitle, symbol: buttonSymbol, key: "widget-large-toggle") { self.toggle() }
+                    }
+                    .frame(fillWidth: true, alignment: .leading)
+                }
+                HStack(spacing: Space.s) {
+                    StatTile("Sessions", value: dailyGoal > 0 ? "\(today.sessions)/\(dailyGoal)" : "\(today.sessions)", symbol: "checkmark.circle.fill", theme: theme)
+                    StatTile("Focused", value: minutesText(today.minutes), symbol: "clock.fill", theme: theme)
+                }
+                let week = self.week
+                if week.contains(where: { $0.minutes > 0 }) {
+                    VStack(spacing: Space.xs) {
+                        HStack {
+                            Text("This week").role(.secondary).typography(.caption)
+                            Spacer()
+                            Text(minutesText(week.reduce(0) { $0 + $1.minutes })).role(.secondary).typography(.captionNumber)
+                        }
+                        Chart("Focused minutes", values: week.map { Double($0.minutes) }, kind: .bar, labels: week.map(\.label), unit: "m", goal: dailyGoal > 0 ? Double(dailyGoal * focusMinutes) : nil, highlight: week.count - 1)
+                    }
+                }
+            }
+            .frame(fillWidth: true, fillHeight: true)
+        }
     }
 
     var settings: ViewContent {

@@ -15,12 +15,12 @@ final class SystemMonitor: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.system-monitor",
         name: "System Monitor",
-        version: "1.10.0",
+        version: "1.11.0",
         summary: "CPU, memory, disk and network speed in the menu bar, the processes using the most, and alerts when one stays high.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .every(.seconds(10)), .wake],
         capabilities: [.run(commands: ["ps", "sysctl", "vm_stat", "netstat", "df", "kill"]), .sensors],
-        minimumStackbar: "0.35.0",
+        minimumStackbar: "0.42.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/SystemMonitor",
         accent: .green,
         symbol: "gauge.with.dots.needle.67percent"
@@ -198,6 +198,9 @@ final class SystemMonitor: StackbarPlugin {
     /// When the last read started: a palette view reads again only when this
     /// is more than five seconds old.
     var lastAttempt: Date?
+    /// Guards against overlapping `measure` calls between the 10-second timer
+    /// and a palette view's background refresh.
+    var measuring = false
 
     @Stored("menuBarShows") var menuBarShows = "CPU and memory"
     @Stored("sortBy") var sortBy = "CPU"
@@ -216,6 +219,9 @@ final class SystemMonitor: StackbarPlugin {
     /// says how old it is, rather than showing zeros. Only `refresh()` records
     /// (`recording`), so looking at Top Processes can't move the charts.
     func measure(recording: Bool) async {
+        guard !measuring else { return }
+        measuring = true
+        defer { measuring = false }
         let now = Date()
         lastAttempt = now
         var failed: [String] = []
@@ -227,7 +233,13 @@ final class SystemMonitor: StackbarPlugin {
             }
         }
 
-        let ps = try? await Stackbar.run("ps", ["-A", "-o", "pid=,%cpu=,rss=,comm="], timeout: .seconds(10))
+        // `-c` on macOS returns the executable name without walking full argument paths, cutting output ~3x.
+        #if os(macOS)
+        let psArgs = ["-Ac", "-o", "pid=,%cpu=,rss=,comm="]
+        #else
+        let psArgs = ["-A", "-o", "pid=,%cpu=,rss=,comm="]
+        #endif
+        let ps = try? await Stackbar.run("ps", psArgs, timeout: .seconds(10))
         let listed = ps.flatMap { $0.succeeded ? Self.parsePS($0.text, sortBy: sortBy) : nil }
         if listed != nil {
             lastGood["ps"] = now
@@ -763,6 +775,69 @@ final class SystemMonitor: StackbarPlugin {
             .frame(fillWidth: true, fillHeight: true)
         } else {
             Text("Measuring…").style(.caption)
+        }
+    }
+
+    func widget(_ size: WidgetSize) -> ViewContent {
+        switch size {
+        case .small:
+            if let sample {
+                VStack(alignment: .center, spacing: Space.s) {
+                    RingCluster(rings(sample), size: 80, lineWidth: 8, gap: 2)
+                    HStack(spacing: Space.s) {
+                        VStack(spacing: 0) {
+                            Text("CPU").role(.secondary).typography(.caption)
+                            Text(Self.percent(sample.cpu.map { $0 / 100 })).typography(.captionNumber)
+                        }
+                        VStack(spacing: 0) {
+                            Text("Mem").role(.secondary).typography(.caption)
+                            Text(Self.percent(sample.memoryFraction)).typography(.captionNumber)
+                        }
+                        if let disk {
+                            VStack(spacing: 0) {
+                                Text("Disk").role(.secondary).typography(.caption)
+                                Text(Self.percent(disk.fraction)).typography(.captionNumber)
+                            }
+                        }
+                    }
+                }
+                .frame(fillWidth: true, fillHeight: true)
+            } else {
+                Text("Measuring…").style(.caption)
+            }
+        case .medium:
+            widget
+        case .large:
+            if let sample {
+                VStack(spacing: Space.s) {
+                    HStack(spacing: Space.m) {
+                        RingCluster(rings(sample), size: 96, lineWidth: 9, gap: 2)
+                        VStack(spacing: Space.xs) {
+                            legend("CPU", value: Self.percent(sample.cpu.map { $0 / 100 }), detail: "", theme: tone(sample.cpu.map { $0 / 100 }))
+                            legend("Memory", value: Self.percent(sample.memoryFraction), detail: memoryDetail(sample), theme: tone(sample.memoryFraction, calm: .cyan))
+                            if let disk { legend("Disk", value: Self.percent(disk.fraction), detail: "\(Self.diskSize(disk.total - disk.used)) free", theme: tone(disk.fraction, calm: .violet)) }
+                        }
+                        .frame(fillWidth: true)
+                    }
+                    if cpuHistory.count >= 3 {
+                        Sparkline(cpuHistory.map(\.value), theme: tone(sample.cpu.map { $0 / 100 }), height: 28, label: "CPU over time")
+                    }
+                    HStack(spacing: Space.m) {
+                        if let pressure = sample.pressure { Text("Pressure \(pressure.name)").role(.secondary).typography(.caption) }
+                        if let network { Text("↓\(Self.speed(network.down))  ↑\(Self.speed(network.up))").role(.secondary).typography(.captionNumber) }
+                        Spacer(minLength: 0)
+                    }
+                    VStack(spacing: Space.xs) {
+                        ForEach(sample.processes.prefix(4)) { process in
+                            Row(process.command, subtitle: sortBy == "Memory" ? String(format: "%.1f%% CPU", process.cpu) : Self.memory(process.rss), symbol: "gearshape", key: "widget-proc-\(process.pid)")
+                                .badge(sortBy == "Memory" ? Self.memory(process.rss) : String(format: "%.1f%%", process.cpu), role: process.cpu > 80 ? .warning : .secondary)
+                        }
+                    }
+                }
+                .frame(fillWidth: true, fillHeight: true)
+            } else {
+                Text("Measuring…").style(.caption)
+            }
         }
     }
 
