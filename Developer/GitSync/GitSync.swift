@@ -18,7 +18,7 @@ final class GitSync: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.git-sync",
         name: "Git Sync",
-        version: "1.4.0",
+        version: "1.4.1",
         summary: "Which local repositories are behind or ahead of their remote, with the safe ones updated in one click.",
         surfaces: [.menuBar, .panel, .window, .widget, .settings],
         triggers: [.launch, .every(.seconds(60)), .wake],
@@ -316,7 +316,7 @@ final class GitSync: StackbarPlugin {
             var branch = Branch(name: name)
             if fields.count > 1, !fields[1].isEmpty { branch.upstream = fields[1] }
             if fields.count > 2 {
-                let track = fields[2]
+                let track = fields[2].trimmingCharacters(in: CharacterSet(charactersIn: "[] "))
                 if track.contains("gone") { branch.gone = true }
                 for part in track.split(separator: ",").map({ $0.trimmingCharacters(in: .whitespaces) }) {
                     if part.hasPrefix("ahead ") { branch.ahead = Int(part.dropFirst(6)) ?? 0 }
@@ -409,7 +409,15 @@ final class GitSync: StackbarPlugin {
 
     /// Is `path` inside a folder git may run in?
     func isGranted(_ path: String) -> Bool {
-        folders.contains { path == $0 || path.hasPrefix($0.hasSuffix("/") ? $0 : $0 + "/") }
+        let normalized = Self.canonicalPath(path)
+        return folders.contains { folder in
+            let root = Self.canonicalPath(folder)
+            return normalized == root || normalized.hasPrefix(root.hasSuffix("/") ? root : root + "/")
+        }
+    }
+
+    private static func canonicalPath(_ path: String) -> String {
+        URL(fileURLWithPath: path).standardizedFileURL.resolvingSymlinksInPath().path
     }
 
     /// Reads every repository's local state. Nothing here uses the network.

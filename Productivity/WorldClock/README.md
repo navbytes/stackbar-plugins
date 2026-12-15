@@ -39,6 +39,10 @@ Add `Tokyo` or `Asia/Tokyo`, and pick which city the menu bar shows.
 A widget keeps your cities on the desktop.
 <!-- preview: widget -->
 
+## What's new in 1.8.0
+
+- Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows your featured city on a full-bleed sky background; large lists up to five cities with live clocks and working-hours bars.
+
 ## What's new in 1.7.1
 
 - The desktop widget's times keep up on their own. They used to show the time of the plugin's last refresh until macOS redrew the widget.

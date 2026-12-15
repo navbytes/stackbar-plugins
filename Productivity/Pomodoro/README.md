@@ -30,6 +30,10 @@ and focused minutes sit under the timer, with the last seven days in a chart.
   and the last seven days, and your daily goal.
 - **Requires:** Stackbar 0.26.0 or later.
 
+## What's new in 1.9.0
+
+- Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the countdown dial, current tag and Start/Pause; large adds cycle progress, today's totals and the weekly focus chart.
+
 ## What's new in 1.8.0
 
 - Start a Focus Session and Take a Break take lengths like "45 minutes", "45m", "1h" or "1 hour", not only a bare number.
