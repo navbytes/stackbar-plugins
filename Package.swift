@@ -14,7 +14,7 @@ import PackageDescription
 /// and custom styling.
 /// Switch to `exact:` once tags are pushed, and raise it in its own pull
 /// request; a plugin may still set an older `minimumStackbar`.
-let stackbarRevision = "77e370ed99656b179769bc8d5773eeb54943e77d" // v0.42.2
+let stackbarRevision = "686a48033faf362df09e3226da2a8d02f251a28f" // v0.42.3
 
 /// Category folders. The folder name is the category the store shows.
 let categories = ["System", "Developer", "Network", "Monitoring", "Productivity"]
