@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-15T07:36:13Z",
+  "generated" : "2026-12-17T00:57:23Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -27,7 +27,7 @@
         "window",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.1"
     },
     {
@@ -53,7 +53,7 @@
         "window",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -81,7 +81,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -109,7 +109,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -137,7 +137,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -165,7 +165,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -193,7 +193,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -221,7 +221,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.1"
     },
     {
@@ -249,7 +249,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -277,7 +277,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.1"
     },
     {
@@ -305,7 +305,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.11.0"
     },
     {
@@ -333,7 +333,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.12.0"
     },
     {
@@ -361,7 +361,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.13.0"
     },
     {
@@ -389,7 +389,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.14.0"
     },
     {
@@ -417,7 +417,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.15.0"
     },
     {
@@ -445,7 +445,7 @@
         "settings"
       ],
       "symbol" : "doc.on.clipboard.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.16.0"
     },
     {
@@ -476,7 +476,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -507,7 +507,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -538,7 +538,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -569,7 +569,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -600,7 +600,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -631,7 +631,7 @@
         "settings"
       ],
       "symbol" : "command",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -658,7 +658,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -685,7 +685,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -712,7 +712,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -739,7 +739,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -766,7 +766,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -793,7 +793,7 @@
         "panel"
       ],
       "symbol" : "square.grid.3x3.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.2"
     },
     {
@@ -829,7 +829,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -869,7 +869,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -909,7 +909,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -938,7 +938,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -967,7 +967,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -996,7 +996,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -1025,7 +1025,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -1054,7 +1054,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -1083,7 +1083,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -1112,7 +1112,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -1141,7 +1141,7 @@
         "panel"
       ],
       "symbol" : "rectangle.stack.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -1166,7 +1166,7 @@
         "panel"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -1191,7 +1191,7 @@
         "panel"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -1217,7 +1217,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -1243,7 +1243,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -1269,7 +1269,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -1295,7 +1295,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -1321,7 +1321,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -1347,7 +1347,7 @@
         "settings"
       ],
       "symbol" : "equal.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -1373,7 +1373,7 @@
         "settings"
       ],
       "symbol" : "eyedropper",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -1399,7 +1399,7 @@
         "settings"
       ],
       "symbol" : "eyedropper",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -1425,7 +1425,7 @@
         "settings"
       ],
       "symbol" : "eyedropper",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -1451,7 +1451,7 @@
         "settings"
       ],
       "symbol" : "eyedropper",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -1476,7 +1476,7 @@
         "panel"
       ],
       "symbol" : "character.book.closed",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -1501,7 +1501,7 @@
         "panel"
       ],
       "symbol" : "character.book.closed",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -1526,7 +1526,7 @@
         "panel"
       ],
       "symbol" : "character.book.closed",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -1551,7 +1551,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -1577,7 +1577,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -1605,7 +1605,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -1633,7 +1633,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -1662,7 +1662,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -1691,7 +1691,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -1722,7 +1722,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -1753,7 +1753,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.1"
     },
     {
@@ -1784,7 +1784,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -1815,7 +1815,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -1846,7 +1846,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.0"
     },
     {
@@ -1877,7 +1877,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.1"
     },
     {
@@ -1908,7 +1908,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.11.0"
     },
     {
@@ -1939,7 +1939,7 @@
         "settings"
       ],
       "symbol" : "shippingbox.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.12.0"
     },
     {
@@ -1964,7 +1964,7 @@
         "panel"
       ],
       "symbol" : "face.smiling",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -1989,7 +1989,7 @@
         "panel"
       ],
       "symbol" : "face.smiling",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -2014,7 +2014,7 @@
         "panel"
       ],
       "symbol" : "face.smiling",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.1"
     },
     {
@@ -2040,7 +2040,7 @@
         "settings"
       ],
       "symbol" : "face.smiling",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -2067,7 +2067,7 @@
         "panel"
       ],
       "symbol" : "doc.text.magnifyingglass",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2094,7 +2094,7 @@
         "panel"
       ],
       "symbol" : "doc.text.magnifyingglass",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -2121,7 +2121,7 @@
         "panel"
       ],
       "symbol" : "doc.text.magnifyingglass",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.2"
     },
     {
@@ -2154,7 +2154,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2187,7 +2187,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -2220,7 +2220,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -2253,7 +2253,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -2286,7 +2286,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -2319,7 +2319,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -2352,7 +2352,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.branch",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -2378,7 +2378,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2403,7 +2403,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2429,7 +2429,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -2457,7 +2457,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -2485,7 +2485,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -2513,7 +2513,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -2541,7 +2541,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -2569,7 +2569,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -2597,7 +2597,7 @@
         "settings"
       ],
       "symbol" : "mug.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -2624,7 +2624,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2651,7 +2651,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -2680,7 +2680,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.2"
     },
     {
@@ -2709,7 +2709,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -2739,7 +2739,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -2771,7 +2771,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -2803,7 +2803,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -2835,7 +2835,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -2867,7 +2867,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -2899,7 +2899,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -2931,7 +2931,7 @@
         "settings"
       ],
       "symbol" : "ticket.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -2956,7 +2956,7 @@
         "panel"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -2981,7 +2981,7 @@
         "panel"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -3007,7 +3007,7 @@
         "settings"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -3033,7 +3033,7 @@
         "settings"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -3059,7 +3059,7 @@
         "settings"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -3085,7 +3085,7 @@
         "settings"
       ],
       "symbol" : "xmark.octagon.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -3112,7 +3112,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -3139,7 +3139,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -3168,7 +3168,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -3197,7 +3197,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -3227,7 +3227,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -3257,7 +3257,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -3287,7 +3287,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -3317,7 +3317,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -3347,7 +3347,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -3377,7 +3377,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -3407,7 +3407,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.1"
     },
     {
@@ -3437,7 +3437,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -3467,7 +3467,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.0"
     },
     {
@@ -3497,7 +3497,7 @@
         "settings"
       ],
       "symbol" : "circle.lefthalf.filled",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.1"
     },
     {
@@ -3526,7 +3526,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -3555,7 +3555,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -3586,7 +3586,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -3617,7 +3617,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -3648,7 +3648,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -3679,7 +3679,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -3710,7 +3710,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -3741,7 +3741,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -3772,7 +3772,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -3803,7 +3803,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -3834,7 +3834,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -3865,7 +3865,7 @@
         "settings"
       ],
       "symbol" : "sparkles",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.1"
     },
     {
@@ -3890,7 +3890,7 @@
         "panel"
       ],
       "symbol" : "filemenu.and.selection",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -3915,7 +3915,7 @@
         "panel"
       ],
       "symbol" : "filemenu.and.selection",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -3940,7 +3940,7 @@
         "panel"
       ],
       "symbol" : "filemenu.and.selection",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -3966,7 +3966,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -3994,7 +3994,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -4024,7 +4024,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -4054,7 +4054,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -4084,7 +4084,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -4114,7 +4114,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -4144,7 +4144,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -4174,7 +4174,7 @@
         "settings"
       ],
       "symbol" : "music.note",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -4201,7 +4201,7 @@
         "window"
       ],
       "symbol" : "note.text",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -4233,7 +4233,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -4265,7 +4265,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -4297,7 +4297,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -4329,7 +4329,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -4355,7 +4355,7 @@
         "settings",
         "widget"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -4381,7 +4381,7 @@
         "settings",
         "widget"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -4409,7 +4409,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -4437,7 +4437,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -4465,7 +4465,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -4493,7 +4493,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -4521,7 +4521,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -4549,7 +4549,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.1"
     },
     {
@@ -4577,7 +4577,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -4605,7 +4605,7 @@
         "widget"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -4629,7 +4629,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -4653,7 +4653,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -4679,7 +4679,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.2"
     },
     {
@@ -4705,7 +4705,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -4731,7 +4731,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -4757,7 +4757,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -4783,7 +4783,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.2"
     },
     {
@@ -4809,7 +4809,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -4835,7 +4835,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -4861,7 +4861,7 @@
         "settings"
       ],
       "symbol" : "point.3.connected.trianglepath.dotted",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -4890,7 +4890,7 @@
         "panel"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -4922,7 +4922,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -4954,7 +4954,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -4986,7 +4986,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -5018,7 +5018,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -5050,7 +5050,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -5082,7 +5082,7 @@
         "settings"
       ],
       "symbol" : "folder.badge.gearshape",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -5109,7 +5109,7 @@
         "panel"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -5136,7 +5136,7 @@
         "panel"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -5163,7 +5163,7 @@
         "panel"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -5190,7 +5190,7 @@
         "panel"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -5218,7 +5218,7 @@
         "settings"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -5246,7 +5246,7 @@
         "settings"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -5274,7 +5274,7 @@
         "settings"
       ],
       "symbol" : "terminal.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -5307,7 +5307,7 @@
         "settings"
       ],
       "symbol" : "number.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -5340,7 +5340,7 @@
         "settings"
       ],
       "symbol" : "number.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -5373,7 +5373,7 @@
         "settings"
       ],
       "symbol" : "number.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -5406,7 +5406,7 @@
         "settings"
       ],
       "symbol" : "number.square.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.1"
     },
     {
@@ -5431,7 +5431,7 @@
         "panel"
       ],
       "symbol" : "power.circle.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -5456,7 +5456,7 @@
         "panel"
       ],
       "symbol" : "power.circle.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -5481,7 +5481,7 @@
         "panel"
       ],
       "symbol" : "power.circle.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.2"
     },
     {
@@ -5506,7 +5506,7 @@
         "panel"
       ],
       "symbol" : "power.circle.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -5532,7 +5532,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -5558,7 +5558,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -5586,7 +5586,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -5614,7 +5614,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -5642,7 +5642,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -5670,7 +5670,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -5700,7 +5700,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -5730,7 +5730,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -5760,7 +5760,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -5790,7 +5790,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -5820,7 +5820,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -5850,7 +5850,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.0"
     },
     {
@@ -5880,7 +5880,7 @@
         "settings"
       ],
       "symbol" : "gauge.with.dots.needle.67percent",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.11.0"
     },
     {
@@ -5907,7 +5907,7 @@
         "settings"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -5934,7 +5934,7 @@
         "settings"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -5961,7 +5961,7 @@
         "settings"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -5988,7 +5988,7 @@
         "settings"
       ],
       "symbol" : "timer",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -6014,7 +6014,7 @@
         "settings",
         "widget"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6042,7 +6042,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -6070,7 +6070,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -6098,7 +6098,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.0.0"
     },
     {
@@ -6126,7 +6126,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.1.0"
     },
     {
@@ -6154,7 +6154,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.1.1"
     },
     {
@@ -6182,7 +6182,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.2.0"
     },
     {
@@ -6210,7 +6210,7 @@
         "widget"
       ],
       "symbol" : "checklist",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.3.0"
     },
     {
@@ -6240,7 +6240,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6270,7 +6270,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -6302,7 +6302,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -6334,7 +6334,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -6366,7 +6366,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -6400,7 +6400,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -6434,7 +6434,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -6468,7 +6468,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -6502,7 +6502,7 @@
         "settings"
       ],
       "symbol" : "character.bubble.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.1"
     },
     {
@@ -6528,7 +6528,7 @@
         "settings"
       ],
       "symbol" : "rectangle.split.2x1",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6553,7 +6553,7 @@
         "panel"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6578,7 +6578,7 @@
         "panel"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -6603,7 +6603,7 @@
         "panel"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -6630,7 +6630,7 @@
         "settings"
       ],
       "symbol" : "rectangle.3.group",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6657,7 +6657,7 @@
         "settings"
       ],
       "symbol" : "rectangle.3.group",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.0"
     },
     {
@@ -6684,7 +6684,7 @@
         "settings"
       ],
       "symbol" : "rectangle.3.group",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -6714,7 +6714,7 @@
         "settings"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.0.0"
     },
     {
@@ -6744,7 +6744,7 @@
         "settings"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.1.0"
     },
     {
@@ -6774,7 +6774,7 @@
         "settings"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.2.0"
     },
     {
@@ -6804,7 +6804,7 @@
         "settings"
       ],
       "symbol" : "macwindow.on.rectangle",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "2.4.0"
     },
     {
@@ -6830,7 +6830,7 @@
         "settings",
         "widget"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.0"
     },
     {
@@ -6856,7 +6856,7 @@
         "settings",
         "widget"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -6884,7 +6884,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -6912,7 +6912,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -6940,7 +6940,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -6968,7 +6968,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -6996,7 +6996,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -7024,7 +7024,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -7052,7 +7052,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.1"
     },
     {
@@ -7080,7 +7080,7 @@
         "widget"
       ],
       "symbol" : "globe",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -7109,7 +7109,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.1.1"
     },
     {
@@ -7138,7 +7138,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -7167,7 +7167,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -7196,7 +7196,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.2"
     },
     {
@@ -7227,7 +7227,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.3"
     },
     {
@@ -7258,7 +7258,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -7289,7 +7289,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -7320,7 +7320,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -7353,7 +7353,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     },
     {
@@ -7386,7 +7386,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.1"
     },
     {
@@ -7419,7 +7419,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.9.0"
     },
     {
@@ -7452,7 +7452,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.10.0"
     },
     {
@@ -7485,7 +7485,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.11.0"
     },
     {
@@ -7518,7 +7518,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.12.0"
     },
     {
@@ -7551,7 +7551,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.13.0"
     },
     {
@@ -7584,7 +7584,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.14.0"
     },
     {
@@ -7617,7 +7617,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.15.0"
     },
     {
@@ -7652,7 +7652,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.16.0"
     },
     {
@@ -7687,7 +7687,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.17.0"
     },
     {
@@ -7722,7 +7722,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.18.0"
     },
     {
@@ -7757,7 +7757,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.18.1"
     },
     {
@@ -7792,7 +7792,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.19.0"
     },
     {
@@ -7827,7 +7827,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.20.0"
     },
     {
@@ -7862,7 +7862,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.20.1"
     },
     {
@@ -7897,7 +7897,7 @@
         "settings"
       ],
       "symbol" : "arrow.triangle.pull",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.21.0"
     },
     {
@@ -7925,7 +7925,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -7955,7 +7955,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -7987,7 +7987,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -8019,7 +8019,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -8051,7 +8051,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -8083,7 +8083,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -8115,7 +8115,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -8147,7 +8147,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -8179,7 +8179,7 @@
         "settings"
       ],
       "symbol" : "link",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -8207,7 +8207,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -8235,7 +8235,7 @@
         "panel",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.0"
     },
     {
@@ -8265,7 +8265,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.2.1"
     },
     {
@@ -8295,7 +8295,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -8327,7 +8327,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -8359,7 +8359,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -8391,7 +8391,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -8423,7 +8423,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -8455,7 +8455,7 @@
         "settings"
       ],
       "symbol" : "text.insert",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -8481,7 +8481,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -8507,7 +8507,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -8535,7 +8535,7 @@
         "settings"
       ],
       "symbol" : "cup.and.saucer.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -8563,7 +8563,7 @@
         "settings"
       ],
       "symbol" : "cup.and.saucer.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -8591,7 +8591,7 @@
         "settings"
       ],
       "symbol" : "cup.and.saucer.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -8619,7 +8619,7 @@
         "settings"
       ],
       "symbol" : "cup.and.saucer.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.1"
     },
     {
@@ -8647,7 +8647,7 @@
         "settings"
       ],
       "symbol" : "cup.and.saucer.fill",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -8674,7 +8674,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.0.1"
     },
     {
@@ -8701,7 +8701,7 @@
         "widget",
         "settings"
       ],
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.0"
     },
     {
@@ -8730,7 +8730,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.3.1"
     },
     {
@@ -8759,7 +8759,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.0"
     },
     {
@@ -8788,7 +8788,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.4.1"
     },
     {
@@ -8817,7 +8817,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.5.0"
     },
     {
@@ -8848,7 +8848,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.0"
     },
     {
@@ -8879,7 +8879,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.6.1"
     },
     {
@@ -8910,7 +8910,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.7.0"
     },
     {
@@ -8941,7 +8941,7 @@
         "settings"
       ],
       "symbol" : "calendar",
-      "updated" : "2026-12-15",
+      "updated" : "2026-12-17",
       "version" : "1.8.0"
     }
   ],
@@ -8951,5 +8951,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "AL8zQZDtVOELRGTgPkNxtaKcD324KoDUU1E2pE8r0MG74v7FGB7C+klra9OlrddcDiOw+KNRnCAdQ4/EQyXcDw=="
+  "signature" : "oN6r2hPWdlskMfKumFVJPgDBEz4g/FqH5zjCu11+bbTivf5iP96htoue7RBq/xUvViFrAOiO8ReoDtPFGUBPAA=="
 }
