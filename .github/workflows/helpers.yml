@@ -2,11 +2,9 @@ name: Helpers
 
 # Builds prebuilt plugin helpers for the latest Stackbar releases, so a Mac
 # without Xcode or the Command Line Tools can run store plugins
-# (scripts/helpers.sh). Hourly, so a new Stackbar release gets helpers soon,
-# and after each publish, so a new plugin version does.
+# (scripts/helpers.sh). Dispatched by Stackbar's Release workflow, run after
+# each plugin Publish, or triggered manually from the Actions tab.
 on:
-  schedule:
-    - cron: "41 * * * *"
   workflow_run:
     workflows: [Publish]
     types: [completed]

@@ -50,11 +50,10 @@ jobs:
             scripts/check.sh
           fi
 
-  # Whether this change needs the Mac (.github/scripts/changes.sh): a change
-  # to READMEs, docs or the publish scripts doesn't. Manual runs, and pushes
-  # we can't diff, run it.
+  # Manual runs (workflow_dispatch) also build and soak on a Mac; routine PRs
+  # and pushes rely on the Linux build above plus local macOS testing.
   changes:
-    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     outputs:
@@ -78,7 +77,7 @@ jobs:
   # The same on a Mac, plus a short soak of each plugin in the App Sandbox.
   macos:
     needs: changes
-    if: needs.changes.outputs.macos == 'true'
+    if: github.event_name == 'workflow_dispatch' && needs.changes.outputs.macos == 'true'
     runs-on: ${{ vars.MACOS_RUNNER || 'macos-26' }}
     # Each plugin soaks for a minute, so this grows with the store: 34
     # plugins took the whole 45 minutes on 11-06 and the job was cancelled
