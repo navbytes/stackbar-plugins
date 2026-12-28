@@ -2053,6 +2053,13 @@
       "changes": [
         {
           "notes": [
+            "Reads total CPU usage directly from macOS kernel counters (`host_statistics`) instead of summing `ps` every 10 seconds, keeping the menu bar and charts responsive even under heavy load.",
+            "Polls the process list every 30 seconds in the background (with exponential backoff up to 2 minutes if `ps` stalls or times out) and caches disk usage for 60 seconds, while still refreshing immediately on wake, manual refresh or opening Top Processes."
+          ],
+          "version": "1.12.0"
+        },
+        {
+          "notes": [
             "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the ring cluster and key numbers; large adds CPU history, pressure, network speed and top processes.",
             "Lighter process polling on macOS (`ps -Ac`) and protection against overlapping reads when Top Processes opens during a scheduled refresh."
           ],
@@ -2169,7 +2176,7 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
-      "version": "1.11.0"
+      "version": "1.12.0"
     },
     "io.navbytes.stackbar.plugins.timers": {
       "changes": [
@@ -5039,6 +5046,16 @@
         "panel": {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/panel.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/panel.png"
+        }
+      },
+      "1.12.0": {
+        "menuBar": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/menuBar.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/panel.png"
         }
       },
       "1.2.0": {
@@ -8843,6 +8860,36 @@
         {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/dark/previews/widget/widget.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.11.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your Mac's load on the desktop"
+        }
+      ],
+      "1.12.0": [
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/previews/hero/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "CPU, memory and disk at a glance"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/previews/memory/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/previews/memory/panel.png",
+          "name": "memory",
+          "surface": "panel",
+          "title": "Find what is eating your memory"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/previews/sensors/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/previews/sensors/panel.png",
+          "name": "sensors",
+          "surface": "panel",
+          "title": "Temperatures and fans, as the Mac reports them"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/previews/widget/widget.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your Mac's load on the desktop"
