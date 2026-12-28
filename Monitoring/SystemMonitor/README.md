@@ -55,6 +55,11 @@ fans.
 A widget shows your Mac's load without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.12.0
+
+- Reads total CPU usage directly from macOS kernel counters (`host_statistics`) instead of summing `ps` every 10 seconds, keeping the menu bar and charts responsive even under heavy load.
+- Polls the process list every 30 seconds in the background (with exponential backoff up to 2 minutes if `ps` stalls or times out) and caches disk usage for 60 seconds, while still refreshing immediately on wake, manual refresh or opening Top Processes.
+
 ## What's new in 1.11.0
 
 - Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows the ring cluster and key numbers; large adds CPU history, pressure, network speed and top processes.
