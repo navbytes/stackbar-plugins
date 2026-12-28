@@ -15,7 +15,7 @@ final class SystemMonitor: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.system-monitor",
         name: "System Monitor",
-        version: "1.11.0",
+        version: "1.12.0",
         summary: "CPU, memory, disk and network speed in the menu bar, the processes using the most, and alerts when one stays high.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .every(.seconds(10)), .wake],
@@ -201,6 +201,11 @@ final class SystemMonitor: StackbarPlugin {
     /// Guards against overlapping `measure` calls between the 10-second timer
     /// and a palette view's background refresh.
     var measuring = false
+    /// Previous Mach CPU tick counters for delta CPU% on macOS without spawning `ps`.
+    var cpuTicks: (active: UInt64, total: UInt64)?
+    /// Background `ps` cadence & exponential backoff after timeouts or slow runs.
+    var psBackoffUntil: Date?
+    var psFailures = 0
 
     @Stored("menuBarShows") var menuBarShows = "CPU and memory"
     @Stored("sortBy") var sortBy = "CPU"
@@ -218,7 +223,7 @@ final class SystemMonitor: StackbarPlugin {
     /// Reads every source once. A read that fails keeps what was there and
     /// says how old it is, rather than showing zeros. Only `refresh()` records
     /// (`recording`), so looking at Top Processes can't move the charts.
-    func measure(recording: Bool) async {
+    func measure(recording: Bool, forceProcesses: Bool = false) async {
         guard !measuring else { return }
         measuring = true
         defer { measuring = false }
@@ -233,20 +238,37 @@ final class SystemMonitor: StackbarPlugin {
             }
         }
 
-        // `-c` on macOS returns the executable name without walking full argument paths, cutting output ~3x.
-        #if os(macOS)
-        let psArgs = ["-Ac", "-o", "pid=,%cpu=,rss=,comm="]
-        #else
-        let psArgs = ["-A", "-o", "pid=,%cpu=,rss=,comm="]
-        #endif
-        let ps = try? await Stackbar.run("ps", psArgs, timeout: .seconds(10))
-        let listed = ps.flatMap { $0.succeeded ? Self.parsePS($0.text, sortBy: sortBy) : nil }
-        if listed != nil {
-            lastGood["ps"] = now
-            problem = nil
-        } else {
-            failed.append("ps")
-            problem = ps?.succeeded == true ? "Couldn't read what ps reported. Stackbar will try again in 10 seconds." : "Couldn't run ps. Stackbar will try again in 10 seconds."
+        // Read total CPU% from Mach host_statistics on macOS (~0.01 ms, no subprocess).
+        let machCPU = readMachCPU()
+
+        // Run `ps` on launch, wake, manual refresh, Top Processes, or every 30s
+        // in the background (backing off up to 120s when `ps` times out or stalls).
+        let isUrgent = forceProcesses || sample == nil || Stackbar.refreshReason != .interval
+        let psDue = lastGood["ps"].map { now.timeIntervalSince($0) >= 30 } ?? true
+        let backedOff = psBackoffUntil.map { now < $0 } ?? false
+        var listed: [ProcessRow]?
+        if isUrgent || (psDue && !backedOff) {
+            #if os(macOS)
+            let psArgs = ["-Ac", "-o", "pid=,%cpu=,rss=,comm="]
+            #else
+            let psArgs = ["-A", "-o", "pid=,%cpu=,rss=,comm="]
+            #endif
+            let psStart = Date()
+            let ps = try? await Stackbar.run("ps", psArgs, timeout: .seconds(10))
+            let psElapsed = Date().timeIntervalSince(psStart)
+            listed = ps.flatMap { $0.succeeded ? Self.parsePS($0.text, sortBy: sortBy) : nil }
+            if listed != nil {
+                lastGood["ps"] = now
+                problem = nil
+                psFailures = 0
+                psBackoffUntil = psElapsed >= 2 ? now.addingTimeInterval(60) : nil
+            } else {
+                psFailures += 1
+                let wait = min(120.0, 30.0 * pow(2.0, Double(psFailures - 1)))
+                psBackoffUntil = now.addingTimeInterval(wait)
+                failed.append("ps")
+                problem = ps?.succeeded == true ? "Couldn't read what ps reported. Stackbar will try again shortly." : "Couldn't run ps. Stackbar will try again shortly."
+            }
         }
 
         // Memory as Activity Monitor counts it. Without it the last figure stays.
@@ -272,7 +294,10 @@ final class SystemMonitor: StackbarPlugin {
         if !networkRead { failed.append("netstat") }
 
         if let readings = try? await Stackbar.sensors() { sensors = readings; lastGood["sensors"] = now } else { failed.append("sensors") }
-        if let fresh = await Self.readDisk() { disk = fresh; lastGood["df"] = now } else { failed.append("df") }
+        let dfDue = disk == nil || Stackbar.refreshReason != .interval || (lastGood["df"].map { now.timeIntervalSince($0) >= 60 } ?? true)
+        if dfDue {
+            if let fresh = await Self.readDisk() { disk = fresh; lastGood["df"] = now } else { failed.append("df") }
+        }
 
         var next = sample ?? Sample()
         next.memoryUsed = used
@@ -282,18 +307,53 @@ final class SystemMonitor: StackbarPlugin {
         next.load = load
         if let listed {
             next.processes = listed
-            next.cpu = cores.map { min(100, max(0, listed.reduce(0) { $0 + $1.cpu } / max(1, $0))) }
         }
-        if listed != nil || sample != nil { sample = next }
+        let freshCPU: Double?
+        if let machCPU {
+            freshCPU = machCPU
+        } else if let listed {
+            freshCPU = cores.map { min(100, max(0, listed.reduce(0) { $0 + $1.cpu } / max(1, $0))) }
+        } else {
+            freshCPU = nil
+        }
+        if let freshCPU { next.cpu = freshCPU }
+        if listed != nil || freshCPU != nil || sample != nil { sample = next }
 
         if recording {
-            if listed != nil, let cpu = next.cpu { Self.append(cpu, at: now, to: &cpuHistory) }
+            if let cpu = freshCPU { Self.append(cpu, at: now, to: &cpuHistory) }
             if read != nil, let pressure { Self.append(Double(pressure.rawValue), at: now, to: &pressureHistory) }
         }
 
         stale = [:]
         for source in failed { stale[source] = lastGood[source] }
         checkAlerts(now: now)
+    }
+
+    /// Reads total system CPU% on macOS from Mach `HOST_CPU_LOAD_INFO` tick deltas.
+    func readMachCPU() -> Double? {
+        #if os(macOS)
+        var load = host_cpu_load_info_data_t()
+        var count = mach_msg_type_number_t(MemoryLayout<host_cpu_load_info_data_t>.stride / MemoryLayout<integer_t>.stride)
+        let kr = withUnsafeMutablePointer(to: &load) {
+            $0.withMemoryRebound(to: integer_t.self, capacity: Int(count)) {
+                host_statistics(mach_host_self(), HOST_CPU_LOAD_INFO, $0, &count)
+            }
+        }
+        guard kr == KERN_SUCCESS else { return nil }
+        let user = UInt64(load.cpu_ticks.0)
+        let system = UInt64(load.cpu_ticks.1)
+        let idle = UInt64(load.cpu_ticks.2)
+        let nice = UInt64(load.cpu_ticks.3)
+        let active = user + system + nice
+        let total = active + idle
+        defer { cpuTicks = (active, total) }
+        guard let previous = cpuTicks, total > previous.total, active >= previous.active else { return nil }
+        let dActive = Double(active - previous.active)
+        let dTotal = Double(total - previous.total)
+        return min(100, max(0, (dActive / dTotal) * 100))
+        #else
+        return nil
+        #endif
     }
 
     /// The bytes through Wi-Fi and Ethernet since the last reading, as speeds.
@@ -963,11 +1023,11 @@ final class SystemMonitor: StackbarPlugin {
                 // waiting: after it the view shows the last reading and
                 // redraws when the new one lands (stale-while-revalidate).
                 if self.sample == nil {
-                    await self.measure(recording: false)
+                    await self.measure(recording: false, forceProcesses: true)
                 } else if !self.remeasuring, Date().timeIntervalSince(self.lastAttempt ?? .distantPast) > 5 {
                     self.remeasuring = true
                     Task {
-                        await Stackbar.updating { await self.measure(recording: false) }
+                        await Stackbar.updating { await self.measure(recording: false, forceProcesses: true) }
                         self.remeasuring = false
                         Stackbar.redraw()
                     }
