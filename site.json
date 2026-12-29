@@ -2685,6 +2685,10 @@
     "io.navbytes.stackbar.pr-cockpit": {
       "changes": [
         {
+          "notes": [],
+          "version": "1.22.0"
+        },
+        {
           "notes": [
             "Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small highlights your review queue count and top pull request; large lists up to five open pull requests with CI and review status."
           ],
@@ -2879,7 +2883,7 @@
           "text": "`review_queue`, `my_pull_requests` and `my_issues`."
         }
       ],
-      "version": "1.21.0"
+      "version": "1.22.0"
     },
     "io.navbytes.stackbar.quicklinks": {
       "changes": [
@@ -3446,6 +3450,12 @@
       "1.21.0": {
         "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/demo/cbb7eda2f6be/panel.png",
         "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/demo/cbb7eda2f6be/panel.png",
+        "seconds": 5.0,
+        "surface": "panel"
+      },
+      "1.22.0": {
+        "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/demo/cbb7eda2f6be/panel.png",
+        "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/demo/cbb7eda2f6be/panel.png",
         "seconds": 5.0,
         "surface": "panel"
       }
@@ -5664,6 +5674,16 @@
         "panel": {
           "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/panel.png"
+        }
+      },
+      "1.22.0": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/panel.png"
         }
       },
       "1.4.0": {
@@ -10160,6 +10180,43 @@
         {
           "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/dark/previews/widget/widget.png",
           "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.21.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your review queue on the desktop"
+        }
+      ],
+      "1.22.0": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/previews/hero/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Every pull request waiting on you"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/previews/mine/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/previews/mine/panel.png",
+          "name": "mine",
+          "surface": "panel",
+          "title": "Your own PRs: checks, reviews and conflicts"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/previews/checks/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/previews/checks/panel.png",
+          "name": "checks",
+          "surface": "panel",
+          "title": "Why a check failed, and its preview deploy, without leaving the menu bar"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/previews/dashboard/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/previews/dashboard/window.png",
+          "name": "dashboard",
+          "surface": "window",
+          "title": "Both lists, what merged and how long reviews wait"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/dark/previews/widget/widget.png",
+          "light": "Developer/shots/io.navbytes.stackbar.pr-cockpit/1.22.0/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your review queue on the desktop"
