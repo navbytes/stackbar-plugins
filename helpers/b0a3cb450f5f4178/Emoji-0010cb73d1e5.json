@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.emoji",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "be44d88d4cc09a7c9c707ecd7db4e846f60da5e4a3eb777729b7da1a1f546c4c",
+  "signature" : "5JA0XVmgK18h8fgTBPKUoEVIs1Y72BqlFVbyk0qqJ1wEwEpxfHFvF7QId3jMdov36JWVsHqOzdNtbbVcNCh/Dg==",
+  "size" : 6538472,
+  "sourceDigest" : "0010cb73d1e51016b7757f206878f2e589ebe833f6f55f076e52ddc77071528f",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/Emoji-0010cb73d1e5",
+  "version" : "1.2.1"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.todo",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "e0cb40fb7c6879e7f7416b54b58bd369b094fb04ee1abfa14003ce7ba928337a",
+  "signature" : "uDIRa4iosKtDArB+Zau2QPhYG6PQhwB8XaURcte4LCAolOVllEd1PWZg6q4PFfjtCtifdnntAKlTEr8YFn+6BQ==",
+  "size" : 6964616,
+  "sourceDigest" : "2333b8fe7ec611b735fb95d27ad3d47d78e39ca778a8d2b306f56cbacd508b70",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/Todo-2333b8fe7ec6",
+  "version" : "2.3.1"
+}

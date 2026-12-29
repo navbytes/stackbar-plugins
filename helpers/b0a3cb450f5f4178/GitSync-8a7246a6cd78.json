@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.git-sync",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "85e145be6622450b3fc9f0f31ae73fbc57c09299704fa7e66e17fd0a9122f44b",
+  "signature" : "3At3gvJy8uiJk3hsmrfBdhFAfRcvo4p+ycOI5qvnbc9JyQu7xZzhOAPQgKRNkUhUbmLO/BjygPU7pM6fqjxMCw==",
+  "size" : 7122360,
+  "sourceDigest" : "8a7246a6cd784ff01d4e59dba8f380dcf275114ed78dd59863c721e0a203f433",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/GitSync-8a7246a6cd78",
+  "version" : "1.4.2"
+}
