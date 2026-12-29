@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.dictionary",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "e61481b8288fdff5e381ffc66cb68731e9e43c68117126d3bdc508b0071b854a",
+  "signature" : "ONvV2DqaFm2AR+M/mnxgKq9vH4W7OePYQCqiSAWB7RIJfB+7NobaI+5cYALdORnhj9qXn0PPofbShizYA1j1BQ==",
+  "size" : 6420280,
+  "sourceDigest" : "b3a69e810988f79a3608d0323b5f4672f0d1fc88d634e1d1896091a4cf895e20",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Dictionary-b3a69e810988",
+  "version" : "1.2.0"
+}

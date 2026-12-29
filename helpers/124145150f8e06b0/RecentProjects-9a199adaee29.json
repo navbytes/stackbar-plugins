@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.recent-projects",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "ca6cbc8bddabafb7b7c7ba867598bbb41ecc88f696ec46083819376c57b44a78",
+  "signature" : "vZcFsjVnAgCDAeVzuV6l3ZclhJzRjRPtUlhZI2fbsmMc3Vycv70XqAgWbRWtOSEUcoSdBcOaQ+NGnZ8TLKyvCw==",
+  "size" : 6573936,
+  "sourceDigest" : "9a199adaee29c498dbe757b5c9db09071618793738d244f8ad145ee475348bd2",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/RecentProjects-9a199adaee29",
+  "version" : "1.6.0"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.docker",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "359bb727d802d23b40f05825b05a1f39b61b85b995cecc427c549adf78f295ea",
+  "signature" : "Zw62n0Qsf6xleoQr4EWK5uhXRVtEk/J+AEUj+GuU5R8eV9Y9Bhy1a05a/lS0qxvPhrnJJWBZc534q5mBiBtBBg==",
+  "size" : 6727768,
+  "sourceDigest" : "b5d4df720a910b7b7fb942491310ecf32bd66ca41f791b5648ccabea49369d22",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Docker-b5d4df720a91",
+  "version" : "1.12.0"
+}

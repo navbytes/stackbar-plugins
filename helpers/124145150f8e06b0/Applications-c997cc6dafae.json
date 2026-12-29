@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.applications",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "d34fb0eeaf25597f49de884a905ece69fdb8070429a6431a48c86c839e7d7d3b",
+  "signature" : "hnZDX5RqswVGdl9EtIhrenwqNjnLqhgakUzn/JLl8kF7UuAzsCaxAg3JPCEL9ncHSp3Qo4TTlNma+NEir+NTDg==",
+  "size" : 6445216,
+  "sourceDigest" : "c997cc6dafaedab68670368791fb195bbae6c87090ffb492757d1e59d6c3293b",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Applications-c997cc6dafae",
+  "version" : "1.2.2"
+}

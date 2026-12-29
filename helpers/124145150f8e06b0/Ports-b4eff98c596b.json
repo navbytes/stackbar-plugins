@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.ports",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "8a90daa538fcbce193d3701fe887dd0275d1a97e908ab6d580f4059850df4930",
+  "signature" : "pIHyHtOKLX75wvahBoKrSYVVUIt/8d5Ek6NctJfDNkrhf5Ru+jTUc2b/UhjCtMenQeizvuGpVRwM5UsMrIzUBg==",
+  "size" : 6496424,
+  "sourceDigest" : "b4eff98c596bb3a4bfb7b58d1c4b8a88a559168fcaf60eacdbcb09371df2e1f8",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Ports-b4eff98c596b",
+  "version" : "1.7.0"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.window-switcher",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "fc874af34c7d53707f63d5aed9497b99a27e71dcafe7c5af587dbcb6cd7f1e4f",
+  "signature" : "Rau4i0iglNNH9w1F9TgqLmKCFr/9NyKqrPZ8LIYdEyuyjoF6LgN+oWN9ppsPiKU+4wDOdvQLxDdst1jH/0k5Ag==",
+  "size" : 6436848,
+  "sourceDigest" : "805311199378466a08704b850e7fe5690415c723bf883cbfd9129de076644c60",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/WindowSwitcher-805311199378",
+  "version" : "1.1.0"
+}

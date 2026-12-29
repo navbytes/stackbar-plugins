@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.calculator",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "8ebc500494fb8bfdc7725cbca4c1804b0beb299ca8c9cab492177384411e7f41",
+  "signature" : "lWEwmuXiDseaerFd36WjE+Gf3GoYzyYva8AxdNjal01tvzvKb7ablFe415hyJVh11jWthkpag21A2Ows1fqEAg==",
+  "size" : 6587208,
+  "sourceDigest" : "37525ee04dbd5fde7eb07c6e2890bed0fbea8e9fe3327faefaf6920de28e74a3",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Calculator-37525ee04dbd",
+  "version" : "1.7.0"
+}

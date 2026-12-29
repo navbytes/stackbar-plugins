@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.workspaces",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "055f28a0c4526cfd4d35305d78241a0ecc28afdb71f4df20a795ae145c95b83f",
+  "signature" : "0hmKIxABs2OzUITPliJji0VvjieMUUtcWF4RcOmbAaYfZouvEPhRzuI0y/QIpjTTv34R9swpLUUb+r4JxQ9BCA==",
+  "size" : 6622712,
+  "sourceDigest" : "df966072cb6bdb82bb531e050206e0b7942db078486ec7625bcd55fbc16b2e1d",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Windows-df966072cb6b",
+  "version" : "2.4.0"
+}
