@@ -3,11 +3,12 @@
 The curated plugin store for [Stackbar](https://github.com/navbytes/stackbar),
 the native macOS menu-bar host for live plugins written in Swift.
 
-Every plugin here is one Swift file. It is reviewed, builds against a released
-StackbarKit, renders every surface it declares in CI, and is signed by
-navbytes before it is published. Stackbar builds each plugin on your Mac,
-runs it in its own sandboxed process, and asks before it may use anything its
-manifest declares.
+Every plugin here is pure Swift (either a single `.swift` file or a multi-file
+folder plugin with `Plugin.swift` and optional `Resources/`). It is reviewed,
+builds against a released StackbarKit, renders every surface it declares in CI,
+and is signed by navbytes before it is published. Stackbar builds each plugin
+on your Mac, runs it in its own sandboxed process, and asks before it may use
+anything its manifest declares.
 
 ## Install
 
@@ -79,9 +80,10 @@ carries signed bundles for offline first-run install.
 
 ## How it works
 
-- `Package.swift` makes each `<Category>/<Name>/<Name>.swift` an executable
-  target against StackbarKit at the pinned Stackbar tag, so `swift build`
-  checks every plugin.
+- `Package.swift` makes each plugin folder (`<Category>/<Name>/`, holding
+  either `<Name>.swift` or `Plugin.swift` plus additional `.swift` files and
+  optional `Resources/`) an executable target against StackbarKit at the pinned
+  Stackbar revision, so `swift build` checks every plugin.
 - Pull requests run `scripts/check.sh` on Linux and macOS: build, house rules,
   a render of every surface, and on macOS a short soak in the App Sandbox. The
   job summary lists what each plugin asks for.
