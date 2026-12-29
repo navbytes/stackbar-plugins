@@ -58,6 +58,7 @@ final class BrowserTabsTests: XCTestCase {
         let script = bin.appendingPathComponent("osascript")
         try """
         #!/bin/sh
+        PATH=/usr/bin:/bin
         echo read >> '\(log.path)'
         n=$(wc -l < '\(log.path)' | tr -d ' ')
         sleep \(delay)
