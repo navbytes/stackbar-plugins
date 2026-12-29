@@ -341,6 +341,19 @@
     },
     {
       "arch": "arm64",
+      "id": "io.navbytes.stackbar.pr-cockpit",
+      "protocol": 31,
+      "publicKey": "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+      "sha256": "09334bcccae2766f7595feb7e312bb39f1b3048dbc1fd56cc8bad8050fe22688",
+      "signature": "kODg5ctpaHTkxfRJXrnhqs0NQWZxSj30wBA+N0ptPQHYTzjUo9EOn6RWj3FdEiUteeNyGjq9uMMu/SVm3PNlDw==",
+      "size": 8260168,
+      "sourceDigest": "d2d7cfc32f273dfdf8b0eab3afb8748c7c7a41141f08dab6057fba14eb43003b",
+      "stackbarKit": "9596f75e9469852971807a7af51cb330c524c61674595d61c4772cacbb325099",
+      "url": "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-9596f75e94698529/PRCockpit-d2d7cfc32f27",
+      "version": "1.22.0"
+    },
+    {
+      "arch": "arm64",
       "id": "io.navbytes.stackbar.plugins.pomodoro",
       "protocol": 31,
       "publicKey": "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
@@ -910,6 +923,19 @@
       "stackbarKit": "5e8270e4838cb31c37cd1e8669795a3ceacc2c88276ae0ff1f1d6456f898d29e",
       "url": "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-5e8270e4838cb31c/PRCockpit-4324b14c60a8",
       "version": "1.21.0"
+    },
+    {
+      "arch": "arm64",
+      "id": "io.navbytes.stackbar.pr-cockpit",
+      "protocol": 31,
+      "publicKey": "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+      "sha256": "94691bdc8f38acbe5fdf04c19355504da760823381011fe678e20f8427fcb70f",
+      "signature": "OdiSsiXCK+MZVewugJEAd/ZcBNqFG/36iNnIfQSyfgC/uyUHX2O17/11cHhcu3qvh8x1fLk7GT4GmrGjGIPiAQ==",
+      "size": 8283768,
+      "sourceDigest": "d2d7cfc32f273dfdf8b0eab3afb8748c7c7a41141f08dab6057fba14eb43003b",
+      "stackbarKit": "5e8270e4838cb31c37cd1e8669795a3ceacc2c88276ae0ff1f1d6456f898d29e",
+      "url": "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-5e8270e4838cb31c/PRCockpit-d2d7cfc32f27",
+      "version": "1.22.0"
     },
     {
       "arch": "arm64",
