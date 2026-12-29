@@ -84,15 +84,15 @@ struct Host {
         return supervisor
     }
 
-    /// Finds a SwiftPM `.bundle`'s `Resources` folder next to the built plugin
-    /// executable (`stackbar-plugins_Plugin_<Name>.bundle`), so folder plugins
-    /// with bundled `Resources/` load them under `swift test`.
+    /// Finds a SwiftPM resource bundle next to the built plugin executable
+    /// (`.bundle` on macOS, `.resources` on Linux), so folder plugins with
+    /// bundled `Resources/` load them under `swift test`.
     private static func bundleResources(for name: String) -> URL? {
-        let suffix = "_Plugin_\(name).bundle"
+        let suffixes = ["_Plugin_\(name).bundle", "_Plugin_\(name).resources"]
         let items = (try? FileManager.default.contentsOfDirectory(at: productsDirectory, includingPropertiesForKeys: nil)) ?? []
-        guard let bundle = items.first(where: { $0.lastPathComponent.hasSuffix(suffix) }) else { return nil }
-        for candidate in ["Contents/Resources/Resources", "Contents/Resources", "Resources"] {
-            let url = bundle.appendingPathComponent(candidate, isDirectory: true)
+        guard let bundle = items.first(where: { item in suffixes.contains { item.lastPathComponent.hasSuffix($0) } }) else { return nil }
+        for candidate in ["Contents/Resources/Resources", "Contents/Resources", "Resources", ""] {
+            let url = candidate.isEmpty ? bundle : bundle.appendingPathComponent(candidate, isDirectory: true)
             if FileManager.default.fileExists(atPath: url.path) { return url }
         }
         return nil
