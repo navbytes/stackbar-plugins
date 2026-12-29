@@ -14,7 +14,7 @@ import PackageDescription
 /// and custom styling.
 /// Switch to `exact:` once tags are pushed, and raise it in its own pull
 /// request; a plugin may still set an older `minimumStackbar`.
-let stackbarRevision = "1f32eb6b024d051935d9d2578de058b87ff9dafe" // v0.90.0-beta.2
+let stackbarRevision = "5136a43d80fdab248707edeab28cf3ba87f9a6f5" // v0.91.0
 
 /// Category folders. The folder name is the category the store shows.
 let categories = ["System", "Developer", "Network", "Monitoring", "Productivity"]
@@ -44,7 +44,7 @@ let plugins: [(category: String, name: String, target: String)] = categories.fla
 }
 
 /// The plugins Tests/PluginTests runs.
-let testedPlugins = ["AppSwitcher", "Applications", "AskAI", "BrowserTabs", "Calculator", "Clipboard", "ColorPicker", "Dictionary", "Docker", "Emoji", "FileSearch", "GitSync", "Homebrew", "Jira", "KillProcess", "Linear", "LiteLLM", "MenuSearch", "Music", "Notes", "OpenRouter", "PRCockpit", "Pomodoro", "Ports", "Quicklinks", "RecentProjects", "ScriptCommands", "Slack", "Snippets", "StayAwake", "SystemCommands", "SystemMonitor", "Timers", "Todo", "Translate", "UpNext", "WindowSwitcher", "Windows", "WorldClock"]
+let testedPlugins = ["AppSwitcher", "Applications", "AskAI", "BrowserTabs", "Calculator", "Clipboard", "ColorPicker", "Dictionary", "Docker", "Emoji", "FileSearch", "GitSync", "Homebrew", "Jira", "KillProcess", "Linear", "LiteLLM", "MenuSearch", "Music", "Notes", "OpenRouter", "PRCockpit", "Pomodoro", "Ports", "Quicklinks", "RecentProjects", "ScriptCommands", "Slack", "Snippets", "StayAwake", "SystemCommands", "SystemMonitor", "Terminal", "Timers", "Todo", "Translate", "UpNext", "WindowSwitcher", "Windows", "WorldClock"]
 
 /// The Stackbar repository: store.json's `stackbar`, or an organization's
 /// store.override.json pointing at its private copy (which keeps upstream's
