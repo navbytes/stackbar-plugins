@@ -2178,6 +2178,19 @@
       ],
       "version": "1.12.0"
     },
+    "io.navbytes.stackbar.plugins.terminal": {
+      "changes": [
+        {
+          "notes": [
+            "First release: floating multi-tab interactive terminal backed by Stackbar's embedded PTY (`ViewNode.terminal`), bundled color themes (`Resources/themes.json`), saved launch presets, font sizing, bell indicators and quick `^C` / Clear controls."
+          ],
+          "version": "1.0.0"
+        }
+      ],
+      "description": "A drop-down interactive terminal with tabs, bundled color themes and launch presets right inside Stackbar.\n\n## Requirements\n\n- Stackbar `0.91.0` or later.\n- **Terminal access** (`.terminal`): lets Stackbar run your interactive shell or preset commands in sessions you see.\n\n## Commands\n\n| Command | Alias | What it does |\n| --- | --- | --- |\n| Toggle Terminal | `term` (`\u2303\u2325T`) | Show or hide the floating terminal window |\n| New Terminal Tab | \u2014 | Open a fresh shell tab (optional directory argument) |\n| Switch Terminal or Preset | \u2014 | Search open tabs and launch presets |\n| Terminal Theme | \u2014 | Switch the terminal color scheme |",
+      "facts": [],
+      "version": "1.0.0"
+    },
     "io.navbytes.stackbar.plugins.timers": {
       "changes": [
         {
@@ -5166,6 +5179,18 @@
         "panel": {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.9.0/dark/panel.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.9.0/light/panel.png"
+        }
+      }
+    },
+    "io.navbytes.stackbar.plugins.terminal": {
+      "1.0.0": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/panel.png"
         }
       }
     },
@@ -9118,6 +9143,24 @@
           "name": "widget",
           "surface": "widget",
           "title": "Your Mac's load on the desktop"
+        }
+      ]
+    },
+    "io.navbytes.stackbar.plugins.terminal": {
+      "1.0.0": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/previews/hero/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/previews/hero/window.png",
+          "name": "hero",
+          "surface": "window",
+          "title": "Drop-down interactive terminal with tabs and themes"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/previews/panel/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/previews/panel/panel.png",
+          "name": "panel",
+          "surface": "panel",
+          "title": "Switch sessions and launch presets from the menu bar"
         }
       ]
     },

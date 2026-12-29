@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-29T01:58:28Z",
+  "generated" : "2026-12-29T13:43:31Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -1699,7 +1699,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.7.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1730,7 +1730,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.7.1.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1761,7 +1761,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.8.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1792,7 +1792,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.9.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1823,7 +1823,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.10.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1854,7 +1854,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.10.1.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1885,7 +1885,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.11.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -1916,7 +1916,7 @@
       "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.12.0.stackbarplugin",
       "capabilities" : [
         "Runs docker (not installed)",
-        "Opens your terminal app running a command it names, where you see it run"
+        "Opens your terminal or embeds an interactive terminal where you see it run"
       ],
       "capabilityKinds" : [
         "run",
@@ -5914,6 +5914,34 @@
       "version" : "1.12.0"
     },
     {
+      "accent" : "teal",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.terminal-1.0.0.stackbarplugin",
+      "capabilities" : [
+        "Opens your terminal or embeds an interactive terminal where you see it run"
+      ],
+      "capabilityKinds" : [
+        "terminal"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Terminal",
+      "id" : "io.navbytes.stackbar.plugins.terminal",
+      "minimumStackbar" : "0.91.0",
+      "name" : "Terminal",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.terminal.png",
+      "sha256" : "51e441c5d883e463458d802490d0624d38b106b6936a0b6e14ef394b3e52658e",
+      "summary" : "Drop-down interactive terminal with tabs, themes and launch presets right inside Stackbar.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "settings"
+      ],
+      "symbol" : "terminal.fill",
+      "updated" : "2026-12-29",
+      "version" : "1.0.0"
+    },
+    {
       "accent" : "orange",
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.timers-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -9016,5 +9044,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "zOSPa5jkzbXvPJ5cud5B9TwVYBus6lR19ogoXcTq/3Cty9OU7KPSbVSrunoYm5kU7rqP/lY10xcvv5RWsiu2AQ=="
+  "signature" : "2hwAzjdLp2KdGPzc8JGXLu0x+bOJr/E6l1WmuziNi/mh9fdzuZXgkgzco1xJLI7MYFf2oX0vOgUK5jURK28BDA=="
 }
