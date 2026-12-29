@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.browser-tabs",
+  "protocol" : 31,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "be8b530feb71c7934371acc323df1f64b7f570c1af3725f81b5ab413193286be",
+  "signature" : "txt7vPf5Q1UGQYMy37wCCk92hhL5LqY0lIRY9AK/qgKPVZtdhW23QYteY9CcimN2kk9Pk4UTkJ8VjACMrn08DA==",
+  "size" : 6500336,
+  "sourceDigest" : "9bbbf202137f2f83626dc101cf7dbef485c170415a6bbd3a05041a94017da88f",
+  "stackbarKit" : "5e8270e4838cb31c37cd1e8669795a3ceacc2c88276ae0ff1f1d6456f898d29e",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-5e8270e4838cb31c/BrowserTabs-9bbbf202137f",
+  "version" : "1.5.0"
+}

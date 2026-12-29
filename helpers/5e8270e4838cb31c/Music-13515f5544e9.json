@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.music",
+  "protocol" : 31,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "48ae07d8bf0a8e5c3258f9f4aaa26085bafadffb5a63f19fdc46d03b078269a4",
+  "signature" : "D8Cko+4d5sFJlb5Ude0AY8Zj/rVQqQ8wnhh4fcCatF+OdzUaV/Itgb9tAG/luaP8JUi2O+ALX0fpWSyaBnBPDQ==",
+  "size" : 6423288,
+  "sourceDigest" : "13515f5544e9fc32382da12add910b4f14e56813385e468ce8de785cde421a11",
+  "stackbarKit" : "5e8270e4838cb31c37cd1e8669795a3ceacc2c88276ae0ff1f1d6456f898d29e",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-5e8270e4838cb31c/Music-13515f5544e9",
+  "version" : "1.6.0"
+}
