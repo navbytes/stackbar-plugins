@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.translate",
+  "protocol" : 32,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "4d58b29b58081811aebefea8f3a5b193611ffe48181834386d93d15801f5fdf0",
+  "signature" : "914bjiv9UkzAgz0VjwfqQfz5w0jebPOCPKOJQkFAA1jUaRt+9aPN4Mi+qHrm6CB3irZhDa6xX43qEjOQhoZgAQ==",
+  "size" : 6516440,
+  "sourceDigest" : "1c5eb76a730f5b2183a73f5286f661c674b25f5cb6b4c2735d604f8dfe61f273",
+  "stackbarKit" : "35a5e2ebaa5a7dddfacca32e6f6ae67d6fd68f78fe15606b350e835f5d5c9d61",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-35a5e2ebaa5a7ddd/Translate-1c5eb76a730f",
+  "version" : "1.7.1"
+}

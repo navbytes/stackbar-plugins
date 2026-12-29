@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.snippets",
+  "protocol" : 32,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "836ca97842e9175d0a468a8150caa01aea39fcc41d6135099b12928b4ddcc18d",
+  "signature" : "qE0iarQFoMGfvXGd6VSIDB/z56/c/8FfB4e5W/3+NB/h7zpCMcfO/LraMJkw/NXRakTGN8kMedi8W+VlXaQABA==",
+  "size" : 6602600,
+  "sourceDigest" : "af5e46bab4d77ea3416355190ba3987f989b0f5a48b51da1b87d9c364d5da557",
+  "stackbarKit" : "35a5e2ebaa5a7dddfacca32e6f6ae67d6fd68f78fe15606b350e835f5d5c9d61",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-35a5e2ebaa5a7ddd/Snippets-af5e46bab4d7",
+  "version" : "1.7.0"
+}
