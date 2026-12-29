@@ -14,6 +14,10 @@ instead. The panel keeps your frequent ones a click from the clipboard.
 - **Data:** Unicode's Emoji 15.1 list and English names, with your chosen skin
   tone applied. Nothing leaves your Mac.
 
+## What's new in 1.2.1
+
+- Bundled the Unicode emoji table as a plugin resource (`Resources/emoji.txt`) using the folder-plugin format.
+
 ## What's new in 1.2.0
 
 - Pick a skin tone in Settings, and hands and people paste in it.
