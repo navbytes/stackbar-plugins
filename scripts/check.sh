@@ -30,9 +30,20 @@ STACKBARCTL="$CTL" python3 scripts/lint.py "$@"
 
 summary="${GITHUB_STEP_SUMMARY:-/dev/null}"
 # Community plugins sit one folder deeper: Community/<user>/<Name>/.
-for source in */*/*.swift Community/*/*/*.swift; do
-    [ -f "$source" ] || continue
-    case "$source" in scripts/*|.build/*|Tests/*) continue ;; esac
+for dir in */* Community/*/*; do
+    [ -d "$dir" ] || continue
+    case "$dir" in scripts/*|.build/*|Tests/*|Community/*)
+        case "$dir" in Community/*/*) ;; *) continue ;; esac
+        ;;
+    esac
+    name=$(basename "$dir")
+    if [ -f "$dir/Plugin.swift" ]; then
+        source="$dir"
+    elif [ -f "$dir/$name.swift" ]; then
+        source="$dir/$name.swift"
+    else
+        continue
+    fi
     echo "== $source"
     manifest=$("$CTL" manifest "$source")
     echo "$manifest"
@@ -58,7 +69,7 @@ for source in */*/*.swift Community/*/*/*.swift; do
     # Its demo loop in demos.json, if it has one, records and moves.
     STACKBARCTL="$CTL" python3 scripts/check_demo.py "$source" "$(echo "$manifest" | head -1 | sed -n 's/.*(\(.*\))$/\1/p')"
     if [ "$(uname)" = Darwin ]; then
-        if [ -n "${SOAK_CHANGED_SINCE:-}" ] && git diff --quiet "$SOAK_CHANGED_SINCE...HEAD" -- "$(dirname "$source")"; then
+        if [ -n "${SOAK_CHANGED_SINCE:-}" ] && git diff --quiet "$SOAK_CHANGED_SINCE...HEAD" -- "$dir"; then
             echo "   soak skipped: unchanged since $SOAK_CHANGED_SINCE"
             continue
         fi

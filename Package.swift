@@ -14,18 +14,21 @@ import PackageDescription
 /// and custom styling.
 /// Switch to `exact:` once tags are pushed, and raise it in its own pull
 /// request; a plugin may still set an older `minimumStackbar`.
-let stackbarRevision = "686a48033faf362df09e3226da2a8d02f251a28f" // v0.42.3
+let stackbarRevision = "1f32eb6b024d051935d9d2578de058b87ff9dafe" // v0.90.0-beta.2
 
 /// Category folders. The folder name is the category the store shows.
 let categories = ["System", "Developer", "Network", "Monitoring", "Productivity"]
 
 let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
 
-/// The plugins in a folder: each subfolder holding `<Name>/<Name>.swift`.
+/// The plugins in a folder: each subfolder holding `<Name>/<Name>.swift`
+/// (single-file) or `<Name>/Plugin.swift` (multi-file folder plugin).
 func pluginNames(in folder: URL) -> [String] {
     let names = (try? FileManager.default.contentsOfDirectory(atPath: folder.path)) ?? []
     return names.sorted().filter { name in
-        FileManager.default.fileExists(atPath: folder.appendingPathComponent(name).appendingPathComponent("\(name).swift").path)
+        let dir = folder.appendingPathComponent(name)
+        return FileManager.default.fileExists(atPath: dir.appendingPathComponent("\(name).swift").path)
+            || FileManager.default.fileExists(atPath: dir.appendingPathComponent("Plugin.swift").path)
     }
 }
 
@@ -66,11 +69,15 @@ let package = Package(
     dependencies: [stackbar],
     targets: plugins.map { plugin in
         // A prefix keeps plugin target names clear of stackbar's own targets.
-        .executableTarget(
+        let folder = root.appendingPathComponent("\(plugin.category)/\(plugin.name)", isDirectory: true)
+        var isDir: ObjCBool = false
+        let hasResources = FileManager.default.fileExists(atPath: folder.appendingPathComponent("Resources").path, isDirectory: &isDir) && isDir.boolValue
+        return .executableTarget(
             name: plugin.target,
             dependencies: [.product(name: "StackbarKit", package: "stackbar")],
             path: "\(plugin.category)/\(plugin.name)",
-            exclude: ["README.md"]
+            exclude: ["README.md"],
+            resources: hasResources ? [.copy("Resources")] : nil
         )
     } + [
         // Plugins' own behaviour, driven as real processes through

@@ -131,12 +131,23 @@ for tag in $TAGS; do
     mkdir -p "$records"
 
     # Community plugins sit one folder deeper: Community/<user>/<Name>/.
-    for source in */*/*.swift Community/*/*/*.swift; do
-        [ -f "$source" ] || continue
-        case "$source" in scripts/*|.build/*|Tests/*) continue ;; esac
-        python3 scripts/store_config.py excluded "$(dirname "$source")" && continue
-        sum=$(shasum -a 256 "$source" | cut -c1-12)
-        asset="$(basename "$source" .swift)-$sum"
+    for dir in */* Community/*/*; do
+        [ -d "$dir" ] || continue
+        case "$dir" in scripts/*|.build/*|Tests/*|Community/*)
+            case "$dir" in Community/*/*) ;; *) continue ;; esac
+            ;;
+        esac
+        name=$(basename "$dir")
+        if [ -f "$dir/Plugin.swift" ]; then
+            source="$dir"
+        elif [ -f "$dir/$name.swift" ]; then
+            source="$dir/$name.swift"
+        else
+            continue
+        fi
+        python3 scripts/store_config.py excluded "$dir" && continue
+        sum=$("$CTL" digest "$source" | cut -c1-12)
+        asset="$name-$sum"
         if [ -f "$records/$asset.json" ] && printf '%s\n' "$assets" | grep -qx "$asset"; then
             continue
         fi
