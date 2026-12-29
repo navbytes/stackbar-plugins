@@ -61,9 +61,9 @@ final class GitSyncTests: XCTestCase {
         let panel = try XCTUnwrap(initialPanel)
         let chooseAction = try XCTUnwrap(panel.tree.compactMap { node -> ActionID? in
             switch node {
-            case .button(let title, _, _, let action, _) where title.contains("Choose"):
+            case .button(let title, _, _, let action, _, _) where title.contains("Choose"):
                 return action
-            case .tappable(_, let action, _) where TreeTextRenderer.render(node).contains("Choose"):
+            case .tappable(_, let action, _, _) where TreeTextRenderer.render(node).contains("Choose"):
                 return action
             default:
                 return nil
