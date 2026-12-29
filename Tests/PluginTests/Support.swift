@@ -67,35 +67,10 @@ struct Host {
     /// Starts a plugin under a supervisor and waits for its first render.
     func start(_ name: String, policy: BackoffPolicy = .standard) async throws -> PluginSupervisor {
         let executable = plugin(name)
-        let previousResources = ProcessInfo.processInfo.environment["STACKBAR_PLUGIN_RESOURCES"]
-        if let bundleResources = Self.bundleResources(for: name) {
-            setenv("STACKBAR_PLUGIN_RESOURCES", bundleResources.path, 1)
-        }
-        defer {
-            if let previousResources {
-                setenv("STACKBAR_PLUGIN_RESOURCES", previousResources, 1)
-            } else {
-                unsetenv("STACKBAR_PLUGIN_RESOURCES")
-            }
-        }
         let supervisor = PluginSupervisor(executable: executable, manifest: try PluginProcess.readManifest(executable: executable), policy: policy, services: services)
         await supervisor.start()
         _ = await waitUntil { await supervisor.settledCount >= supervisor.startupMessageCount }
         return supervisor
-    }
-
-    /// Finds a SwiftPM resource bundle next to the built plugin executable
-    /// (`.bundle` on macOS, `.resources` on Linux), so folder plugins with
-    /// bundled `Resources/` load them under `swift test`.
-    private static func bundleResources(for name: String) -> URL? {
-        let suffixes = ["_Plugin_\(name).bundle", "_Plugin_\(name).resources"]
-        let items = (try? FileManager.default.contentsOfDirectory(at: productsDirectory, includingPropertiesForKeys: nil)) ?? []
-        guard let bundle = items.first(where: { item in suffixes.contains { item.lastPathComponent.hasSuffix($0) } }) else { return nil }
-        for candidate in ["Contents/Resources/Resources", "Contents/Resources", "Resources", ""] {
-            let url = candidate.isEmpty ? bundle : bundle.appendingPathComponent(candidate, isDirectory: true)
-            if FileManager.default.fileExists(atPath: url.path) { return url }
-        }
-        return nil
     }
 
     /// A plugin as the palette drives it: commands, views and forms.

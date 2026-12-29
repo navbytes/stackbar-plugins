@@ -17,7 +17,12 @@ extension TerminalPlugin {
         }
         .argument("directory", placeholder: "Working directory (optional)", required: false)
 
-        Command("sessions", title: "Switch Terminal or Preset", subtitle: "Jump to an open session or launch a preset", symbol: "rectangle.stack", keywords: ["terminal", "shell", "tmux", "ssh", "tab"])
+        Command("open-folder", title: "Open Folder in Terminal", subtitle: "Pick a project folder and launch a shell there", symbol: "folder.badge.plus", keywords: ["terminal", "folder", "project", "directory"]) { _ in
+            try await self.openFolderTab()
+            return .done
+        }
+
+        Command("sessions", title: "Switch Terminal, Agent or Preset", subtitle: "Jump to an open tab, coding agent, SSH host or preset", symbol: "rectangle.stack", keywords: ["terminal", "shell", "tmux", "ssh", "claude", "codex", "opencode", "tab"])
             .view { _ in
                 List(searchable: true) {
                     if !self.tabs.isEmpty {
@@ -28,18 +33,25 @@ extension TerminalPlugin {
                                         self.selectTab(tab.id)
                                         try await self.showWindow()
                                     }
-                                    .action("Close", shortcut: "cmd+backspace", role: .critical, confirm: tab.isRunning ? "close \(tab.displayTitle)" : .none) {
+                                    .action("Close", shortcut: "cmd+backspace", role: .critical, confirm: tab.anyRunning ? "close \(tab.displayTitle)" : .none) {
                                         await self.closeTab(tab.id)
                                     }
                             }
                         }
                     }
+                    Section("Coding Agents") {
+                        ForEach(TerminalPreset.codingAgents) { agent in
+                            Row(agent.name, subtitle: agent.subtitle, symbol: agent.icon, key: "cmd-agent-\(agent.id)")
+                                .action("Launch") {
+                                    try await self.launchPreset(agent)
+                                }
+                        }
+                    }
                     Section("Launch Presets") {
                         ForEach(self.presets) { preset in
-                            Row(preset.name, subtitle: preset.subtitle, symbol: "bolt.horizontal.fill", key: "cmd-preset-\(preset.id)")
+                            Row(preset.name, subtitle: preset.subtitle, symbol: preset.icon, key: "cmd-preset-\(preset.id)")
                                 .action("Launch") {
-                                    _ = self.openTab(name: preset.name, workingDirectory: preset.workingDirectory, command: preset.command)
-                                    try await self.showWindow()
+                                    try await self.launchPreset(preset)
                                 }
                         }
                     }

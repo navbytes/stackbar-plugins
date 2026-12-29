@@ -43,7 +43,7 @@ An update that asks for something new waits for your approval.
 | [Ports](Developer/Ports) | Developer | Which process is listening on which port, and a way to stop it. |
 | [Recent Projects](Developer/RecentProjects) | Developer | Open the projects you used lately in VS Code, Cursor, Windsurf, VSCodium or Zed from the palette. |
 | [Script Commands](Developer/ScriptCommands) | Developer | Run your own scripts from the palette, in Raycast's Script Commands format. |
-| [Terminal](Developer/Terminal) | Developer | Drop-down interactive terminal with tabs, themes and launch presets right inside Stackbar. |
+| [Terminal](Developer/Terminal) | Developer | Drop-down interactive terminal with tabs, split panes, shortcuts, themes and agent/SSH presets. |
 | [LiteLLM](Monitoring/LiteLLM) | Monitoring | Tokens, spend, budget and model mix from your LiteLLM proxy, with charts. |
 | [OpenRouter](Monitoring/OpenRouter) | Monitoring | Spend, credits, limits and model mix for your OpenRouter account, with charts. |
 | [System Monitor](Monitoring/SystemMonitor) | Monitoring | CPU, memory, disk and network speed in the menu bar, the processes using the most, and alerts when one stays high. |
