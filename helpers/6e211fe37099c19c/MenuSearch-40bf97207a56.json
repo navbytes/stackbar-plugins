@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.menu-search",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "e06ba9fe596ab280a46b7a48903220c55fbf0e8a4a27f5a30d2c123a374ceaa8",
+  "signature" : "d5E+YcwPhEJ7yHTadZ1ecEZQKwhe8Q1dHFcvhIvIzVEMUq7oP6ksLdJ6/TwNIFzkt6ZaPu6XFwW78dibfI3JAw==",
+  "size" : 6443480,
+  "sourceDigest" : "40bf97207a563a6ca7996083346cc7576a2961b18b19898f6278c8f9baad321e",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/MenuSearch-40bf97207a56",
+  "version" : "1.1.0"
+}

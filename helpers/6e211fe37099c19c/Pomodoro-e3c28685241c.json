@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.pomodoro",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "06c5c38abf093e9299d48e1bfca54f74470045a14e2966df0a4de8befed5bfd9",
+  "signature" : "X9bFwJCwOJoYt5Sr/cKNqGf6EHK6R7VwBzFC6LU5W0rPwXmyHjCC4hpLV8JTGk7M5TmG8iOPVmNGmZGlNYGfDQ==",
+  "size" : 6624600,
+  "sourceDigest" : "e3c28685241cb37b33f67263eb83c58fb51fa634b9214300fbaffd13c831d0a0",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/Pomodoro-e3c28685241c",
+  "version" : "1.9.0"
+}

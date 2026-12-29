@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.timers",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "aea9758279091538657d63ade2b5cb223f69ebfc7078b0aa03c5d6b4bfea817b",
+  "signature" : "xmIfBVORYVqrG3wkcLMcl652V+FUTZjOYyfFXH3unKoG7QluvcY0ZnsGffgNvS3tpAscUq89w8Ff78vspD5wBA==",
+  "size" : 6525464,
+  "sourceDigest" : "5aefb5533acf33234ad6b76098bab73ec803c247f13ad3925cf335778f241ead",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/Timers-5aefb5533acf",
+  "version" : "1.2.0"
+}

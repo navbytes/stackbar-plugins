@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.ask-ai",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "62d5275ddc7259dcf85878188f9a7ac0b7e6dd277f5c29168bcd44675985f201",
+  "signature" : "M4a52KpQ2HYYCzQeSL+nSoh9uAxMLUmOsEgkqHKwr7nY+bBTeormwHYGpGqFHotCjEmZuSEk7tgN+bNJEnT4Ag==",
+  "size" : 6505992,
+  "sourceDigest" : "b62af37a3eb29b39e44c682bfd802938da35ad97bcb424ee8aa33af865e95c14",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/AskAI-b62af37a3eb2",
+  "version" : "1.2.0"
+}

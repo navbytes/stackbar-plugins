@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.terminal",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "cad057505e8d55129d4d497dfb948a6fe8c5a93dad584abd2065d0cbcb0d72d3",
+  "signature" : "qN0DOPrC7InRNfAc8CBE/IfBHJAEwkMV3ZOcXFs5WgRzYpcCIMcNcz44SeY5ydm9dhT7yblrSW1ywSk1oOCtDA==",
+  "size" : 6789112,
+  "sourceDigest" : "bf127679e0e050d60924207bb841e6a8c2ec39db95bc22c0ecf31556a9642e60",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/Terminal-bf127679e0e0",
+  "version" : "1.1.0"
+}

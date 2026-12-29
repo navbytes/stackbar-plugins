@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.file-search",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "521764a0964f1ee0d9790accb2317a614d9727255d762857163fefd15c5549dc",
+  "signature" : "anqx4ZotUt9iKMx/5/SOSon5CAjmzez0pvnKsDvuMJqM4i5yzR1MRTaLiOmjw5glEPUNbR6pFHC+Tw0uUDI1Bg==",
+  "size" : 6421256,
+  "sourceDigest" : "c9b5d7c3bd5953596a2936cf96e365f1368e3e37aa3aa8c59d8972fdc70ff163",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/FileSearch-c9b5d7c3bd59",
+  "version" : "1.0.2"
+}

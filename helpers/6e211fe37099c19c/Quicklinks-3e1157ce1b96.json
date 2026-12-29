@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.quicklinks",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "90d0add8f9f9c5a0b6cef2941435b45d5fb80d587a31fae3cea9e4138656be17",
+  "signature" : "EYtBwinoR9qgpD1mf/U6pGLCnOFvwU1Ou0GxZamN3MHpP3fTuSKJinvwh/F7xtGavl6adWKAGfj9cjdlkDxcAw==",
+  "size" : 6660920,
+  "sourceDigest" : "3e1157ce1b9617ba423180611dce8433f50f83ed8d894692a9a46b72bcfc0b2b",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/Quicklinks-3e1157ce1b96",
+  "version" : "1.7.0"
+}

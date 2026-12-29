@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.script-commands",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "1735ccf6bb3bbc621257cff3c259cf50f15d3dd44b7cd58d1f06c5d4c0ec2731",
+  "signature" : "ZL1HyZQexm1B9IufpUhgQyGaHsN533jGo8nT01ioQbZnliIGX5giBkIs7A9KQXwU0P6eizGB4VaAPAs++1/iBA==",
+  "size" : 6556176,
+  "sourceDigest" : "af862224dc02b4fce38d97fd42428cbf0cb6427ded76fb473144cf6117aef5e8",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/ScriptCommands-af862224dc02",
+  "version" : "1.6.0"
+}
