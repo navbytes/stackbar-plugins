@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.color-picker",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "881b34539b30662df3f82853b8cf9121c51367eb251c34c738f428bb53d3b2eb",
+  "signature" : "hGjdaAlyrX9WriGusSvxI5/dsBGbGGlrVNRnGSTHgYViCCXudHuip+wsLbbMaFaXmsaTNrXnsOQ4/d8Mh6k8BQ==",
+  "size" : 6458160,
+  "sourceDigest" : "a2e1f37b679315b978c3c60b08a74f28408b312ea5e6fbfedc5f5618e92e4f1d",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/ColorPicker-a2e1f37b6793",
+  "version" : "1.3.0"
+}

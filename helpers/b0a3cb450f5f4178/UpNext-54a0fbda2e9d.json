@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.up-next",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "2a1783846d4af255fadf533bef67f9880e3a887d059338488611122f42c7e761",
+  "signature" : "4HCyZQyH3euiTAMi9wwiig8VQ0K+Lyt2XoJ6/StvdjQg0Xd0912dld0/8F4lKArFqSpU/dL11NjyLdxPXd0YCw==",
+  "size" : 6765528,
+  "sourceDigest" : "54a0fbda2e9d988e5f8eab0a88c8c9ac563d733acbda8d8769047a030825fbf6",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/UpNext-54a0fbda2e9d",
+  "version" : "1.8.0"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.system-commands",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "d69eaa6491637138c2a0818706e080a339e835a70fcd86a8d2242bbc953a2112",
+  "signature" : "U5zX3po8EvX3ESqf2V+Kw2KI3x2yEdm2mLSeZ+xV68FPU+Qnpl7/aM+P79xILEG6m2tQKkxTyaB1XfZZNCWtAA==",
+  "size" : 6394864,
+  "sourceDigest" : "564890572141d1a4128312ff7dc2320174714f9bfa960ff670c9df8de093ba61",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/SystemCommands-564890572141",
+  "version" : "1.1.0"
+}

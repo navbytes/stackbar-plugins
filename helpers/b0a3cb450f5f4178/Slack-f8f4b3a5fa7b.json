@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.slack",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "18889b19d0a584a9196f4d3a07ba43f7ecb77b48efac148b40592de017dc71f0",
+  "signature" : "w/WyK+CYmHdbWeurltKO7njrBjv94IAGk+7p8D5rKbvusghw38NN/MqIWtZPLx729EfBQcKi5Kv1dlMnmbqsAA==",
+  "size" : 7207320,
+  "sourceDigest" : "f8f4b3a5fa7bb8327c504d57e2482cdf0ad18be1864f149e625fc1f9c20d7b23",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/Slack-f8f4b3a5fa7b",
+  "version" : "1.1.1"
+}

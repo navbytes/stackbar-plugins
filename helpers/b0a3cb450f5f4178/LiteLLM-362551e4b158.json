@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.litellm",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "200b696877aa455d34c82f0877d7852f8ee44ce9c176b257f099035606171596",
+  "signature" : "XqYilQyNOBmPoH/+LhINP9ppxfpCxpbP/bidZLFNUu6GRkRc3YEpttFNl54aj3DgdJu7TmPxQCXYwZd0riqMCA==",
+  "size" : 6815816,
+  "sourceDigest" : "362551e4b1587802fe93d3ec2c9d0e9bce5fabfc202271d5e34dafdfca783d4b",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/LiteLLM-362551e4b158",
+  "version" : "1.8.1"
+}

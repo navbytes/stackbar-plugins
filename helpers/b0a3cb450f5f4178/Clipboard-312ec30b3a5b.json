@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.clipboard",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "e63ac7547ef94a7154145b990c25d8a1da495663ecb40dee80aa5c697979e201",
+  "signature" : "rr6J3mou4DL2R1+Fi8DxI+fcEGFCwewy+y96ruZ/qbQ7cOy/gXNX2zYuwgX2rDJoS4xAlOcjj3vZp/TBqgAqCQ==",
+  "size" : 6666424,
+  "sourceDigest" : "312ec30b3a5b25d56818ced6b9fe62969b8741cf0c55bf4a2b77f42f545f908a",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/Clipboard-312ec30b3a5b",
+  "version" : "1.16.0"
+}
