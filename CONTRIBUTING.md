@@ -9,11 +9,13 @@ menu bar, not a demo. Small teaching plugins belong in Stackbar's `Examples/`.
 A plugin is accepted when all of these hold:
 
 1. **It is useful more than once.** Something people keep running.
-2. **It is one file that imports StackbarKit and Foundation only.** No
-   `URLSession`, `Process` or `FileManager`: plugins run sandboxed and reach
-   the network, secrets and the system through `Stackbar.*` host calls.
-   Apple's on-device NaturalLanguage and Translation frameworks are the
-   exception: they do no I/O of their own. Guard them with
+2. **It imports StackbarKit and Foundation only** (as a single `.swift` file,
+   or a folder plugin with `Plugin.swift`, additional `.swift` files and an
+   optional `Resources/` folder). No `URLSession`, `Process` or `FileManager`:
+   plugins run sandboxed and reach the network, secrets and the system through
+   `Stackbar.*` host calls (and `Stackbar.resource*` for bundled files in
+   `Resources/`). Apple's on-device NaturalLanguage and Translation frameworks
+   are the exception: they do no I/O of their own. Guard them with
    `#if canImport(...)` so the plugin still builds on Linux.
 3. **It asks for as little as it can.** Every capability shows on the install
    sheet. Network hosts are exact (`api.github.com`), not `*.com`. A secret is
@@ -44,9 +46,24 @@ A plugin is accepted when all of these hold:
 
 ## Layout
 
+Single-file plugin:
+
 ```
-<Category>/<Name>/<Name>.swift    the plugin, the only file that ships
+<Category>/<Name>/<Name>.swift    the plugin, the only Swift file that ships
 <Category>/<Name>/README.md
+```
+
+Multi-file folder plugin (requires `minimumStackbar: "0.90.0"` or later; see
+`Developer/PRCockpit` for an example):
+
+```
+<Category>/<Name>/Plugin.swift    entry point (`@main` and `static let manifest`)
+<Category>/<Name>/*.swift         additional Swift files and subfolders (never `main.swift`)
+<Category>/<Name>/Resources/      optional read-only assets (1 MiB/file, 4 MiB total)
+<Category>/<Name>/README.md
+```
+
+```
 Tests/PluginTests/<Name>Tests.swift    optional: the plugin's behaviour, run as a real
                                       process on a simulated Mac (swift test)
 ```
@@ -64,8 +81,8 @@ a new entry in `CATEGORIES` in `scripts/lint.py` and `categories` in
 ## The community lane
 
 Your own plugin can be in the store under your name. It goes in
-`Community/<your-github-user>/<Name>/`, with the same two files, and its id is
-`io.github.<your-github-user>.<name>` in lowercase:
+`Community/<your-github-user>/<Name>/`, using either the single-file or folder
+layout above, and its id is `io.github.<your-github-user>.<name>` in lowercase:
 
 ```
 Community/octocat/HackerNews/HackerNews.swift   id: io.github.octocat.hacker-news
@@ -81,9 +98,15 @@ maintainer) changes it. A plugin left broken for a release is withdrawn.
 ## The loop
 
 ```sh
+# Single-file plugin:
 stackbarctl new Productivity/MyThing/MyThing.swift --name "My Thing" --id io.navbytes.stackbar.plugins.my-thing
 stackbarctl render Productivity/MyThing/MyThing.swift --surface panel
 stackbarctl render Productivity/MyThing/MyThing.swift --surface panel --event button/Refresh
+
+# Or multi-file folder plugin (pass the folder path everywhere):
+stackbarctl new Productivity/MyApp --folder --name "My App" --id io.navbytes.stackbar.plugins.my-app
+stackbarctl render Productivity/MyApp --surface panel
+
 python3 scripts/lint.py --write-readme    # updates the table in README.md
 scripts/check.sh                          # what CI runs
 ```
