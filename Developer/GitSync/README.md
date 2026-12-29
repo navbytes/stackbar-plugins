@@ -65,6 +65,10 @@ up the merged ones.
 A widget with what's behind and unpushed, and an Update button.
 <!-- preview: widget -->
 
+## What's new in 1.4.2
+
+- Organized source into a multi-file folder plugin (`Plugin.swift`, `Git.swift`, `Surfaces.swift`, `Commands.swift`).
+
 ## What's new in 1.4.1
 
 - Fixes ahead/behind counts parsed from `git for-each-ref` when brackets are present, and fixes folder-grant matching for repositories inside symlinked paths.

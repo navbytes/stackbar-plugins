@@ -49,6 +49,10 @@ crowded afternoon coming.
 A widget keeps what's next in view without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.8.1
+
+- Organized source into a multi-file folder plugin (`Plugin.swift`, `Scheduling.swift`, `Surfaces.swift`, `Commands.swift`).
+
 ## What's new in 1.8.0
 
 - An optional mark in the menu bar as a meeting comes up and again as it

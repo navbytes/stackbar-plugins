@@ -55,6 +55,10 @@ fans.
 A widget shows your Mac's load without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.12.1
+
+- Organized source into a multi-file folder plugin (`Plugin.swift`, `Parsing.swift`, `Surfaces.swift`).
+
 ## What's new in 1.12.0
 
 - Reads total CPU usage directly from macOS kernel counters (`host_statistics`) instead of summing `ps` every 10 seconds, keeping the menu bar and charts responsive even under heavy load.

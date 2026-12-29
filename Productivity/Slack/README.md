@@ -84,6 +84,10 @@ settings:
 You can leave out the groups of scopes for commands you won't use; that
 command then says which scope it is missing.
 
+## What's new in 1.1.2
+
+- Organized source into a multi-file folder plugin (`Plugin.swift`, `API.swift`, `Surfaces.swift`).
+
 ## What's new in 1.1.1
 
 - Searches wait for a pause in typing through Stackbar's own debounce; the first search when the view opens is no longer delayed.
