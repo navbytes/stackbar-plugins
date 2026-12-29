@@ -88,27 +88,38 @@ PY
 }
 
 # Community plugins sit one folder deeper: Community/<user>/<Name>/.
-for source in */*/*.swift Community/*/*/*.swift; do
-    [ -f "$source" ] || continue
-    case "$source" in scripts/*|.build/*|Tests/*) continue ;; esac
-    if python3 scripts/store_config.py excluded "$(dirname "$source")"; then
+for dir in */* Community/*/*; do
+    [ -d "$dir" ] || continue
+    case "$dir" in scripts/*|.build/*|Tests/*|Community/*)
+        case "$dir" in Community/*/*) ;; *) continue ;; esac
+        ;;
+    esac
+    name=$(basename "$dir")
+    if [ -f "$dir/Plugin.swift" ]; then
+        source="$dir"
+    elif [ -f "$dir/$name.swift" ]; then
+        source="$dir/$name.swift"
+    else
+        continue
+    fi
+    if python3 scripts/store_config.py excluded "$dir"; then
         echo "left out (store config): $source"
         continue
     fi
-    category=${source%%/*}
+    category=${dir%%/*}
     first=$("$CTL" manifest "$source" | head -1)          # "Name 1.2.0 (io.navbytes...)"
     id=$(echo "$first" | sed -n 's/.*(\(.*\))$/\1/p')
     version=$(echo "$first" | sed -n 's/.* \([0-9][0-9.]*\) (.*)$/\1/p')
     [ -n "$id" ] && [ -n "$version" ] || { echo "can't read the manifest of $source: $first"; exit 1; }
-    printf '%s\t%s\t%s\n' "$id" "$version" "$(dirname "$source")/README.md" >> "$ABOUT"
+    printf '%s\t%s\t%s\n' "$id" "$version" "$dir/README.md" >> "$ABOUT"
     mkdir -p "$SITE/$category"
     bundle="$SITE/$category/$id-$version.stackbarplugin"
     if [ -f "$bundle" ]; then
-        python3 - "$bundle" "$source" <<'PY'
-import hashlib, json, sys
-bundle, source = sys.argv[1], sys.argv[2]
+        current=$("$CTL" digest "$source")
+        python3 - "$bundle" "$source" "$current" <<'PY'
+import json, sys
+bundle, source, current = sys.argv[1], sys.argv[2], sys.argv[3]
 published = json.load(open(bundle))["sourceDigest"]
-current = hashlib.sha256(open(source, "rb").read()).hexdigest()
 if published != current:
     sys.exit(f"{source}: version already published with different source; raise its version")
 PY

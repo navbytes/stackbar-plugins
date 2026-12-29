@@ -102,6 +102,10 @@ how long reviews have waited.
 A widget keeps the review queue in view.
 <!-- preview: widget -->
 
+## What's new in 1.22.0
+
+Reorganized PR Cockpit into a multi-file folder plugin (`Plugin.swift`, `Models.swift`, `GitHubAPI.swift`, `Checks.swift`, `Surfaces.swift`, `Commands.swift`, and `Previews.swift`) for Stackbar 0.90.0-beta.2 and later. No settings or behavior changes.
+
 ## What's new in 1.21.0
 
 - Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small highlights your review queue count and top pull request; large lists up to five open pull requests with CI and review status.

@@ -155,6 +155,38 @@ def loads_only_once(source, name):
     return "await" not in body or first.startswith(("guard", "if "))
 
 
+def plugin_swift_files(directory, is_folder):
+    """All Swift source files belonging to a plugin, sorted by relative path."""
+    if not is_folder:
+        return [directory / f"{directory.name}.swift"]
+    found = []
+    for path in sorted(directory.rglob("*.swift")):
+        rel = path.relative_to(directory)
+        if any(part.startswith(".") for part in rel.parts):
+            continue
+        if rel.parts[0] in {"Resources", "Tests"}:
+            continue
+        found.append(path)
+    return found
+
+
+def minimum_supports_folder(minimum):
+    """Folder bundles (format 2) require Stackbar 0.90.0-beta.2 or later."""
+    if not minimum:
+        return False
+    parts = minimum.split("-", 1)
+    nums = tuple(int(p) for p in re.findall(r"\d+", parts[0]))
+    while len(nums) < 3:
+        nums = nums + (0,)
+    if nums > (0, 90, 0):
+        return True
+    if nums < (0, 90, 0):
+        return False
+    if len(parts) == 1:
+        return True
+    return parts[1] >= "beta.2"
+
+
 def lint(ctl, base=None):
     problems = []
     rows = []
@@ -162,34 +194,58 @@ def lint(ctl, base=None):
     for category, directory in plugins():
         name = directory.name
         where = f"{category}/{name}"
-        source_file = directory / f"{name}.swift"
-        if not source_file.is_file():
-            problems.append(f"{where}: needs {name}.swift (the folder and the file share a name)")
+        single_file = directory / f"{name}.swift"
+        folder_entry = directory / "Plugin.swift"
+        is_folder = folder_entry.is_file()
+        if is_folder and single_file.is_file() and name != "Plugin":
+            problems.append(f"{where}: has both Plugin.swift and {name}.swift; use Plugin.swift for folder plugins or {name}.swift for single-file plugins")
             continue
-        others = [p.name for p in directory.iterdir() if p.name not in {f"{name}.swift", "README.md"} and not p.name.startswith(".")]
-        if others:
-            problems.append(f"{where}: only {name}.swift and README.md belong here, found {', '.join(sorted(others))}")
+        if not is_folder and not single_file.is_file():
+            problems.append(f"{where}: needs {name}.swift (single-file) or Plugin.swift (folder plugin)")
+            continue
+        if is_folder:
+            if (directory / "main.swift").is_file():
+                problems.append(f"{where}: main.swift is forbidden; use Plugin.swift with @main")
+            for child in sorted(directory.rglob("*")):
+                rel = child.relative_to(directory)
+                if any(part.startswith(".") for part in rel.parts):
+                    continue
+                if child.is_dir():
+                    continue
+                if rel.parts == ("README.md",) or rel.parts[0] in {"Resources", "Tests"} or child.suffix == ".swift":
+                    continue
+                problems.append(f"{where}: unexpected file {rel.as_posix()}; place data/assets under Resources/")
+        else:
+            others = [p.name for p in directory.iterdir() if p.name not in {f"{name}.swift", "README.md"} and not p.name.startswith(".")]
+            if others:
+                problems.append(f"{where}: only {name}.swift and README.md belong here (use Plugin.swift for multi-file folder plugins), found {', '.join(sorted(others))}")
         if not (directory / "README.md").is_file():
             problems.append(f"{where}: needs a README.md (what it does, what it needs, its settings)")
         if not re.fullmatch(r"[A-Z][A-Za-z0-9]*", name):
             problems.append(f"{where}: folder names are UpperCamelCase, like WorldClock")
-        source = source_file.read_text()
-        for module in re.findall(r"^\s*(?:@\w+\s+)*import\s+(\w+)", source, re.M):
-            if module not in ALLOWED_IMPORTS:
-                problems.append(f"{where}: imports {module}; plugins import only StackbarKit and Foundation (plus NaturalLanguage and Translation)")
-        if re.search(r"(?<![\w.])print\(", source):
-            problems.append(f"{where}: uses print(); show it in a view or log through the host instead")
-        for line in unconfirmed_critical(source):
-            problems.append(f"{where}: line {line}: a .critical action needs confirm: \"what it does\" (Stackbar asks for a second press), or confirm: .none when it needs no question")
-        for banned in ("URLSession", "Process(", "FileManager"):
-            if banned in source:
-                problems.append(f"{where}: uses {banned.rstrip('(')}; plugins are sandboxed, go through Stackbar.* host calls")
-        report = manifest_report(ctl, source_file)
+        swift_files = plugin_swift_files(directory, is_folder)
+        sources_by_rel = {f.relative_to(directory).as_posix(): f.read_text() for f in swift_files}
+        for rel_path, source in sources_by_rel.items():
+            label = f"{where}/{rel_path}" if is_folder else where
+            for module in re.findall(r"^\s*(?:@\w+\s+)*import\s+(\w+)", source, re.M):
+                if module not in ALLOWED_IMPORTS:
+                    problems.append(f"{label}: imports {module}; plugins import only StackbarKit and Foundation (plus NaturalLanguage and Translation)")
+            if re.search(r"(?<![\w.])print\(", source):
+                problems.append(f"{label}: uses print(); show it in a view or log through the host instead")
+            for line in unconfirmed_critical(source):
+                problems.append(f"{label}: line {line}: a .critical action needs confirm: \"what it does\" (Stackbar asks for a second press), or confirm: .none when it needs no question")
+            for banned in ("URLSession", "Process(", "FileManager"):
+                if banned in source:
+                    problems.append(f"{label}: uses {banned.rstrip('(')}; plugins are sandboxed, go through Stackbar.* host calls")
+        source_target = directory if is_folder else single_file
+        report = manifest_report(ctl, source_target)
         if report is None:
-            problems.append(f"{where}: can't read its manifest; run stackbarctl manifest {where}/{name}.swift")
+            problems.append(f"{where}: can't read its manifest; run stackbarctl manifest {source_target.relative_to(ROOT)}")
             continue
         manifest = report["manifest"]
         plugin_id, version, summary = manifest["id"], manifest["version"], manifest.get("summary")
+        if is_folder and not minimum_supports_folder(manifest.get("minimumStackbar")):
+            problems.append(f"{where}: folder plugins need minimumStackbar: \"0.90.0-beta.2\" or later")
         # The version format, summary and minimumStackbar every published plugin needs.
         problems += [f"{where}: {problem}" for problem in report["publishingProblems"]]
         user = community_user(category)
@@ -213,15 +269,17 @@ def lint(ctl, base=None):
         if readme.is_file() and f"## What's new in {version}\n" not in readme.read_text():
             problems.append(f"{where}: README.md needs a \"## What's new in {version}\" section; the store shows it on the Update button")
         if base:
-            old = git_show(base, f"{category}/{name}/{name}.swift")
-            if old is None or old != source:
-                for line in blocking_searches(source):
-                    print(f"warning: {where}: line {line}: this view waits for a load every time it opens; "
-                          "answer from what you hold and reload in a Task with Stackbar.redraw() (stackbarctl docs: \"A search runs in the background\")")
-            if old is not None and old != source:
-                old_version = base_version(ctl, name, old)
+            changed = git_plugin_changed(base, f"{category}/{name}")
+            if changed:
+                for rel_path, source in sources_by_rel.items():
+                    for line in blocking_searches(source):
+                        label = f"{where}/{rel_path}" if is_folder else where
+                        print(f"warning: {label}: line {line}: this view waits for a load every time it opens; "
+                              "answer from what you hold and reload in a Task with Stackbar.redraw() (stackbarctl docs: \"A search runs in the background\")")
+                old_version = base_plugin_version(ctl, base, f"{category}/{name}", name)
                 if old_version is None:
-                    print(f"warning: {where}: can't build its source at {base}, so its version bump isn't checked")
+                    if git_tree_files(base, f"{category}/{name}"):
+                        print(f"warning: {where}: can't build its source at {base}, so its version bump isn't checked")
                 elif version_tuple(version) <= version_tuple(old_version):
                     problems.append(f"{where}: source changed since {base} but version is still {version}; raise it")
         shown = f"{COMMUNITY} (by @{user})" if user else category
@@ -230,19 +288,56 @@ def lint(ctl, base=None):
     return problems, rows
 
 
-def base_version(ctl, name, source):
-    """The version an older source declared, built from a copy under the
-    plugin's own file name, which stackbarctl names the helper after."""
+def git_tree_files(ref, folder):
+    """Plugin source/resource paths under `folder` at `ref` (excluding README.md)."""
+    result = subprocess.run(["git", "ls-tree", "-r", "--name-only", ref, "--", folder], cwd=ROOT, capture_output=True, text=True)
+    if result.returncode != 0:
+        return []
+    files = []
+    for line in result.stdout.splitlines():
+        rel = pathlib.PurePosixPath(line).relative_to(folder)
+        if rel.parts == ("README.md",) or rel.parts[0] == "Tests":
+            continue
+        if rel.parts[0] == "Resources" or rel.suffix == ".swift":
+            files.append(line)
+    return files
+
+
+def git_plugin_changed(ref, folder):
+    """Whether any .swift or Resources/ file under `folder` changed since `ref`."""
+    result = subprocess.run(["git", "diff", "--name-only", ref, "--", folder], cwd=ROOT, capture_output=True, text=True)
+    if result.returncode != 0:
+        return True
+    for line in result.stdout.splitlines():
+        rel = pathlib.PurePosixPath(line).relative_to(folder)
+        if rel.parts == ("README.md",) or rel.parts[0] == "Tests":
+            continue
+        if rel.parts[0] == "Resources" or rel.suffix == ".swift":
+            return True
+    return False
+
+
+def base_plugin_version(ctl, ref, folder, name):
+    """The version the plugin at `ref` declared (single-file or folder)."""
+    paths = git_tree_files(ref, folder)
+    if not paths:
+        return None
     with tempfile.TemporaryDirectory() as directory:
-        copy = pathlib.Path(directory) / f"{name}.swift"
-        copy.write_text(source)
-        report = manifest_report(ctl, copy)
+        root_dir = pathlib.Path(directory) / name
+        root_dir.mkdir(parents=True, exist_ok=True)
+        for path in paths:
+            rel = pathlib.PurePosixPath(path).relative_to(folder)
+            blob = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=ROOT, capture_output=True)
+            if blob.returncode != 0:
+                return None
+            dest = root_dir / pathlib.Path(*rel.parts)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(blob.stdout)
+        target = root_dir if (root_dir / "Plugin.swift").is_file() else (root_dir / f"{name}.swift")
+        if not target.exists():
+            return None
+        report = manifest_report(ctl, target)
     return report and report["manifest"]["version"]
-
-
-def git_show(ref, path):
-    result = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=ROOT, capture_output=True, text=True)
-    return result.stdout if result.returncode == 0 else None
 
 
 def readme_with(rows):
