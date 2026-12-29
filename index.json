@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-29T14:44:09Z",
+  "generated" : "2026-12-29T16:20:24Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -2044,6 +2044,32 @@
       "version" : "1.2.0"
     },
     {
+      "accent" : "amber",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.emoji-1.2.1.stackbarplugin",
+      "capabilities" : [
+        "Reads everything you copy, and pastes into the app you're using"
+      ],
+      "capabilityKinds" : [
+        "clipboard"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Emoji",
+      "id" : "io.navbytes.stackbar.plugins.emoji",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Emoji",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.emoji.png",
+      "sha256" : "c6e34047360984009a854c6a0e7e37ab31872734b453aa94aa1e51d6daab62f4",
+      "summary" : "Search every emoji by name in a grid, and paste it where you were typing.",
+      "surfaces" : [
+        "panel",
+        "settings"
+      ],
+      "symbol" : "face.smiling",
+      "updated" : "2026-12-29",
+      "version" : "1.2.1"
+    },
+    {
       "accent" : "cyan",
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.file-search-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -2354,6 +2380,39 @@
       "symbol" : "arrow.triangle.branch",
       "updated" : "2026-12-29",
       "version" : "1.4.1"
+    },
+    {
+      "accent" : "green",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.git-sync-1.4.2.stackbarplugin",
+      "capabilities" : [
+        "Runs /opt/homebrew/bin/git, /usr/bin/find",
+        "Uses your SSH keys through the SSH agent, for the commands it runs",
+        "Opens any link, file or folder, in any app"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "sshAgent",
+        "openURLs"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/GitSync",
+      "id" : "io.navbytes.stackbar.plugins.git-sync",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Git Sync",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.git-sync.png",
+      "sha256" : "762924571d3bab19d2edb3c971f978d0c260c5155752d7ec8010123058772837",
+      "summary" : "Which local repositories are behind or ahead of their remote, with the safe ones updated in one click.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "arrow.triangle.branch",
+      "updated" : "2026-12-29",
+      "version" : "1.4.2"
     },
     {
       "bundle" : "Developer/io.navbytes.stackbar.plugins.github-1.0.0.stackbarplugin",
@@ -5410,6 +5469,39 @@
       "version" : "1.1.1"
     },
     {
+      "accent" : "violet",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.slack-1.1.2.stackbarplugin",
+      "capabilities" : [
+        "Connects to slack.com",
+        "Reads the secret SLACK_TOKEN",
+        "Connects to the server you enter as SLACK_API_URL, and no other",
+        "Opens slack: links"
+      ],
+      "capabilityKinds" : [
+        "network",
+        "secret",
+        "userServer",
+        "openURLs"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Slack",
+      "id" : "io.navbytes.stackbar.plugins.slack",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Slack",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.slack.png",
+      "sha256" : "748e30306871403cbd2c2ee0f561581911f77c98e43fe5f269851a57d3283fb7",
+      "summary" : "Unread Slack conversations in the menu bar; search messages, jump to channels, send messages, set your status and snooze from the palette.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "settings"
+      ],
+      "symbol" : "number.square.fill",
+      "updated" : "2026-12-29",
+      "version" : "1.1.2"
+    },
+    {
       "accent" : "graphite",
       "bundle" : "System/io.navbytes.stackbar.plugins.system-commands-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -5914,6 +6006,36 @@
       "version" : "1.12.0"
     },
     {
+      "accent" : "green",
+      "bundle" : "Monitoring/io.navbytes.stackbar.plugins.system-monitor-1.12.1.stackbarplugin",
+      "capabilities" : [
+        "Runs /bin/ps, /usr/sbin/sysctl, /usr/bin/vm_stat, /usr/sbin/netstat, /bin/df, /bin/kill",
+        "Reads your Mac's temperatures and fan speeds"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "sensors"
+      ],
+      "category" : "Monitoring",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/SystemMonitor",
+      "id" : "io.navbytes.stackbar.plugins.system-monitor",
+      "minimumStackbar" : "0.90.0",
+      "name" : "System Monitor",
+      "publisher" : "navbytes",
+      "screenshot" : "Monitoring/io.navbytes.stackbar.plugins.system-monitor.png",
+      "sha256" : "fe05ce3a2cd2a1ed9cbd41a57ea3d99a26d44b3f8f42c40d6a9aa06bf9d0f513",
+      "summary" : "CPU, memory, disk and network speed in the menu bar, the processes using the most, and alerts when one stays high.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "gauge.with.dots.needle.67percent",
+      "updated" : "2026-12-29",
+      "version" : "1.12.1"
+    },
+    {
       "accent" : "teal",
       "bundle" : "Developer/io.navbytes.stackbar.plugins.terminal-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -6298,6 +6420,34 @@
       "symbol" : "checklist",
       "updated" : "2026-12-29",
       "version" : "2.3.0"
+    },
+    {
+      "accent" : "orange",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.todo-2.3.1.stackbarplugin",
+      "capabilities" : [
+        "Reads and changes your reminders"
+      ],
+      "capabilityKinds" : [
+        "reminders"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Todo",
+      "id" : "io.navbytes.stackbar.plugins.todo",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Todo",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.todo.png",
+      "sha256" : "62aaafe1b71783e50fd5b2f450002a9bd44843cdb8616c1fecb118c836ad6010",
+      "summary" : "A calm to-do list that understands dates as you type them, kept in Apple Reminders so it's on all your devices.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "settings",
+        "widget"
+      ],
+      "symbol" : "checklist",
+      "updated" : "2026-12-29",
+      "version" : "2.3.1"
     },
     {
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.translate-1.0.0.stackbarplugin",
@@ -9064,6 +9214,37 @@
       "symbol" : "calendar",
       "updated" : "2026-12-29",
       "version" : "1.8.0"
+    },
+    {
+      "accent" : "red",
+      "bundle" : "Productivity/io.navbytes.stackbar.up-next-1.8.1.stackbarplugin",
+      "capabilities" : [
+        "Reads your calendar events",
+        "Adds events to your calendars"
+      ],
+      "capabilityKinds" : [
+        "calendar",
+        "calendarWrite"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/UpNext",
+      "id" : "io.navbytes.stackbar.up-next",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Up Next",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.up-next.png",
+      "sha256" : "92281bebb5058b39495dcb5a6be3d11412bc90c289fe8f092f32b969a43b5839",
+      "summary" : "Your next meeting in the menu bar, with a countdown and one-click join.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "calendar",
+      "updated" : "2026-12-29",
+      "version" : "1.8.1"
     }
   ],
   "revoked" : [
@@ -9072,5 +9253,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "R9HlaSykmpyoaLQWtgFz0VSNHRkf03klX8xAo26tgz2OvNdfvUwk/m/AKUnHB3tfAaBB7PVUQeAfNjHfZmLpDw=="
+  "signature" : "cWCSw+C8Rs2KoOVF46BreQKFODsv7nyswEIHRr6a++kJDcLz/d/XPVPeWgev3l+KnVMTjljtZsTmPdYmtPzWBw=="
 }

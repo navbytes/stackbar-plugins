@@ -129,6 +129,27 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [
+        {
+          "text": "\u2318\u21e7V opens your history in the palette from anywhere, and again closes it.\nType to filter, then Return pastes it into the app you were in. \u2325Return pastes it as plain text.",
+          "title": "One keystroke from anything you copied"
+        },
+        {
+          "preview": "pinned",
+          "text": "Pinned items stay at the top and are never pushed out by new copies.",
+          "title": "Pin what you paste every day"
+        },
+        {
+          "text": "Copies from password managers are skipped. Anything that looks like a token,\nkey or card number is masked, kept away from agent tools, and dropped after\n15 minutes unless you pin it.",
+          "title": "Secrets don't stick around"
+        },
+        {
+          "preview": "insights",
+          "text": "The window shows how much you copy, and from which apps.",
+          "title": "See what you copy"
+        }
+      ],
       "version": "1.16.0"
     },
     "io.navbytes.stackbar.plugins.app-switcher": {
@@ -201,6 +222,21 @@
           "text": "jumping between Spaces and a window grid. To find an app by name, type it in the palette (the Applications plugin); to snap windows, use Windows. While an app has Secure Input on, such as in a password field, macOS blocks every keyboard listener. The panel tells you which app has it on."
         }
       ],
+      "faq": [],
+      "highlights": [
+        {
+          "text": "Hold Right \u2318 and press S for Safari, X for Xcode. Press again to cycle through\napps that share a letter, or to hide the app in front.",
+          "title": "A letter for every app"
+        },
+        {
+          "text": "Right \u2318 \u2325 plus a letter pins the app in front to it. A pinned letter opens the\napp even when it isn't running.",
+          "title": "Pin the apps you use most"
+        },
+        {
+          "text": "Letters with no app pass straight through, so Right \u2318 C still copies. Hold\nRight \u2318 on its own to see the whole letter map.",
+          "title": "Stays out of your way"
+        }
+      ],
       "version": "1.4.0"
     },
     "io.navbytes.stackbar.plugins.applications": {
@@ -263,6 +299,8 @@
           "text": "/Applications (one folder deep), ~/Applications and the system's own apps, plus every pane System Settings lists."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.2.2"
     },
     "io.navbytes.stackbar.plugins.ask-ai": {
@@ -316,6 +354,8 @@
           "text": "the provider and its model."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.2.0"
     },
     "io.navbytes.stackbar.plugins.browser-tabs": {
@@ -399,6 +439,8 @@
           "text": "Safari's bookmarks, which macOS keeps behind Full Disk Access, and Arc's sidebar."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.5.0"
     },
     "io.navbytes.stackbar.plugins.calculator": {
@@ -500,6 +542,8 @@
           "text": "any city in a time zone's name (`tokyo`, `new york`), plus common ones like `sf`, `nyc`, `bangalore`, `uk` and abbreviations like `pst` and `ist`. Without a starting place, the time is yours."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.7.0"
     },
     "io.navbytes.stackbar.plugins.color-picker": {
@@ -556,6 +600,8 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.3.0"
     },
     "io.navbytes.stackbar.plugins.dictionary": {
@@ -601,6 +647,8 @@
           "text": "Stackbar 0.26.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.2.0"
     },
     "io.navbytes.stackbar.plugins.docker": {
@@ -729,10 +777,18 @@
           "text": "`containers` lists every container with its image, state, CPU and memory."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.12.0"
     },
     "io.navbytes.stackbar.plugins.emoji": {
       "changes": [
+        {
+          "notes": [
+            "Bundled the Unicode emoji table as a plugin resource (`Resources/emoji.txt`) using the folder-plugin format."
+          ],
+          "version": "1.2.1"
+        },
         {
           "notes": [
             "Pick a skin tone in Settings, and hands and people paste in it.",
@@ -787,7 +843,9 @@
           "text": "Unicode's Emoji 15.1 list and English names, with your chosen skin tone applied. Nothing leaves your Mac."
         }
       ],
-      "version": "1.2.0"
+      "faq": [],
+      "highlights": [],
+      "version": "1.2.1"
     },
     "io.navbytes.stackbar.plugins.file-search": {
       "changes": [
@@ -827,10 +885,18 @@
           "text": "Search Files, which also feeds the palette's results."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.0.2"
     },
     "io.navbytes.stackbar.plugins.git-sync": {
       "changes": [
+        {
+          "notes": [
+            "Organized source into a multi-file folder plugin (`Plugin.swift`, `Git.swift`, `Surfaces.swift`, `Commands.swift`)."
+          ],
+          "version": "1.4.2"
+        },
         {
           "notes": [
             "Fixes ahead/behind counts parsed from `git for-each-ref` when brackets are present, and fixes folder-grant matching for repositories inside symlinked paths."
@@ -911,7 +977,25 @@
           "text": "`repo_status` lists each repository's state."
         }
       ],
-      "version": "1.4.1"
+      "faq": [],
+      "highlights": [
+        {
+          "preview": "hero",
+          "text": "Every repository by what it needs: behind, not pushed, diverged or with\nchanges. Update the safe ones with one click.",
+          "title": "What's behind, at a glance"
+        },
+        {
+          "preview": "worktrees",
+          "text": "See every worktree's branch and state, spot the ones agents made, and clean\nup the merged ones.",
+          "title": "Worktrees under their repository"
+        },
+        {
+          "preview": "widget",
+          "text": "A widget with what's behind and unpushed, and an Update button.",
+          "title": "On your desktop too"
+        }
+      ],
+      "version": "1.4.2"
     },
     "io.navbytes.stackbar.plugins.homebrew": {
       "changes": [
@@ -990,6 +1074,8 @@
           "text": "Stackbar 0.26.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.8.0"
     },
     "io.navbytes.stackbar.plugins.jira": {
@@ -1091,6 +1177,8 @@
           "text": "`assigned` lists your open issues."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.8.0"
     },
     "io.navbytes.stackbar.plugins.kill-process": {
@@ -1162,6 +1250,8 @@
           "text": "other users' processes, and loginwindow, WindowServer, Dock, launchd and Stackbar itself, which would log you out or freeze the screen."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.5.0"
     },
     "io.navbytes.stackbar.plugins.linear": {
@@ -1281,6 +1371,8 @@
           "text": "`assigned` lists your open issues with their branch names."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.10.1"
     },
     "io.navbytes.stackbar.plugins.litellm": {
@@ -1374,6 +1466,8 @@
           "text": "`usage_summary`."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.8.1"
     },
     "io.navbytes.stackbar.plugins.menu-search": {
@@ -1417,6 +1511,8 @@
           "text": "the Apple menu, submenu titles and separators. Dimmed items show at the bottom and can't be chosen."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.music": {
@@ -1491,6 +1587,8 @@
           "text": "`now_playing` describes the current track."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.6.0"
     },
     "io.navbytes.stackbar.plugins.notes": {
@@ -1537,6 +1635,8 @@
           "text": "Notes (show or hide the pad, \u2303\u2325N), Create Note, Search Notes."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.0.0"
     },
     "io.navbytes.stackbar.plugins.openrouter": {
@@ -1593,6 +1693,8 @@
           "text": "`usage_summary`."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.2.0"
     },
     "io.navbytes.stackbar.plugins.pomodoro": {
@@ -1691,6 +1793,8 @@
           "text": "Stackbar 0.26.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.9.0"
     },
     "io.navbytes.stackbar.plugins.ports": {
@@ -1776,6 +1880,8 @@
           "text": "`listening` lists ports with their processes."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.7.0"
     },
     "io.navbytes.stackbar.plugins.recent-projects": {
@@ -1857,6 +1963,8 @@
           "text": "single files and remote (SSH, container) projects."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.6.0"
     },
     "io.navbytes.stackbar.plugins.script-commands": {
@@ -1949,10 +2057,18 @@
           "text": "one for each script, Script Commands (the list), and Reload Script Commands."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.6.0"
     },
     "io.navbytes.stackbar.plugins.slack": {
       "changes": [
+        {
+          "notes": [
+            "Organized source into a multi-file folder plugin (`Plugin.swift`, `API.swift`, `Surfaces.swift`)."
+          ],
+          "version": "1.1.2"
+        },
         {
           "notes": [
             "Searches wait for a pause in typing through Stackbar's own debounce; the first search when the view opens is no longer delayed."
@@ -2001,7 +2117,9 @@
           "text": "watched conversations, open links in the Slack app or the browser, notifications for new messages in watched conversations (off by default), and the server: slack.com, or another address such as `slack-gov.com` for GovSlack or a company gateway (`SLACK_API_URL`)."
         }
       ],
-      "version": "1.1.1"
+      "faq": [],
+      "highlights": [],
+      "version": "1.1.2"
     },
     "io.navbytes.stackbar.plugins.system-commands": {
       "changes": [
@@ -2047,10 +2165,18 @@
           "text": "Lock Screen, Sleep, Sleep Displays, Start Screen Saver, Toggle Dark Mode, Hide Other Apps, Eject All Disks, Empty Trash, Quit Other Apps, Log Out, Restart, Shut Down."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.system-monitor": {
       "changes": [
+        {
+          "notes": [
+            "Organized source into a multi-file folder plugin (`Plugin.swift`, `Parsing.swift`, `Surfaces.swift`)."
+          ],
+          "version": "1.12.1"
+        },
         {
           "notes": [
             "Reads total CPU usage directly from macOS kernel counters (`host_statistics`) instead of summing `ps` every 10 seconds, keeping the menu bar and charts responsive even under heavy load.",
@@ -2176,7 +2302,33 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
-      "version": "1.12.0"
+      "faq": [],
+      "highlights": [
+        {
+          "text": "The menu bar shows CPU and memory. The panel adds five minutes of CPU\nhistory, load averages, memory pressure, and memory and disk bars.",
+          "title": "CPU and memory, always in view"
+        },
+        {
+          "preview": "memory",
+          "text": "The busiest processes are one click away, sorted by CPU or by memory in use\n(resident), each with Copy PID and Quit Process.",
+          "title": "Find what's slowing you down"
+        },
+        {
+          "text": "App memory, wired and compressed, without the file cache, so the totals match\nwhat Activity Monitor shows.",
+          "title": "Counts memory like Activity Monitor"
+        },
+        {
+          "preview": "sensors",
+          "text": "CPU, GPU, SSD and battery temperatures, and fan speeds where the Mac has\nfans.",
+          "title": "Temperatures and fans"
+        },
+        {
+          "preview": "widget",
+          "text": "A widget shows your Mac's load without opening anything.",
+          "title": "On your desktop too"
+        }
+      ],
+      "version": "1.12.1"
     },
     "io.navbytes.stackbar.plugins.terminal": {
       "changes": [
@@ -2197,6 +2349,8 @@
       ],
       "description": "A drop-down interactive terminal with tabs, split panes, keyboard shortcuts, bundled color themes and coding-agent / SSH / project presets right inside Stackbar.\n\n## Requirements\n\n- Stackbar `0.92.0` or later.\n- **Terminal access** (`.terminal`): lets Stackbar run your interactive shell or preset commands in sessions you see.\n\n## Commands\n\n| Command | Alias | What it does |\n| --- | --- | --- |\n| Toggle Terminal | `term` (`\u2303\u2325T`) | Show or hide the floating terminal window |\n| New Terminal Tab | \u2014 | Open a fresh shell tab (optional directory argument) |\n| Open Folder in Terminal | \u2014 | Pick a project folder and launch a shell there |\n| Switch Terminal, Agent or Preset | \u2014 | Search open tabs, coding agents, SSH hosts and presets |\n| Terminal Theme | \u2014 | Switch the terminal color scheme |",
       "facts": [],
+      "faq": [],
+      "highlights": [],
       "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.timers": {
@@ -2256,10 +2410,18 @@
           "text": "`1:30` is a clock time; write `1h30` for an hour and a half. `noon`, `midnight` and `at 12` are clock times too."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.2.0"
     },
     "io.navbytes.stackbar.plugins.todo": {
       "changes": [
+        {
+          "notes": [
+            "Organized source into a multi-file folder plugin (`Plugin.swift`, `Surfaces.swift`, `Logic.swift`, `Models.swift`, `Phrase.swift`, `Reminders.swift`)."
+          ],
+          "version": "2.3.1"
+        },
         {
           "notes": [
             "Clear done tasks now says outright that it needs no second press (Undo brings them back).",
@@ -2392,7 +2554,9 @@
           "text": "Stackbar 0.35.0 or later."
         }
       ],
-      "version": "2.3.0"
+      "faq": [],
+      "highlights": [],
+      "version": "2.3.1"
     },
     "io.navbytes.stackbar.plugins.translate": {
       "changes": [
@@ -2473,6 +2637,8 @@
           "text": "Stackbar 0.26.0 or later."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.7.1"
     },
     "io.navbytes.stackbar.plugins.window-switcher": {
@@ -2516,6 +2682,8 @@
           "text": "front to back when nothing is typed; with more than one display, each row says which display the window is on."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.workspaces": {
@@ -2611,6 +2779,8 @@
           "text": "windows in full screen and on other Spaces, and browser tabs."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "2.4.0"
     },
     "io.navbytes.stackbar.plugins.world-clock": {
@@ -2699,6 +2869,27 @@
         {
           "label": "Agent tool",
           "text": "`times` returns the time in every city."
+        }
+      ],
+      "faq": [],
+      "highlights": [
+        {
+          "text": "Each city shows its offset from you, whether it is already tomorrow there, and\nwhether it is working hours.",
+          "title": "Every city you work with"
+        },
+        {
+          "preview": "plan",
+          "text": "Slide up to 12 hours either way and every clock moves with you, so you can see\nwhat 3pm here means for everyone. Now puts it back.",
+          "title": "Find a time that works everywhere"
+        },
+        {
+          "text": "Add `Tokyo` or `Asia/Tokyo`, and pick which city the menu bar shows.",
+          "title": "Type a city, not a time zone"
+        },
+        {
+          "preview": "widget",
+          "text": "A widget keeps your cities on the desktop.",
+          "title": "On your desktop too"
         }
       ],
       "version": "1.8.0"
@@ -2904,6 +3095,37 @@
           "text": "`review_queue`, `my_pull_requests` and `my_issues`."
         }
       ],
+      "faq": [],
+      "highlights": [
+        {
+          "preview": "checks",
+          "text": "Click a pull request to see its checks, the step that failed and the error,\nand its preview deploy. Re-run the failed jobs right there.",
+          "title": "Why it failed, without opening the browser"
+        },
+        {
+          "text": "Every pull request waiting on you, with its CI, review state and conflicts.\nOpen the next one with a single command, or snooze one until it changes.",
+          "title": "Everything waiting on your review"
+        },
+        {
+          "preview": "mine",
+          "text": "See which of yours passed their checks, got approved or need changes, and get\na notification the moment that changes.",
+          "title": "Your own pull requests at a glance"
+        },
+        {
+          "text": "Search your repositories (recently opened first), jump to their pull\nrequests, issues or Actions, copy a clone URL, or start a new issue.",
+          "title": "All of GitHub from the palette"
+        },
+        {
+          "preview": "dashboard",
+          "text": "Both lists side by side, what merged or closed in the last two days, and\nhow long reviews have waited.",
+          "title": "Everything in one window"
+        },
+        {
+          "preview": "widget",
+          "text": "A widget keeps the review queue in view.",
+          "title": "On your desktop too"
+        }
+      ],
       "version": "1.22.0"
     },
     "io.navbytes.stackbar.quicklinks": {
@@ -2983,6 +3205,8 @@
           "text": "Search Quicklinks, Create Quicklink, Browse Quicklink Library, Import Quicklinks, Export Quicklinks (a file Raycast reads too), plus one command per quicklink."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.7.0"
     },
     "io.navbytes.stackbar.snippets": {
@@ -3073,6 +3297,8 @@
           "text": "select them in System Settings > Keyboard > Text Replacements and drag them to the Desktop, then import the plist."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.7.0"
     },
     "io.navbytes.stackbar.stay-awake": {
@@ -3138,10 +3364,18 @@
           "text": "`awake_status`, `keep_awake` and `allow_sleep`."
         }
       ],
+      "faq": [],
+      "highlights": [],
       "version": "1.6.0"
     },
     "io.navbytes.stackbar.up-next": {
       "changes": [
+        {
+          "notes": [
+            "Organized source into a multi-file folder plugin (`Plugin.swift`, `Scheduling.swift`, `Surfaces.swift`, `Commands.swift`)."
+          ],
+          "version": "1.8.1"
+        },
         {
           "notes": [
             "An optional mark in the menu bar as a meeting comes up and again as it starts, for the moments meetings get missed. Turn it on in Settings \u2192 Mark in the menu bar, pick any emoji or up to ten characters of text (a red circle by default), and set when each shows. A click while it shows mutes it for that meeting. Thanks to @mckh-bullish, whose Up Next Flash (stackbar-plugins #96) this comes from."
@@ -3243,7 +3477,28 @@
           "text": "Stackbar 0.27.0 or later."
         }
       ],
-      "version": "1.8.0"
+      "faq": [],
+      "highlights": [
+        {
+          "text": "The menu bar counts down to your next meeting. One click, or \u2303\u2325J from\nanywhere, opens the call. Up Next finds the link in the location, URL or notes\nfor Zoom, Meet, Teams, Webex and a dozen more.",
+          "title": "Join from the menu bar"
+        },
+        {
+          "text": "It reminds you a few minutes before, can show a full-screen alert, and can\nopen the call for you when it starts.",
+          "title": "Never miss the start"
+        },
+        {
+          "preview": "week",
+          "text": "The window lays out today and the week's meeting load, so you can see a\ncrowded afternoon coming.",
+          "title": "See your whole week"
+        },
+        {
+          "preview": "widget",
+          "text": "A widget keeps what's next in view without opening anything.",
+          "title": "On your desktop too"
+        }
+      ],
+      "version": "1.8.1"
     }
   },
   "demos": {
@@ -4058,6 +4313,12 @@
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.0/light/panel.png"
         }
+      },
+      "1.2.1": {
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/light/panel.png"
+        }
       }
     },
     "io.navbytes.stackbar.plugins.file-search": {
@@ -4149,6 +4410,16 @@
         "panel": {
           "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/panel.png"
+        }
+      },
+      "1.4.2": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/panel.png"
         }
       }
     },
@@ -5030,6 +5301,16 @@
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.1/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.1/light/panel.png"
         }
+      },
+      "1.1.2": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/light/panel.png"
+        }
       }
     },
     "io.navbytes.stackbar.plugins.system-commands": {
@@ -5087,6 +5368,16 @@
         "panel": {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/panel.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/panel.png"
+        }
+      },
+      "1.12.1": {
+        "menuBar": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/menuBar.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/panel.png"
         }
       },
       "1.2.0": {
@@ -5333,6 +5624,16 @@
         "panel": {
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.0/light/panel.png"
+        }
+      },
+      "2.3.1": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/light/panel.png"
         }
       }
     },
@@ -6081,6 +6382,16 @@
         "panel": {
           "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/panel.png",
           "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/panel.png"
+        }
+      },
+      "1.8.1": {
+        "menuBar": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/dark/menuBar.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/dark/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/light/panel.png"
         }
       }
     }
@@ -7173,6 +7484,29 @@
           "surface": "panel",
           "title": "Every emoji, grouped"
         }
+      ],
+      "1.2.1": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Every emoji, a few letters away"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/dark/previews/skin-tone/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/light/previews/skin-tone/panel.png",
+          "name": "skin-tone",
+          "surface": "panel",
+          "title": "Your skin tone, every time"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/dark/previews/first-run/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.emoji/1.2.1/light/previews/first-run/panel.png",
+          "name": "first-run",
+          "surface": "panel",
+          "title": "Every emoji, grouped"
+        }
       ]
     },
     "io.navbytes.stackbar.plugins.file-search": {
@@ -7417,6 +7751,36 @@
         {
           "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/dark/previews/widget/widget.png",
           "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.1/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Behind and unpushed at a glance"
+        }
+      ],
+      "1.4.2": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/previews/hero/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Which repositories are behind, and one click to update them"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/previews/worktrees/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/previews/worktrees/panel.png",
+          "name": "worktrees",
+          "surface": "panel",
+          "title": "Every worktree under its repository, and the merged ones to clean up"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/previews/dashboard/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/previews/dashboard/window.png",
+          "name": "dashboard",
+          "surface": "window",
+          "title": "Repositories, worktrees and stale branches"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/dark/previews/widget/widget.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.git-sync/1.4.2/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Behind and unpushed at a glance"
@@ -8838,6 +9202,22 @@
           "surface": "panel",
           "title": "Snooze and status a click away"
         }
+      ],
+      "1.1.2": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "What's new in the conversations you watch"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/dark/previews/snoozed/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.slack/1.1.2/light/previews/snoozed/panel.png",
+          "name": "snoozed",
+          "surface": "panel",
+          "title": "Snooze and status a click away"
+        }
       ]
     },
     "io.navbytes.stackbar.plugins.system-commands": {
@@ -8953,6 +9333,36 @@
         {
           "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/dark/previews/widget/widget.png",
           "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Your Mac's load on the desktop"
+        }
+      ],
+      "1.12.1": [
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/previews/hero/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "CPU, memory and disk at a glance"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/previews/memory/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/previews/memory/panel.png",
+          "name": "memory",
+          "surface": "panel",
+          "title": "Find what is eating your memory"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/previews/sensors/panel.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/previews/sensors/panel.png",
+          "name": "sensors",
+          "surface": "panel",
+          "title": "Temperatures and fans, as the Mac reports them"
+        },
+        {
+          "dark": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/dark/previews/widget/widget.png",
+          "light": "Monitoring/shots/io.navbytes.stackbar.plugins.system-monitor/1.12.1/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Your Mac's load on the desktop"
@@ -9356,6 +9766,22 @@
         {
           "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.0/dark/previews/widget/widget.png",
           "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "Today's list on your desktop"
+        }
+      ],
+      "2.3.1": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Type it the way you'd say it; dates are understood"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.plugins.todo/2.3.1/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "Today's list on your desktop"
@@ -10813,6 +11239,29 @@
         {
           "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/dark/previews/widget/widget.png",
           "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.0/light/previews/widget/widget.png",
+          "name": "widget",
+          "surface": "widget",
+          "title": "What's next, on your desktop"
+        }
+      ],
+      "1.8.1": [
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/dark/previews/hero/panel.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/light/previews/hero/panel.png",
+          "name": "hero",
+          "surface": "panel",
+          "title": "Your next meeting, one click from joining"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/dark/previews/week/window.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/light/previews/week/window.png",
+          "name": "week",
+          "surface": "window",
+          "title": "The day and the week's meeting load"
+        },
+        {
+          "dark": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/dark/previews/widget/widget.png",
+          "light": "Productivity/shots/io.navbytes.stackbar.up-next/1.8.1/light/previews/widget/widget.png",
           "name": "widget",
           "surface": "widget",
           "title": "What's next, on your desktop"
