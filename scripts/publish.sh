@@ -156,25 +156,41 @@ touch "$SITE/.nojekyll"
 # each plugin's README (description, `- **Label:**` facts and
 # `## What's new in <version>` notes, split the way the site splits them) for
 # the app's plugin page.
-python3 - "$SITE" "$ABOUT" <<'PY'
-import json, os, re, sys
-site, about_list = sys.argv[1], sys.argv[2]
+python3 - "$SITE" "$ABOUT" "$CTL" <<'PY'
+import json, os, re, subprocess, sys
+site, about_list, ctl = sys.argv[1], sys.argv[2], sys.argv[3]
 
-def parse_readme(markdown):
+def parse_readme_fallback(markdown):
+    """Fallback when running against a stackbarctl built before `stackbarctl readme`."""
     lines = markdown.replace("\r\n", "\n").split("\n")
     if lines and lines[0].startswith("# "):
         lines.pop(0)
-    facts, rest, changes, i = [], [], [], 0
+    facts, rest, changes, highlights, faq, i = [], [], [], [], [], 0
     while i < len(lines):
-        # `## Highlights` and `## FAQ` are for the website (navbytes/stackbar
-        # site/scripts/store.mjs); keep them out of the app's description.
-        if re.match(r"^## (Highlights|FAQ|Questions)\s*$", lines[i]):
+        if re.match(r"^## Highlights\s*$", lines[i]):
             i += 1
             while i < len(lines) and not lines[i].startswith("## "):
+                title = re.match(r"^### (.+?)\s*$", lines[i])
+                if title:
+                    highlights.append({"title": title.group(1), "text": ""})
+                elif highlights:
+                    marker = re.match(r"^<!--\s*preview:\s*([a-z0-9-]+)\s*-->\s*$", lines[i])
+                    if marker:
+                        highlights[-1]["preview"] = marker.group(1)
+                    else:
+                        highlights[-1]["text"] = f"{highlights[-1]['text']}\n{lines[i]}".strip()
                 i += 1
             continue
-        # `## What's new in 1.2.0` and its bullets: the release notes the
-        # store shows on the Update button and the plugin's page.
+        if re.match(r"^## (FAQ|Questions)\s*$", lines[i]):
+            i += 1
+            while i < len(lines) and not lines[i].startswith("## "):
+                question = re.match(r"^### (.+?)\s*$", lines[i])
+                if question:
+                    faq.append({"question": question.group(1), "answer": ""})
+                elif faq:
+                    faq[-1]["answer"] = f"{faq[-1]['answer']}\n{lines[i]}".strip()
+                i += 1
+            continue
         heading = re.match(r"^## What's new in (\S+)\s*$", lines[i])
         if heading:
             notes = []
@@ -198,13 +214,19 @@ def parse_readme(markdown):
             text += " " + lines[i].strip()
         facts.append({"label": fact.group(1), "text": text})
         i += 1
-    return {"description": "\n".join(rest).strip(), "facts": facts, "changes": changes}
+    return {"description": "\n".join(rest).strip(), "facts": facts, "changes": changes, "highlights": highlights, "faq": faq}
+
+def parse_readme(readme_path, version):
+    result = subprocess.run([ctl, "readme", readme_path, "--version", version], capture_output=True, text=True)
+    if result.returncode == 0 and result.stdout.strip():
+        return json.loads(result.stdout)
+    return {"version": version, **parse_readme_fallback(open(readme_path, encoding="utf-8").read())}
 
 about = {}
 for line in open(about_list):
     plugin, version, readme = line.rstrip("\n").split("\t")
     if os.path.isfile(readme):
-        about[plugin] = {"version": version, **parse_readme(open(readme, encoding="utf-8").read())}
+        about[plugin] = parse_readme(readme, version)
 
 def apng_seconds(path):
     """How long one pass of an animated PNG lasts: the sum of its frame delays."""

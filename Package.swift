@@ -9,12 +9,10 @@
 import Foundation
 import PackageDescription
 
-/// The Stackbar every plugin here builds against: a commit on stackbar's main
-/// with commands, run, context, storage grants, heatmaps, user-chosen servers
-/// and custom styling.
-/// Switch to `exact:` once tags are pushed, and raise it in its own pull
-/// request; a plugin may still set an older `minimumStackbar`.
-let stackbarRevision = "302243b463578425dcf263c70b101f22d4120e78" // v0.92.0
+/// The Stackbar version every plugin here builds against (`v0.92.0` tag).
+/// Raise it in its own pull request; a plugin may still set an older
+/// `minimumStackbar`.
+let stackbarVersion: Version = "0.92.0"
 
 /// Category folders. The folder name is the category the store shows.
 let categories = ["System", "Developer", "Network", "Monitoring", "Productivity"]
@@ -61,7 +59,7 @@ func stackbarRepository() -> String {
 }
 
 let stackbar: Package.Dependency = ProcessInfo.processInfo.environment["STACKBAR_PATH"].map { .package(name: "stackbar", path: $0) }
-    ?? .package(url: stackbarRepository(), revision: stackbarRevision)
+    ?? .package(url: stackbarRepository(), exact: stackbarVersion)
 
 let package = Package(
     name: "stackbar-plugins",

@@ -11,8 +11,10 @@ DIR=$1
 cd "$(dirname "$0")/.."
 : "${STACKBAR_REPO_TOKEN:?STACKBAR_REPO_TOKEN is required}"
 URL=$(python3 scripts/store_config.py get stackbar)
-REVISION=${2:-$(sed -n 's/^let stackbarRevision = "\([0-9a-f]*\)".*/\1/p' Package.swift)}
-[ -n "$REVISION" ] || { echo "fetch-stackbar: no stackbarRevision in Package.swift" >&2; exit 1; }
+VERSION=$(sed -n 's/^let stackbarVersion[^=]*= "\([^"]*\)".*/\1/p' Package.swift)
+REVISION=${2:-${VERSION:+v$VERSION}}
+REVISION=${REVISION:-$(sed -n 's/^let stackbarRevision = "\([0-9a-f]*\)".*/\1/p' Package.swift)}
+[ -n "$REVISION" ] || { echo "fetch-stackbar: no stackbarVersion or stackbarRevision in Package.swift" >&2; exit 1; }
 case "$URL" in
     https://github.com/*) AUTHED="https://x-access-token:${STACKBAR_REPO_TOKEN}@${URL#https://}" ;;
     *) echo "fetch-stackbar: $URL is not on github.com" >&2; exit 1 ;;
