@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-29T13:43:31Z",
+  "generated" : "2026-12-29T14:44:09Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -5942,6 +5942,34 @@
       "version" : "1.0.0"
     },
     {
+      "accent" : "teal",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.terminal-1.1.0.stackbarplugin",
+      "capabilities" : [
+        "Opens your terminal or embeds an interactive terminal where you see it run"
+      ],
+      "capabilityKinds" : [
+        "terminal"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Terminal",
+      "id" : "io.navbytes.stackbar.plugins.terminal",
+      "minimumStackbar" : "0.92.0",
+      "name" : "Terminal",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.terminal.png",
+      "sha256" : "ca94cf4ac43c8069f2592af6c1782d1c180324af4ae2daa4ff204dfa176e9a4f",
+      "summary" : "Drop-down interactive terminal with tabs, split panes, shortcuts, themes and agent/SSH presets.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "settings"
+      ],
+      "symbol" : "terminal.fill",
+      "updated" : "2026-12-29",
+      "version" : "1.1.0"
+    },
+    {
       "accent" : "orange",
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.timers-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -9044,5 +9072,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "2hwAzjdLp2KdGPzc8JGXLu0x+bOJr/E6l1WmuziNi/mh9fdzuZXgkgzco1xJLI7MYFf2oX0vOgUK5jURK28BDA=="
+  "signature" : "R9HlaSykmpyoaLQWtgFz0VSNHRkf03klX8xAo26tgz2OvNdfvUwk/m/AKUnHB3tfAaBB7PVUQeAfNjHfZmLpDw=="
 }

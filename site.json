@@ -2182,14 +2182,22 @@
       "changes": [
         {
           "notes": [
+            "**Keyboard shortcuts:** `\u2318T` (new tab), `\u2318W` (close pane/tab), `\u23181`\u2013`\u23189` (switch tabs), `\u2318D` / `\u21e7\u2318D` (split panes), `\u2318+` / `\u2318-` / `\u23180` (font zoom), and `\u2318K` (clear).",
+            "**Split panes:** Side-by-side and top/bottom split panes inside any tab with click-to-focus tracking.",
+            "**Coding agents, folder picker & SSH config import:** Quick-launch Claude Code, Codex CLI and opencode, open or save project folders via the native folder picker, and import hosts from `~/.ssh/config` in Settings."
+          ],
+          "version": "1.1.0"
+        },
+        {
+          "notes": [
             "First release: floating multi-tab interactive terminal backed by Stackbar's embedded PTY (`ViewNode.terminal`), bundled color themes (`Resources/themes.json`), saved launch presets, font sizing, bell indicators and quick `^C` / Clear controls."
           ],
           "version": "1.0.0"
         }
       ],
-      "description": "A drop-down interactive terminal with tabs, bundled color themes and launch presets right inside Stackbar.\n\n## Requirements\n\n- Stackbar `0.91.0` or later.\n- **Terminal access** (`.terminal`): lets Stackbar run your interactive shell or preset commands in sessions you see.\n\n## Commands\n\n| Command | Alias | What it does |\n| --- | --- | --- |\n| Toggle Terminal | `term` (`\u2303\u2325T`) | Show or hide the floating terminal window |\n| New Terminal Tab | \u2014 | Open a fresh shell tab (optional directory argument) |\n| Switch Terminal or Preset | \u2014 | Search open tabs and launch presets |\n| Terminal Theme | \u2014 | Switch the terminal color scheme |",
+      "description": "A drop-down interactive terminal with tabs, split panes, keyboard shortcuts, bundled color themes and coding-agent / SSH / project presets right inside Stackbar.\n\n## Requirements\n\n- Stackbar `0.92.0` or later.\n- **Terminal access** (`.terminal`): lets Stackbar run your interactive shell or preset commands in sessions you see.\n\n## Commands\n\n| Command | Alias | What it does |\n| --- | --- | --- |\n| Toggle Terminal | `term` (`\u2303\u2325T`) | Show or hide the floating terminal window |\n| New Terminal Tab | \u2014 | Open a fresh shell tab (optional directory argument) |\n| Open Folder in Terminal | \u2014 | Pick a project folder and launch a shell there |\n| Switch Terminal, Agent or Preset | \u2014 | Search open tabs, coding agents, SSH hosts and presets |\n| Terminal Theme | \u2014 | Switch the terminal color scheme |",
       "facts": [],
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.timers": {
       "changes": [
@@ -5191,6 +5199,16 @@
         "panel": {
           "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/panel.png"
+        }
+      },
+      "1.1.0": {
+        "menuBar": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/dark/menuBar.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/light/menuBar.png"
+        },
+        "panel": {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/dark/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/light/panel.png"
         }
       }
     },
@@ -9158,6 +9176,22 @@
         {
           "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/dark/previews/panel/panel.png",
           "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.0.0/light/previews/panel/panel.png",
+          "name": "panel",
+          "surface": "panel",
+          "title": "Switch sessions and launch presets from the menu bar"
+        }
+      ],
+      "1.1.0": [
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/dark/previews/hero/window.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/light/previews/hero/window.png",
+          "name": "hero",
+          "surface": "window",
+          "title": "Drop-down interactive terminal with tabs and themes"
+        },
+        {
+          "dark": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/dark/previews/panel/panel.png",
+          "light": "Developer/shots/io.navbytes.stackbar.plugins.terminal/1.1.0/light/previews/panel/panel.png",
           "name": "panel",
           "surface": "panel",
           "title": "Switch sessions and launch presets from the menu bar"
