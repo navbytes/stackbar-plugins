@@ -2347,10 +2347,50 @@
           "version": "1.0.0"
         }
       ],
-      "description": "A drop-down interactive terminal with tabs, split panes, keyboard shortcuts, bundled color themes and coding-agent / SSH / project presets right inside Stackbar.\n\n## Requirements\n\n- Stackbar `0.92.0` or later.\n- **Terminal access** (`.terminal`): lets Stackbar run your interactive shell or preset commands in sessions you see.\n\n## Commands\n\n| Command | Alias | What it does |\n| --- | --- | --- |\n| Toggle Terminal | `term` (`\u2303\u2325T`) | Show or hide the floating terminal window |\n| New Terminal Tab | \u2014 | Open a fresh shell tab (optional directory argument) |\n| Open Folder in Terminal | \u2014 | Pick a project folder and launch a shell there |\n| Switch Terminal, Agent or Preset | \u2014 | Search open tabs, coding agents, SSH hosts and presets |\n| Terminal Theme | \u2014 | Switch the terminal color scheme |",
-      "facts": [],
+      "description": "A drop-down interactive terminal with tabs, split panes, keyboard shortcuts, bundled color themes and coding-agent, SSH and project presets right inside Stackbar. Press `\u2303\u2325T` or click the menu-bar icon to summon a floating terminal over any app and hide it again without losing your live shell sessions.",
+      "facts": [
+        {
+          "label": "Needs",
+          "text": "terminal access (`.terminal`), which lets Stackbar run your interactive shell or preset commands in sessions you see."
+        },
+        {
+          "label": "Surfaces",
+          "text": "menu bar, panel, window, settings. Hotkey `\u2303\u2325T`."
+        },
+        {
+          "label": "Shortcuts",
+          "text": "`\u2318T` new tab, `\u2318W` close pane or tab (hides the window on the last tab), `\u23181`\u2013`\u23189` switch tabs, `\u2318D` / `\u21e7\u2318D` split side-by-side or top/bottom, `\u2318+` / `\u2318-` / `\u23180` zoom font, `\u2318K` clear screen."
+        },
+        {
+          "label": "Settings",
+          "text": "bundled color themes (`System`, `Tokyo Night`, `Catppuccin Mocha`, `Dracula`, `Ros\u00e9 Pine`, `Gruvbox Dark`, `Solarized Light`), font size, default working directory, keep window on top, saved launch presets, and one-click SSH host import from `~/.ssh/config`."
+        },
+        {
+          "label": "Commands",
+          "text": "Toggle Terminal (`term`, `\u2303\u2325T`), New Terminal Tab, Open Folder in Terminal, Switch Terminal, Agent or Preset, Terminal Theme."
+        },
+        {
+          "label": "Requires",
+          "text": "Stackbar 0.92.0 or later."
+        }
+      ],
       "faq": [],
-      "highlights": [],
+      "highlights": [
+        {
+          "preview": "hero",
+          "text": "Run side-by-side or stacked shells in any tab with click-to-focus tracking and native shortcuts (`\u2318T`, `\u2318W`, `\u2318D`, `\u23181`\u2013`\u23189`, `\u2318K`), backed by a real pseudo-terminal that stays alive when hidden.",
+          "title": "Floating multi-tab terminal with split panes"
+        },
+        {
+          "preview": "panel",
+          "text": "Switch active tabs, launch Claude Code, Codex CLI or opencode in one click, open any project folder via the native folder picker, or import hosts directly from `~/.ssh/config` in Settings.",
+          "title": "Sessions, coding agents and SSH presets from the menu bar"
+        },
+        {
+          "text": "Switch live between System, Tokyo Night, Catppuccin Mocha, Dracula, Ros\u00e9 Pine, Gruvbox Dark and Solarized Light without restarting your shell.",
+          "title": "Bundled color themes"
+        }
+      ],
       "version": "1.1.0"
     },
     "io.navbytes.stackbar.plugins.timers": {
