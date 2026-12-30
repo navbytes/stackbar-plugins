@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.pr-cockpit",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "9c59df712b52ba374c70fb6e09b662ff1200cad988639ff801a98e98e783e3e5",
+  "signature" : "DOrx+mxu0vOic0OwVCGZ2Y4SNXS4zfR0SCClt7msG5r45G92Gzx+bbt0kBCC1GH95UHx6fyWEBlfjTtAt/CKBg==",
+  "size" : 8451832,
+  "sourceDigest" : "f6ce849036dfc21b31e8f8cf2ba4a59016d575f4b3451fde4b958a7d2486806b",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/PRCockpit-f6ce849036df",
+  "version" : "1.23.0"
+}

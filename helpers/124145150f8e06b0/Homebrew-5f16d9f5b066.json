@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.homebrew",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "656052c5e6a9b6a0d21625d87341d695ca02ef81cab4bc8c3cd5dd8d108bd675",
+  "signature" : "Ofw+vdavFHbKNVal2Qk3dDknWliC3Im6wfAn1s9Tkf5ZB2VxkK71GO84QBqaH0Iax3I7HWUZoGfXS67RZEG9DA==",
+  "size" : 6631496,
+  "sourceDigest" : "5f16d9f5b06691a15d1618b8c7b1864d5e71e06b1da38a188ab714180043c61f",
+  "stackbarKit" : "124145150f8e06b043b9cd363b317c5b680aeb2c2f1a830d5463971e7211172a",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-124145150f8e06b0/Homebrew-5f16d9f5b066",
+  "version" : "1.9.0"
+}

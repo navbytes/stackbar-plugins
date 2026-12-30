@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.jira",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "c99b0536a53e51515ca9e6939e7ebdb72c6ec297e427df7777c293de43486754",
+  "signature" : "SqfH/VKJKzLfpT3je2mPEf8LPmTwoIf1jZGR/6YEtZ5xAL790rn5wZj7gI5Q+wRg/LHgRCJg0E9oNMb3+1EvAQ==",
+  "size" : 6925416,
+  "sourceDigest" : "78aea5b0b85d315756190a2c256478bdfb2d91aa209eac52165138a55bbbb935",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/Jira-78aea5b0b85d",
+  "version" : "1.9.0"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.openrouter",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "93256a82338c0315b15084ecf66d04870b72e5ae479283d2c8bafa0c81efbacc",
+  "signature" : "ynU11jtuMsfrcAuHk2mjePhfnFpyuxeULD5MZ5DglyKjn3msSGZEWiiNH/80hBE9rqEODa41VNbnmKt4FOfbAA==",
+  "size" : 6862296,
+  "sourceDigest" : "44f86f5d4e3d68edeaa99bea65237790640ae1325d05117717b9c7ae5d7efb87",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/OpenRouter-44f86f5d4e3d",
+  "version" : "1.3.0"
+}

@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.stay-awake",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "f04913938e3bc4a50ab104148a600395cb6f975c43714b5377ba3a0376e0fc47",
+  "signature" : "3BmJMV/t8G9Nt+XQ+HOv4nzP54uRu2xYxI+vwS9Mde0J5wAk87SZ292nNOiIvAmDAEJsGHAAVzrDJHqNXddDAw==",
+  "size" : 6764008,
+  "sourceDigest" : "225e3cbfc95db28ad0c627203cf7c28930bc32c6f24fa7015560a2b38f987d81",
+  "stackbarKit" : "b0a3cb450f5f41784dec1b864ea6e2863ce9b6d3bcf32a295430c43d9785cbca",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-b0a3cb450f5f4178/StayAwake-225e3cbfc95d",
+  "version" : "1.7.0"
+}

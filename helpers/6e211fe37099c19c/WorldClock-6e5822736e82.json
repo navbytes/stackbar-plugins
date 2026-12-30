@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.world-clock",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "6e4cd9efd64f53f8556835f54f806583e92483422984c4e54a6a073fa3617ccd",
+  "signature" : "3une2U5a3rKS678zPfN/8NvE7w219ENQjEK1hA6H5c0D52iGc5TqwkwXpQhzIYoGiZ5uWNfHdC1ve9ZdTR+zDA==",
+  "size" : 6596328,
+  "sourceDigest" : "6e5822736e822cee9fa2ebedd60f97a92e777474797efaad0c1a205eb0b20cfd",
+  "stackbarKit" : "6e211fe37099c19ce6a1d4ad8b2896ac9206a48f6e333ba2b6b1e409e01100ed",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-6e211fe37099c19c/WorldClock-6e5822736e82",
+  "version" : "1.9.0"
+}
