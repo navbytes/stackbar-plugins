@@ -14,12 +14,12 @@ final class Jira: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.jira",
         name: "Jira",
-        version: "1.8.0",
+        version: "1.9.0",
         summary: "Your assigned Jira issues: change status, assign, comment and watch, with alerts and new issues from the palette.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .minutes(5), .wake],
         capabilities: [.network("*.atlassian.net"), .secret(name: "JIRA_API_TOKEN"), .userServer(secret: "JIRA_SERVER_URL")],
-        minimumStackbar: "0.40.1",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Jira",
         accent: .blue,
         symbol: "ticket.fill"
@@ -533,20 +533,6 @@ final class Jira: StackbarPlugin {
             Label("", symbol: "square.stack.3d.up").role(.secondary)
         } else {
             Label("\(inProgress.count)", symbol: "square.stack.3d.up.fill")
-        }
-    }
-
-    /// In progress first, then the rest assigned; a click opens the issue.
-    var widget: ViewContent {
-        if needsSetup {
-            EmptyState("Connect Jira", symbol: "link", message: "Set up your Jira account in Stackbar.", theme: theme)
-        } else {
-            PanelHeader(inProgress.isEmpty ? "\(assigned.count) assigned" : "\(inProgress.count) in progress", subtitle: "Jira", symbol: "square.stack.3d.up.fill", theme: theme)
-            if assigned.isEmpty {
-                EmptyState(problem == nil ? "Nothing assigned" : "Can't reach Jira", symbol: "checkmark.circle", theme: theme)
-            } else {
-                List(inProgress + assigned.filter { $0.category != "indeterminate" }) { issue in self.row(issue) }
-            }
         }
     }
 

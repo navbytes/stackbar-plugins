@@ -17,6 +17,10 @@ crashes, so it can't leave the Mac awake by accident.
   run them from Spotlight, Shortcuts or a `stackbar://` link.
 - **Agent tools:** `awake_status`, `keep_awake` and `allow_sleep`.
 
+## What's new in 1.7.0
+
+- Redesigned small, medium and large desktop widgets with full-bleed amber styling when awake, crisp contrast controls, quick duration presets and a weekly chart in the large layout.
+
 ## What's new in 1.6.0
 
 - Type durations and times the way you'd say them: "2 hours", "45 mins", "1 hour 30 minutes", "for 2h", "at 5pm", "noon", "until midnight". The panel's box takes "17:30" or "until 17:30" too.

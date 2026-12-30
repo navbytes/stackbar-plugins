@@ -49,6 +49,10 @@ crowded afternoon coming.
 A widget keeps what's next in view without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.9.0
+
+- Redesigned small, medium and large desktop widgets with balanced full-bleed layouts, a compact countdown ring on small, no empty top void on medium, and a later-today schedule on large.
+
 ## What's new in 1.8.1
 
 - Organized source into a multi-file folder plugin (`Plugin.swift`, `Scheduling.swift`, `Surfaces.swift`, `Commands.swift`).

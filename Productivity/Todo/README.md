@@ -68,6 +68,10 @@ too, and Siri can add to them. Big tasks break into small steps.
   lists open tasks with their dates; `add` adds one from plain words.
 - **Requires:** Stackbar 0.35.0 or later.
 
+## What's new in 2.4.0
+
+- Dedicated small, medium and large desktop widgets with interactive check-off buttons, a daily progress bar and upcoming tasks on large.
+
 ## What's new in 2.3.1
 
 - Organized source into a multi-file folder plugin (`Plugin.swift`, `Surfaces.swift`, `Logic.swift`, `Models.swift`, `Phrase.swift`, `Reminders.swift`).

@@ -35,6 +35,10 @@ red at 90%.
 
 Ported from vee-plugins' `litellm-cost`.
 
+## What's new in 1.9.0
+
+- Dedicated small, medium and large desktop widgets using compact sparklines so metrics and budgets never clip or overlap. Large adds 7-day/30-day totals and top models.
+
 ## What's new in 1.8.1
 
 - Today no longer shows $0 for the first hours after local midnight east of UTC. LiteLLM counts each day in UTC, so the plugin's days, tiles and chart labels now follow UTC days too: today runs from 00:00 to 24:00 UTC.

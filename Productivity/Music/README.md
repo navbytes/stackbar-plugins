@@ -18,6 +18,10 @@ pause; right-click for the panel with the track, Previous, Next and volume.
   Current Track, Skip Forward 15 Seconds and Skip Back 15 Seconds.
 - **Agent tool:** `now_playing` describes the current track.
 
+## What's new in 1.7.0
+
+- Balanced medium desktop widget layout with larger artwork and no empty top gap, and tighter artwork sizing on large so controls never clip on macOS desktops.
+
 ## What's new in 1.6.0
 
 - Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small focuses on album art, title and Play/Pause; large shows large artwork, album info, scrubber and full transport controls.

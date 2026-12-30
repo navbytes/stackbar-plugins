@@ -254,22 +254,6 @@ extension GitSync {
         return row.hiddenFromPalette()
     }
 
-    @ViewBuilder var widget: ViewContent {
-        VStack(spacing: Space.s) {
-            HStack(spacing: Space.s) {
-                StatTile("Behind", value: "\(behindCount)", theme: theme, emphasized: behindCount > 0)
-                StatTile("Not pushed", value: "\(aheadCount)", theme: .info)
-                StatTile("Changes", value: "\(dirtyCount)")
-            }
-            if !updatePlan.pull.isEmpty {
-                Button("Update \(updatePlan.pull.count)", symbol: "arrow.down.circle", key: "widget-update") { await self.updateAll() }
-            } else {
-                Text(folders.isEmpty ? "Choose your code folders in the panel" : "All in sync").role(.secondary).typography(.caption)
-            }
-        }
-        .frame(fillWidth: true, fillHeight: true)
-    }
-
     static let fetchChoices: [(String, Int)] = [("Every 5 minutes", 5), ("Every 15 minutes", 15), ("Every 30 minutes", 30), ("Every hour", 60), ("Only when I ask", 0)]
 
     @ViewBuilder var settings: ViewContent {

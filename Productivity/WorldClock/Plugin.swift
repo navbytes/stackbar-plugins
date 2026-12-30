@@ -12,11 +12,11 @@ final class WorldClock: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.world-clock",
         name: "World Clock",
-        version: "1.8.0",
+        version: "1.9.0",
         summary: "The time in the cities you work with, with offsets and working hours.",
         surfaces: [.menuBar, .panel, .settings, .widget],
         triggers: [.launch, .every(.seconds(30)), .wake],
-        minimumStackbar: "0.42.0",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/WorldClock",
         accent: .violet,
         symbol: "globe"
@@ -248,74 +248,6 @@ final class WorldClock: StackbarPlugin {
         let from = start < 0 ? start + 24 : start
         let to = from + Self.workLength(start: workStart, end: workEnd)
         return to <= 24 ? [from / 24...to / 24] : [from / 24...1, 0...(to - 24) / 24]
-    }
-
-    var widget: ViewContent {
-        Grid(columns: 2, spacing: Space.s) {
-            ForEach(Array(validZones.prefix(4))) { zone in
-                let sky = Sky(hour: hour(in: zone, at: realNow))
-                VStack(spacing: Space.xxs) {
-                    HStack(spacing: Space.xs) {
-                        Image(systemName: sky.symbol).font(size: 11).symbolRendering(.multicolor)
-                        Text(city(zone.identifier)).typography(.caption).opacity(0.85)
-                    }
-                    // Kept current by Stackbar, so the desktop widget doesn't go stale between refreshes.
-                    Clock(use24Hour ? "HH:mm" : "h:mm a", timeZone: zone).typography(Typography(size: 22, weight: .bold, design: .rounded, monospacedDigit: true))
-                }
-                .foreground(.onMedia)
-                .padding(horizontal: Space.m - 2, vertical: Space.s)
-                .frame(fillWidth: true, alignment: .leading)
-                .background(sky.paint, in: .roundedRectangle(cornerRadius: Radius.large))
-            }
-        }
-    }
-
-    func widget(_ size: WidgetSize) -> ViewContent {
-        switch size {
-        case .small:
-            let zone = (menuBarZone == Self.here ? validZones.first : shownZone) ?? .current
-            let sky = Sky(hour: hour(in: zone, at: realNow))
-            let working = isWorking(zone)
-            VStack(spacing: Space.xs) {
-                HStack(spacing: Space.xs) {
-                    Image(systemName: sky.symbol).font(size: 16, weight: .semibold).symbolRendering(.multicolor)
-                    Text(city(zone.identifier)).typography(.headline)
-                }
-                Spacer(minLength: 0)
-                Clock(use24Hour ? "HH:mm" : "h:mm a", timeZone: zone).typography(Typography(size: 32, weight: .bold, design: .rounded, monospacedDigit: true))
-                Text(subtitle(for: zone, at: realNow) + (working ? " · working" : "")).typography(.caption).opacity(0.85)
-            }
-            .foreground(.onMedia)
-            .padding(Space.m)
-            .frame(fillWidth: true, fillHeight: true, alignment: .leading)
-            .background(sky.paint, in: .roundedRectangle(cornerRadius: Radius.large))
-        case .medium:
-            widget
-        case .large:
-            VStack(spacing: Space.xs) {
-                ForEach(Array(validZones.prefix(5))) { zone in
-                    let sky = Sky(hour: hour(in: zone, at: realNow))
-                    let working = isWorking(zone)
-                    VStack(spacing: Space.xs) {
-                        HStack(spacing: Space.s) {
-                            Image(systemName: sky.symbol).font(size: 15, weight: .semibold).symbolRendering(.multicolor)
-                            VStack(spacing: 0) {
-                                Text(city(zone.identifier)).typography(.headline)
-                                Text(subtitle(for: zone, at: realNow) + (working ? " · working" : "")).typography(.caption).opacity(0.8)
-                            }
-                            Spacer()
-                            Clock(use24Hour ? "HH:mm" : "h:mm a", timeZone: zone).typography(Typography(size: 22, weight: .bold, design: .rounded, monospacedDigit: true))
-                        }
-                        hoursBar(workingHoursOnYourDay(zone), now: hour(in: .current, at: realNow) / 24, width: 292)
-                    }
-                    .foreground(.onMedia)
-                    .padding(horizontal: Space.m - 2, vertical: Space.s)
-                    .frame(fillWidth: true, alignment: .leading)
-                    .background(sky.paint, in: .roundedRectangle(cornerRadius: Radius.large))
-                }
-            }
-            .frame(fillWidth: true, fillHeight: true)
-        }
     }
 
     /// What the menu bar reads right now, for Settings.
@@ -574,7 +506,7 @@ final class WorldClock: StackbarPlugin {
         return working && (2...6).contains(weekday)
     }
 
-    private func subtitle(for zone: TimeZone, at date: Date? = nil) -> String {
+    func subtitle(for zone: TimeZone, at date: Date? = nil) -> String {
         let now = date ?? self.now
         let difference = zone.secondsFromGMT(for: now) - TimeZone.current.secondsFromGMT(for: now)
         let hours = Double(difference) / 3600
@@ -585,7 +517,7 @@ final class WorldClock: StackbarPlugin {
     }
 
     /// The calendar day in a zone as a number (20261107), so days compare in order.
-    private func day(in zone: TimeZone, at now: Date) -> Int {
+    func day(in zone: TimeZone, at now: Date) -> Int {
         var calendar = Calendar(identifier: .gregorian)
         calendar.timeZone = zone
         let parts = calendar.dateComponents([.year, .month, .day], from: now)

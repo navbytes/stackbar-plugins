@@ -16,12 +16,12 @@ final class OpenRouter: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.openrouter",
         name: "OpenRouter",
-        version: "1.2.0",
+        version: "1.3.0",
         summary: "Spend, credits, limits and model mix for your OpenRouter account, with charts.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .minutes(2), .wake],
         capabilities: [.network("openrouter.ai"), .secret(name: "OPENROUTER_API_KEY"), .secret(name: "OPENROUTER_MANAGEMENT_KEY")],
-        minimumStackbar: "0.40.1",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/OpenRouter",
         accent: .indigo,
         symbol: "point.3.connected.trianglepath.dotted"
@@ -480,33 +480,6 @@ final class OpenRouter: StackbarPlugin {
             ForEach(["Today", "This week", "This month"]) { name in
                 StatTile(name, value: "–", theme: .neutral)
             }
-        }
-    }
-
-    var widget: ViewContent {
-        if !connected || (key == nil && credits == nil) {
-            VStack(alignment: .center, spacing: Space.xs) {
-                IconTile("point.3.connected.trianglepath.dotted", theme: theme)
-                Text("Not connected").role(.secondary).typography(.caption)
-            }
-            .frame(fillWidth: true, fillHeight: true)
-        } else {
-            VStack(spacing: Space.s) {
-                HStack(spacing: Space.m) {
-                    Metric(Self.money(todaySpend), caption: key.map { "today · \(Self.money($0.month)) this month" } ?? "today", type: .metric)
-                    Spacer()
-                    if !days.isEmpty {
-                        Chart(values: series(14, measure: .spend), kind: .area).foreground(theme.solidPaint).frame(width: 120, height: 48)
-                    }
-                }
-                if let credits, credits.total > 0 {
-                    Meter("Credits", reading: "\(Self.money(credits.remaining)) left", value: min(max(credits.used / credits.total, 0), 1), theme: lowOnCredits ? .critical : theme)
-                } else if let limit = key?.limit {
-                    Meter(Self.limitTitle(limit), reading: "\(Int((limit.spend / limit.max * 100).rounded()))%", value: min(limit.spend / limit.max, 1),
-                          theme: limit.spend / limit.max >= 0.9 ? .critical : theme)
-                }
-            }
-            .frame(fillWidth: true, fillHeight: true)
         }
     }
 

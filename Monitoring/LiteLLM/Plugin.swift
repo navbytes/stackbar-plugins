@@ -14,12 +14,12 @@ final class LiteLLM: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.litellm",
         name: "LiteLLM",
-        version: "1.8.1",
+        version: "1.9.0",
         summary: "Tokens, spend, budget and model mix from your LiteLLM proxy, with charts.",
         surfaces: [.menuBar, .panel, .window, .widget, .settings],
         triggers: [.launch, .minutes(2), .wake],
         capabilities: [.userServer(secret: "LITELLM_PROXY_URL"), .secret(name: "LITELLM_API_KEY")],
-        minimumStackbar: "0.40.1",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/LiteLLM",
         accent: .pink,
         symbol: "sparkles"
@@ -492,29 +492,6 @@ final class LiteLLM: StackbarPlugin {
         case .halfYear:
             let weeks = weekly(measure: measure)
             Chart(values: weeks.values, kind: .area, labels: weeks.labels, unit: unit)
-        }
-    }
-
-    var widget: ViewContent {
-        if proxy == nil || days.isEmpty {
-            VStack(alignment: .center, spacing: Space.xs) {
-                IconTile("server.rack", theme: theme)
-                Text("Not connected").role(.secondary).typography(.caption)
-            }
-            .frame(fillWidth: true, fillHeight: true)
-        } else {
-            VStack(spacing: Space.s) {
-                HStack(spacing: Space.m) {
-                    Metric(Self.money(total(0...0).spend), caption: "today · \(Self.compact(total(0...0).tokens)) tokens", type: .metric)
-                    Spacer()
-                    Chart(values: series(days: 14, measure: .tokens), kind: .area).foreground(theme.solidPaint).frame(width: 120, height: 48)
-                }
-                if let budget, let max = budget.max {
-                    let used = budget.spend / max
-                    Meter("Budget", reading: "\(Int((used * 100).rounded()))%", value: min(used, 1), theme: used >= 0.9 ? .critical : used >= 0.75 ? .warning : theme)
-                }
-            }
-            .frame(fillWidth: true, fillHeight: true)
         }
     }
 

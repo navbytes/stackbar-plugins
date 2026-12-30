@@ -76,32 +76,6 @@ extension Todo {
         }
     }
 
-    @ViewBuilder var widget: ViewContent {
-        VStack(alignment: .start, spacing: Space.xs) {
-            HStack(spacing: Space.xs) {
-                Text("TODAY").typography(.overline).foreground(theme.textPaint)
-                Spacer()
-                if todayTotal > 0 {
-                    Text("\(doneToday.count)/\(todayTotal)").role(.secondary).typography(.captionNumber)
-                }
-            }
-            if dueToday.isEmpty {
-                Label(open.isEmpty ? "A clear list" : "Nothing due today", symbol: "leaf").role(.secondary)
-            } else {
-                ForEach(dueToday.prefix(4)) { task in
-                    HStack(spacing: Space.xs) {
-                        Image(systemName: "circle").font(size: 11).foreground(.role(.secondary))
-                        Text(Self.clip(task.nextStep.map { "\(task.title): \($0.title)" } ?? task.title, 34)).typography(.body)
-                        Spacer()
-                        if task.hasTime, let due = task.due { Text(Self.time(due)).role(.secondary).typography(.captionNumber) }
-                    }
-                }
-                if dueToday.count > 4 { Text("and \(dueToday.count - 4) more").role(.secondary).typography(.caption) }
-            }
-        }
-        .frame(fillWidth: true, fillHeight: true, alignment: .topLeading)
-    }
-
     @ViewBuilder var settings: ViewContent {
         Section("Where tasks live") {
             Picker("Keep tasks in", options: Storage.allCases.map(\.rawValue), selection: storage) { choice in
