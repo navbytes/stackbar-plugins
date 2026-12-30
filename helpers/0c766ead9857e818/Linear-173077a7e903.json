@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.linear",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "807caea3bb39d80148946e252a11bb594ea34bc807de5414d990072138d8207e",
+  "signature" : "SyG+j5e53c7pPOZpTqNMxLoj+2+Bd5XGpQ44hX+TnWc/KinY3jMRLIONBciymmb89/ELq4FfYE1wpzuFYfYdAQ==",
+  "size" : 7305224,
+  "sourceDigest" : "173077a7e9035c62e09b52af3b2f8558f2aaf2ece11ba450901534e5fd62315d",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/Linear-173077a7e903",
+  "version" : "1.10.1"
+}

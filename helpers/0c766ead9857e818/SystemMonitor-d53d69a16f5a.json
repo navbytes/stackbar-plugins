@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.system-monitor",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "359cbd8b83526c67f545b67314797c023964db857062cb3562e8f18481c48716",
+  "signature" : "mWjveuYzLHJFuT5rUcd7NiRlFWLB1cwo1GGWf3WMxdoZua/SD1EYXghqI22Qzwzard7rA82TMhiOVLopT5SpBA==",
+  "size" : 6672304,
+  "sourceDigest" : "d53d69a16f5a95d215e879193682bda91aa9196c8cab748cf5603fd70a6e9715",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/SystemMonitor-d53d69a16f5a",
+  "version" : "1.12.1"
+}

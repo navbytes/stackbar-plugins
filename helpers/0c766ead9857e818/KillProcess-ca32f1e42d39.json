@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.kill-process",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "287bb652e337183367b441c293d3f37b698e8f71c7b37f4f001622f981fec4ab",
+  "signature" : "bjZCqzykJUBpvHvzP4LDee+QAtidxj6IdU5AO5Y0Dh/AQSztGIhCIwuSnIRpqiFfJWmLaCjIsaLhz/rGbbPODw==",
+  "size" : 6528720,
+  "sourceDigest" : "ca32f1e42d393f828f9f4f5e92df0045f935a65ee22da60ddb964f0a568568b0",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/KillProcess-ca32f1e42d39",
+  "version" : "1.5.0"
+}

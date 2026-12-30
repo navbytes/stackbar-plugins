@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.notes",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "e87eb69a54b4ada3241b31d366bd914f638298cf319908f893f6309261f4f38c",
+  "signature" : "bwRbjQlgl487jHQiJavGw/CUJhsLJj+gGTHZxgx7C3/xOwWLqCV4KJJqPn8vSovnYTEeOJiLtwfiG0RFNTYICw==",
+  "size" : 6551800,
+  "sourceDigest" : "828cbc04e7a9ceeaf7af0d607779fa25c971ecbfee9f0b245a7ba8c67ae717ff",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/Notes-828cbc04e7a9",
+  "version" : "1.0.0"
+}

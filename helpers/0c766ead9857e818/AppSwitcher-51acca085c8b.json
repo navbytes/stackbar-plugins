@@ -1,0 +1,13 @@
+{
+  "arch" : "arm64",
+  "id" : "io.navbytes.stackbar.plugins.app-switcher",
+  "protocol" : 33,
+  "publicKey" : "4dpLtXEpFXdi+6cviY/KdYuUulJPbEmCxxIK0EEN2/w=",
+  "sha256" : "96e6a4597b15e21bd112cf77fc98b799980248a4d72ca88df34f1ca4c1c1f900",
+  "signature" : "7Aww745mr3UxjJeEBRNo0DC+z3PWpWB6lQSTepY93pIYn8x92VHd0pb6/YVbaAYygBafhuFEyPHXvqNAmONPAA==",
+  "size" : 6529136,
+  "sourceDigest" : "51acca085c8be7633c72f44f5dc8055d97b197ba5194fb5a7057b593ed48d709",
+  "stackbarKit" : "0c766ead9857e81866f036f7ea511532ee276faf04fc0e4b2a33ad361fa894bb",
+  "url" : "https://github.com/navbytes/stackbar-plugins/releases/download/helpers-0c766ead9857e818/AppSwitcher-51acca085c8b",
+  "version" : "1.4.0"
+}
