@@ -1,6 +1,6 @@
 {
   "format" : 2,
-  "generated" : "2026-12-30T15:05:20Z",
+  "generated" : "2026-12-30T16:53:42Z",
   "homepage" : "https://github.com/navbytes/stackbar-plugins",
   "name" : "Stackbar Plugins by navbytes",
   "plugins" : [
@@ -1943,6 +1943,37 @@
       "version" : "1.12.0"
     },
     {
+      "accent" : "cyan",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.docker-1.13.0.stackbarplugin",
+      "capabilities" : [
+        "Runs docker (not installed)",
+        "Opens your terminal or embeds an interactive terminal where you see it run"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "terminal"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Docker",
+      "id" : "io.navbytes.stackbar.plugins.docker",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Docker",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.docker.png",
+      "sha256" : "123fa0f6843581ae87253e9d2989dd466e1046a3254be91e65463bbfb185b811",
+      "summary" : "Your containers with live CPU and memory, Compose projects, and start, stop, restart and logs a click away.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "shippingbox.fill",
+      "updated" : "2026-12-30",
+      "version" : "1.13.0"
+    },
+    {
       "accent" : "amber",
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.emoji-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -2415,6 +2446,39 @@
       "version" : "1.4.2"
     },
     {
+      "accent" : "green",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.git-sync-1.5.0.stackbarplugin",
+      "capabilities" : [
+        "Runs /opt/homebrew/bin/git, /usr/bin/find",
+        "Uses your SSH keys through the SSH agent, for the commands it runs",
+        "Opens any link, file or folder, in any app"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "sshAgent",
+        "openURLs"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/GitSync",
+      "id" : "io.navbytes.stackbar.plugins.git-sync",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Git Sync",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.git-sync.png",
+      "sha256" : "9d0b7730b770f30379280ebd8e1a42e09fcfc9621048c4843dff9c63062ef183",
+      "summary" : "Which local repositories are behind or ahead of their remote, with the safe ones updated in one click.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "arrow.triangle.branch",
+      "updated" : "2026-12-30",
+      "version" : "1.5.0"
+    },
+    {
       "bundle" : "Developer/io.navbytes.stackbar.plugins.github-1.0.0.stackbarplugin",
       "capabilities" : [
         "Connects to api.github.com",
@@ -2658,6 +2722,34 @@
       "symbol" : "mug.fill",
       "updated" : "2026-12-30",
       "version" : "1.8.0"
+    },
+    {
+      "accent" : "amber",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.homebrew-1.9.0.stackbarplugin",
+      "capabilities" : [
+        "Runs /opt/homebrew/bin/brew"
+      ],
+      "capabilityKinds" : [
+        "run"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Homebrew",
+      "id" : "io.navbytes.stackbar.plugins.homebrew",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Homebrew",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.homebrew.png",
+      "sha256" : "50693d1d12690d475ccce7c62e8c2d544df7f6954ae57e5587916e95fa973ef7",
+      "summary" : "Outdated formulae and casks, with upgrades a click away.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "mug.fill",
+      "updated" : "2026-12-30",
+      "version" : "1.9.0"
     },
     {
       "bundle" : "Developer/io.navbytes.stackbar.plugins.jira-1.0.0.stackbarplugin",
@@ -2992,6 +3084,38 @@
       "symbol" : "ticket.fill",
       "updated" : "2026-12-30",
       "version" : "1.8.0"
+    },
+    {
+      "accent" : "blue",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.jira-1.9.0.stackbarplugin",
+      "capabilities" : [
+        "Connects to *.atlassian.net",
+        "Reads the secret JIRA_API_TOKEN",
+        "Connects to the server you enter as JIRA_SERVER_URL, and no other"
+      ],
+      "capabilityKinds" : [
+        "network",
+        "secret",
+        "userServer"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Jira",
+      "id" : "io.navbytes.stackbar.plugins.jira",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Jira",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.jira.png",
+      "sha256" : "887ef0a12c053e5c01f5a8b36e64559da109bebfdaee76ce3aaae514576844f7",
+      "summary" : "Your assigned Jira issues: change status, assign, comment and watch, with alerts and new issues from the palette.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "ticket.fill",
+      "updated" : "2026-12-30",
+      "version" : "1.9.0"
     },
     {
       "accent" : "red",
@@ -3560,6 +3684,36 @@
       "version" : "1.10.1"
     },
     {
+      "accent" : "indigo",
+      "bundle" : "Developer/io.navbytes.stackbar.plugins.linear-1.11.0.stackbarplugin",
+      "capabilities" : [
+        "Connects to api.linear.app",
+        "Reads the secret LINEAR_API_KEY"
+      ],
+      "capabilityKinds" : [
+        "network",
+        "secret"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Linear",
+      "id" : "io.navbytes.stackbar.plugins.linear",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Linear",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.plugins.linear.png",
+      "sha256" : "80804ce8d2b1975e2f49afaa011f68fb5b44f1a62c44ffad131a93926514f0d5",
+      "summary" : "Your assigned Linear issues and inbox: change status and priority, start work, comment, and new issues from the palette.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "circle.lefthalf.filled",
+      "updated" : "2026-12-30",
+      "version" : "1.11.0"
+    },
+    {
       "bundle" : "Monitoring/io.navbytes.stackbar.plugins.litellm-1.0.0.stackbarplugin",
       "capabilities" : [
         "Connects to the server you enter as LITELLM_PROXY_URL, and no other",
@@ -3928,6 +4082,37 @@
       "version" : "1.8.1"
     },
     {
+      "accent" : "pink",
+      "bundle" : "Monitoring/io.navbytes.stackbar.plugins.litellm-1.9.0.stackbarplugin",
+      "capabilities" : [
+        "Connects to the server you enter as LITELLM_PROXY_URL, and no other",
+        "Reads the secret LITELLM_API_KEY"
+      ],
+      "capabilityKinds" : [
+        "userServer",
+        "secret"
+      ],
+      "category" : "Monitoring",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/LiteLLM",
+      "id" : "io.navbytes.stackbar.plugins.litellm",
+      "minimumStackbar" : "0.90.0",
+      "name" : "LiteLLM",
+      "publisher" : "navbytes",
+      "screenshot" : "Monitoring/io.navbytes.stackbar.plugins.litellm.png",
+      "sha256" : "337874448ebc1755b0536a49d3557071cb4fae9b2de9b23f97ea594f7bc57e85",
+      "summary" : "Tokens, spend, budget and model mix from your LiteLLM proxy, with charts.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "sparkles",
+      "updated" : "2026-12-30",
+      "version" : "1.9.0"
+    },
+    {
       "accent" : "teal",
       "bundle" : "System/io.navbytes.stackbar.plugins.menu-search-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -4237,6 +4422,36 @@
       "version" : "1.6.0"
     },
     {
+      "accent" : "pink",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.music-1.7.0.stackbarplugin",
+      "capabilities" : [
+        "Runs /usr/bin/osascript (can run any program)",
+        "Connects to itunes.apple.com, *.mzstatic.com, i.scdn.co"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "network"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Music",
+      "id" : "io.navbytes.stackbar.plugins.music",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Music",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.music.png",
+      "sha256" : "f99ec6f7ebf67e871fa9a4527fcc3a9334f59aa2f122f70a2fe7251bb68d3102",
+      "summary" : "What's playing in Music or Spotify, with play, pause, skip and volume.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "music.note",
+      "updated" : "2026-12-30",
+      "version" : "1.7.0"
+    },
+    {
       "accent" : "amber",
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.notes-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -4390,6 +4605,38 @@
       "symbol" : "point.3.connected.trianglepath.dotted",
       "updated" : "2026-12-30",
       "version" : "1.2.0"
+    },
+    {
+      "accent" : "indigo",
+      "bundle" : "Monitoring/io.navbytes.stackbar.plugins.openrouter-1.3.0.stackbarplugin",
+      "capabilities" : [
+        "Connects to openrouter.ai",
+        "Reads the secret OPENROUTER_API_KEY",
+        "Reads the secret OPENROUTER_MANAGEMENT_KEY"
+      ],
+      "capabilityKinds" : [
+        "network",
+        "secret",
+        "secret"
+      ],
+      "category" : "Monitoring",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/OpenRouter",
+      "id" : "io.navbytes.stackbar.plugins.openrouter",
+      "minimumStackbar" : "0.90.0",
+      "name" : "OpenRouter",
+      "publisher" : "navbytes",
+      "screenshot" : "Monitoring/io.navbytes.stackbar.plugins.openrouter.png",
+      "sha256" : "ef600f5a4c3f110879a249e14214fc600e3a2be7d82ebf9d2df66733d9082496",
+      "summary" : "Spend, credits, limits and model mix for your OpenRouter account, with charts.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "point.3.connected.trianglepath.dotted",
+      "updated" : "2026-12-30",
+      "version" : "1.3.0"
     },
     {
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.pomodoro-1.0.0.stackbarplugin",
@@ -4666,6 +4913,34 @@
       "symbol" : "timer",
       "updated" : "2026-12-30",
       "version" : "1.9.0"
+    },
+    {
+      "accent" : "red",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.pomodoro-1.10.0.stackbarplugin",
+      "capabilities" : [
+
+      ],
+      "capabilityKinds" : [
+
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Pomodoro",
+      "id" : "io.navbytes.stackbar.plugins.pomodoro",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Pomodoro",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.pomodoro.png",
+      "sha256" : "1245a43aa86da1e7e68075eee59f0f384f6cafbf97feacf478e05b40303e890c",
+      "summary" : "A focus timer with presets, a progress ring, tags, long breaks and a week of focus in a chart.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "settings",
+        "widget"
+      ],
+      "symbol" : "timer",
+      "updated" : "2026-12-30",
+      "version" : "1.10.0"
     },
     {
       "bundle" : "Developer/io.navbytes.stackbar.plugins.ports-1.0.0.stackbarplugin",
@@ -6036,6 +6311,36 @@
       "version" : "1.12.1"
     },
     {
+      "accent" : "green",
+      "bundle" : "Monitoring/io.navbytes.stackbar.plugins.system-monitor-1.13.0.stackbarplugin",
+      "capabilities" : [
+        "Runs /bin/ps, /usr/sbin/sysctl, /usr/bin/vm_stat, /usr/sbin/netstat, /bin/df, /bin/kill",
+        "Reads your Mac's temperatures and fan speeds"
+      ],
+      "capabilityKinds" : [
+        "run",
+        "sensors"
+      ],
+      "category" : "Monitoring",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Monitoring/SystemMonitor",
+      "id" : "io.navbytes.stackbar.plugins.system-monitor",
+      "minimumStackbar" : "0.90.0",
+      "name" : "System Monitor",
+      "publisher" : "navbytes",
+      "screenshot" : "Monitoring/io.navbytes.stackbar.plugins.system-monitor.png",
+      "sha256" : "176c3d8d515705c2583ac44c67500670dee77aa00976c822caba487ef8535983",
+      "summary" : "CPU, memory, disk and network speed in the menu bar, the processes using the most, and alerts when one stays high.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "gauge.with.dots.needle.67percent",
+      "updated" : "2026-12-30",
+      "version" : "1.13.0"
+    },
+    {
       "accent" : "teal",
       "bundle" : "Developer/io.navbytes.stackbar.plugins.terminal-1.0.0.stackbarplugin",
       "capabilities" : [
@@ -6448,6 +6753,34 @@
       "symbol" : "checklist",
       "updated" : "2026-12-30",
       "version" : "2.3.1"
+    },
+    {
+      "accent" : "orange",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.todo-2.4.0.stackbarplugin",
+      "capabilities" : [
+        "Reads and changes your reminders"
+      ],
+      "capabilityKinds" : [
+        "reminders"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Todo",
+      "id" : "io.navbytes.stackbar.plugins.todo",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Todo",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.todo.png",
+      "sha256" : "c33d06cdc491b7430b6c3dc8c2912dd6b53eaaa8500dd78ff76682e68de27116",
+      "summary" : "A calm to-do list that understands dates as you type them, kept in Apple Reminders so it's on all your devices.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "settings",
+        "widget"
+      ],
+      "symbol" : "checklist",
+      "updated" : "2026-12-30",
+      "version" : "2.4.0"
     },
     {
       "bundle" : "Productivity/io.navbytes.stackbar.plugins.translate-1.0.0.stackbarplugin",
@@ -7320,6 +7653,34 @@
       "version" : "1.8.0"
     },
     {
+      "accent" : "violet",
+      "bundle" : "Productivity/io.navbytes.stackbar.plugins.world-clock-1.9.0.stackbarplugin",
+      "capabilities" : [
+
+      ],
+      "capabilityKinds" : [
+
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/WorldClock",
+      "id" : "io.navbytes.stackbar.plugins.world-clock",
+      "minimumStackbar" : "0.90.0",
+      "name" : "World Clock",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.plugins.world-clock.png",
+      "sha256" : "5fcdffa47f6aa9037b1f98e79e4e719680c3fbbe134b725a923a18dc0c84c7ae",
+      "summary" : "The time in the cities you work with, with offsets and working hours.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "settings",
+        "widget"
+      ],
+      "symbol" : "globe",
+      "updated" : "2026-12-30",
+      "version" : "1.9.0"
+    },
+    {
       "bundle" : "Developer/io.navbytes.stackbar.pr-cockpit-1.1.1.stackbarplugin",
       "capabilities" : [
         "Connects to api.github.com",
@@ -8172,6 +8533,41 @@
       "version" : "1.22.0"
     },
     {
+      "accent" : "violet",
+      "bundle" : "Developer/io.navbytes.stackbar.pr-cockpit-1.23.0.stackbarplugin",
+      "capabilities" : [
+        "Connects to api.github.com",
+        "Reads the secret GITHUB_TOKEN",
+        "Runs /opt/homebrew/bin/gh",
+        "Connects to the server you enter as GITHUB_ENTERPRISE_URL, and no other"
+      ],
+      "capabilityKinds" : [
+        "network",
+        "secret",
+        "run",
+        "userServer"
+      ],
+      "category" : "Developer",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/PRCockpit",
+      "id" : "io.navbytes.stackbar.pr-cockpit",
+      "minimumStackbar" : "0.90.0-beta.2",
+      "name" : "PR Cockpit",
+      "publisher" : "navbytes",
+      "screenshot" : "Developer/io.navbytes.stackbar.pr-cockpit.png",
+      "sha256" : "b85107b6b29209c788ec6f53c8a084d04b6d3c6af498270be38e8e6c0886645c",
+      "summary" : "Your pull requests, reviews and issues with CI and review state, and your repositories a keystroke away.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "arrow.triangle.pull",
+      "updated" : "2026-12-30",
+      "version" : "1.23.0"
+    },
+    {
       "bundle" : "Productivity/io.navbytes.stackbar.quicklinks-1.0.1.stackbarplugin",
       "capabilities" : [
         "Opens any link, file or folder, in any app",
@@ -8922,6 +9318,34 @@
       "version" : "1.6.0"
     },
     {
+      "accent" : "amber",
+      "bundle" : "System/io.navbytes.stackbar.stay-awake-1.7.0.stackbarplugin",
+      "capabilities" : [
+        "Keeps the Mac awake, and reads battery and running apps"
+      ],
+      "capabilityKinds" : [
+        "power"
+      ],
+      "category" : "System",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/System/StayAwake",
+      "id" : "io.navbytes.stackbar.stay-awake",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Stay Awake",
+      "publisher" : "navbytes",
+      "screenshot" : "System/io.navbytes.stackbar.stay-awake.png",
+      "sha256" : "0961b70d2798871dc370d4078bb4b71ce0e7b227b42253ebf3994bd5ed704a2e",
+      "summary" : "Keeps your Mac awake for a while, until a time, while an app runs or on a schedule.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "cup.and.saucer.fill",
+      "updated" : "2026-12-30",
+      "version" : "1.7.0"
+    },
+    {
       "bundle" : "Productivity/io.navbytes.stackbar.up-next-1.0.1.stackbarplugin",
       "capabilities" : [
         "Reads your calendar events"
@@ -9245,6 +9669,37 @@
       "symbol" : "calendar",
       "updated" : "2026-12-30",
       "version" : "1.8.1"
+    },
+    {
+      "accent" : "red",
+      "bundle" : "Productivity/io.navbytes.stackbar.up-next-1.9.0.stackbarplugin",
+      "capabilities" : [
+        "Reads your calendar events",
+        "Adds events to your calendars"
+      ],
+      "capabilityKinds" : [
+        "calendar",
+        "calendarWrite"
+      ],
+      "category" : "Productivity",
+      "homepage" : "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/UpNext",
+      "id" : "io.navbytes.stackbar.up-next",
+      "minimumStackbar" : "0.90.0",
+      "name" : "Up Next",
+      "publisher" : "navbytes",
+      "screenshot" : "Productivity/io.navbytes.stackbar.up-next.png",
+      "sha256" : "0d3e6e4bf3cfad9ec602a245584b552cfefb1d6b9932ea860018569fc570b1b9",
+      "summary" : "Your next meeting in the menu bar, with a countdown and one-click join.",
+      "surfaces" : [
+        "menuBar",
+        "panel",
+        "window",
+        "widget",
+        "settings"
+      ],
+      "symbol" : "calendar",
+      "updated" : "2026-12-30",
+      "version" : "1.9.0"
     }
   ],
   "revoked" : [
@@ -9253,5 +9708,5 @@
       "reason" : "GitHub is now part of PR Cockpit, which has the same features and more. Install PR Cockpit from the store."
     }
   ],
-  "signature" : "z5616CISWYGuN7pMzH3o+VU75PoePxlDzM64rRBOv7vH6mELF7un2ncdgy2W/xDgs3PjvGDT16Tv0l8rSDf/DQ=="
+  "signature" : "SEyzFTYoWRbplJTOJWTlyxGxj/T7EQaRH3UGjY74waVeBzhILK9bwsvP4Gn7Z2gdrgODcanpib49LlyMB/RKCA=="
 }
