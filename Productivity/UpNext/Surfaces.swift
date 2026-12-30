@@ -456,35 +456,4 @@ extension UpNext {
         }
     }
 
-    @ViewBuilder var widget: ViewContent {
-        let now = Date()
-        if let event = focus(now: now) {
-            Backdrop(paint: stage(for: event), theme: theme, height: 131) {
-                HStack(alignment: .end, spacing: Space.m) {
-                    VStack(spacing: Space.xxs) {
-                        Text("\(event.start <= now ? "NOW" : "NEXT") · \(Self.time(event.start))").typography(.overline)
-                        Text(Self.clipped(event.title, 32)).typography(.title)
-                        if let next = upcoming(now: now).first(where: { $0.id != event.id }) {
-                            Text("Then \(Self.time(next.start))  \(Self.clipped(next.title, 24))").typography(.caption).opacity(0.8)
-                        }
-                        if let link = Self.meetingLink(for: event) {
-                            ActionButton("Join on \(link.service)", symbol: "video.fill", theme: theme, prominent: true, key: "join-widget") { self.join(event) }
-                        }
-                    }
-                    .frame(fillWidth: true, alignment: .leading)
-                    clock(event, now: now)
-                }
-            }
-        } else {
-            HStack(spacing: Space.m) {
-                IconTile("sun.max.fill", theme: .amber, size: 36)
-                VStack(spacing: Space.xxs) {
-                    Text("Nothing else today").typography(.headline)
-                    Text("Enjoy the focus time").role(.secondary).typography(.caption)
-                }
-                .frame(fillWidth: true, alignment: .leading)
-            }
-        }
-    }
-
 }

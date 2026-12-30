@@ -25,6 +25,10 @@ first.
   and the default project for new issues.
 - **Agent tool:** `assigned` lists your open issues.
 
+## What's new in 1.9.0
+
+- Dedicated small, medium and large desktop widgets so headers and issues never clip on small or medium sizes. Large adds status summary tiles.
+
 ## What's new in 1.8.0
 
 - While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later).

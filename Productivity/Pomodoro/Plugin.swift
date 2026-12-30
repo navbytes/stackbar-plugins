@@ -12,11 +12,11 @@ final class Pomodoro: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.pomodoro",
         name: "Pomodoro",
-        version: "1.9.0",
+        version: "1.10.0",
         summary: "A focus timer with presets, a progress ring, tags, long breaks and a week of focus in a chart.",
         surfaces: [.menuBar, .panel, .settings, .widget],
         triggers: [.launch, .every(.seconds(1)), .wake],
-        minimumStackbar: "0.42.0",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Productivity/Pomodoro",
         accent: .red,
         symbol: "timer"
@@ -217,7 +217,7 @@ final class Pomodoro: StackbarPlugin {
 
     /// Where you are in the run up to a long break: filled dots for the
     /// sessions done, an empty one for each still to go.
-    @ViewBuilder private var cycleDots: ViewContent {
+    @ViewBuilder var cycleDots: ViewContent {
         if sessionsBeforeLongBreak > 0 {
             HStack(alignment: .center, spacing: Space.xs) {
                 ForEach(Array(0..<sessionsBeforeLongBreak)) { index in
@@ -226,68 +226,6 @@ final class Pomodoro: StackbarPlugin {
                 Text(longBreakDue ? "Long break next" : "\(sessionsBeforeLongBreak - cycle) to a long break").role(.secondary).typography(.caption)
             }
             .accessibilityLabel(longBreakDue ? "Long break next" : "\(cycle) of \(sessionsBeforeLongBreak) sessions before a long break")
-        }
-    }
-
-    var widget: ViewContent {
-        HStack(spacing: Space.l) {
-            dial(size: 104, lineWidth: 8, timeSize: 22, showTag: false)
-            VStack(spacing: Space.xxs) {
-                Text(mode.rawValue.uppercased()).typography(.overline).foreground(theme.textPaint)
-                Text(currentTag).typography(.title)
-                Text("\(today.sessions) sessions · \(minutesText(today.minutes)) today").role(.secondary).typography(.caption)
-                // Stackbar 0.21.0 sends widget presses to the plugin.
-                let running = session?.started != nil
-                Button(running ? "Pause" : session == nil ? "Start" : "Resume", symbol: running ? "pause.fill" : "play.fill", key: "widget-toggle") { self.toggle() }
-            }
-            .frame(fillWidth: true, alignment: .leading)
-        }
-        .frame(fillWidth: true, fillHeight: true)
-    }
-
-    func widget(_ size: WidgetSize) -> ViewContent {
-        let running = session?.started != nil
-        let buttonTitle = running ? "Pause" : session == nil ? "Start" : "Resume"
-        let buttonSymbol = running ? "pause.fill" : "play.fill"
-        switch size {
-        case .small:
-            VStack(alignment: .center, spacing: Space.xs) {
-                dial(size: 82, lineWidth: 7, timeSize: 18, showTag: false)
-                Text(currentTag).role(.secondary).typography(.caption)
-                Button(buttonTitle, symbol: buttonSymbol, key: "widget-small-toggle") { self.toggle() }
-            }
-            .frame(fillWidth: true, fillHeight: true)
-        case .medium:
-            widget
-        case .large:
-            VStack(spacing: Space.m) {
-                HStack(spacing: Space.l) {
-                    dial(size: 104, lineWidth: 8, timeSize: 22, showTag: false)
-                    VStack(spacing: Space.xxs) {
-                        Text(mode.rawValue.uppercased()).typography(.overline).foreground(theme.textPaint)
-                        Text(currentTag).typography(.title)
-                        cycleDots
-                        Button(buttonTitle, symbol: buttonSymbol, key: "widget-large-toggle") { self.toggle() }
-                    }
-                    .frame(fillWidth: true, alignment: .leading)
-                }
-                HStack(spacing: Space.s) {
-                    StatTile("Sessions", value: dailyGoal > 0 ? "\(today.sessions)/\(dailyGoal)" : "\(today.sessions)", symbol: "checkmark.circle.fill", theme: theme)
-                    StatTile("Focused", value: minutesText(today.minutes), symbol: "clock.fill", theme: theme)
-                }
-                let week = self.week
-                if week.contains(where: { $0.minutes > 0 }) {
-                    VStack(spacing: Space.xs) {
-                        HStack {
-                            Text("This week").role(.secondary).typography(.caption)
-                            Spacer()
-                            Text(minutesText(week.reduce(0) { $0 + $1.minutes })).role(.secondary).typography(.captionNumber)
-                        }
-                        Chart("Focused minutes", values: week.map { Double($0.minutes) }, kind: .bar, labels: week.map(\.label), unit: "m", goal: dailyGoal > 0 ? Double(dailyGoal * focusMinutes) : nil, highlight: week.count - 1)
-                    }
-                }
-            }
-            .frame(fillWidth: true, fillHeight: true)
         }
     }
 
@@ -376,7 +314,7 @@ final class Pomodoro: StackbarPlugin {
 
     /// The ring with the countdown in the middle and, under it, the tag,
     /// which changes on a click.
-    @ViewBuilder private func dial(size: Double, lineWidth: Double, timeSize: Double, showTag: Bool = true) -> ViewContent {
+    @ViewBuilder func dial(size: Double, lineWidth: Double, timeSize: Double, showTag: Bool = true) -> ViewContent {
         ZStack {
             // A neutral track, so the ring still shows before it fills.
             Circle().stroke(.hex("#00000017", dark: "#FFFFFF1F"), lineWidth: lineWidth)
@@ -430,7 +368,7 @@ final class Pomodoro: StackbarPlugin {
     /// The next break is the long one.
     private var longBreakDue: Bool { sessionsBeforeLongBreak > 0 && cycle >= sessionsBeforeLongBreak }
     private var restMinutes: Int { longBreakDue ? longBreakMinutes : breakMinutes }
-    private var currentTag: String { session?.tag ?? tag }
+    var currentTag: String { session?.tag ?? tag }
     private var presetMinutes: [Int] { mode == .focus ? [25, 50, 90] : longBreakDue ? [15, 20, 30] : [5, 10, 15] }
 
     private var dayKey: String { key(for: now) }
@@ -440,7 +378,7 @@ final class Pomodoro: StackbarPlugin {
         return String(format: "%04d-%02d-%02d", parts.year ?? 0, parts.month ?? 0, parts.day ?? 0)
     }
 
-    private var today: Day { days[dayKey] ?? Day() }
+    var today: Day { days[dayKey] ?? Day() }
 
     private func left(_ session: Session) -> TimeInterval {
         session.end.map { max(0, $0.timeIntervalSince(now)) } ?? session.remaining
@@ -559,7 +497,7 @@ final class Pomodoro: StackbarPlugin {
         return .message(statusLine)
     }
 
-    private func toggle() {
+    func toggle() {
         now = Date()
         if var session {
             if session.started != nil {
@@ -647,7 +585,7 @@ final class Pomodoro: StackbarPlugin {
         return String(format: "%d:%02d", total / 60, total % 60)
     }
 
-    private func minutesText(_ minutes: Int) -> String {
+    func minutesText(_ minutes: Int) -> String {
         minutes < 60 ? "\(minutes)m" : "\(minutes / 60)h \(minutes % 60)m"
     }
 }

@@ -39,6 +39,10 @@ Add `Tokyo` or `Asia/Tokyo`, and pick which city the menu bar shows.
 A widget keeps your cities on the desktop.
 <!-- preview: widget -->
 
+## What's new in 1.9.0
+
+- Full-bleed concentric desktop widgets across small, medium and large sizes with no outer bezel or double padding, plus relative offsets and working-hours dots on medium tiles and full-width working-hours bars on large.
+
 ## What's new in 1.8.0
 
 - Dedicated small and large desktop widget layouts (Stackbar 0.42.0 and later): small shows your featured city on a full-bleed sky background; large lists up to five cities with live clocks and working-hours bars.

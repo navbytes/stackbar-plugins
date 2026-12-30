@@ -15,12 +15,12 @@ final class Docker: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.docker",
         name: "Docker",
-        version: "1.12.0",
+        version: "1.13.0",
         summary: "Your containers with live CPU and memory, Compose projects, and start, stop, restart and logs a click away.",
         surfaces: [.menuBar, .panel, .window, .widget, .settings],
         triggers: [.launch, .every(.seconds(15)), .wake],
         capabilities: [.run(commands: ["docker"]), .terminal],
-        minimumStackbar: "0.35.0",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Docker",
         accent: .cyan,
         symbol: "shippingbox.fill"
@@ -547,33 +547,6 @@ final class Docker: StackbarPlugin {
         watched = id
         followLogsUntil = Date().addingTimeInterval(Self.followLogsFor)
         await loadLogs(id)
-    }
-
-    var widget: ViewContent {
-        if problem != nil, containers.isEmpty {
-            VStack(alignment: .center, spacing: Space.xs) {
-                IconTile("shippingbox", theme: .neutral, size: 32)
-                Text("Docker isn't running").role(.secondary).typography(.caption)
-            }
-            .frame(fillWidth: true, fillHeight: true)
-        } else {
-            VStack(spacing: Space.s) {
-                HStack(spacing: Space.s) {
-                    StatTile("Running", value: "\(running.count)", symbol: "play.fill", theme: theme, emphasized: !running.isEmpty)
-                    StatTile("Stopped", value: "\(containers.count - running.count)", symbol: "stop.fill")
-                    let unhealthy = containers.filter(\.isUnhealthy).count
-                    StatTile("Unhealthy", value: "\(unhealthy)", symbol: "cross.case.fill", theme: unhealthy > 0 ? .critical : .neutral, emphasized: unhealthy > 0)
-                }
-                ForEach(running.prefix(2)) { container in
-                    HStack(spacing: Space.xs + 2) {
-                        StatusDot(container.isUnhealthy ? .critical : .success, size: 6)
-                        Text(container.name).typography(.caption)
-                        Spacer()
-                        Text(container.status).role(.secondary).typography(.caption)
-                    }
-                }
-            }
-        }
     }
 
     func row(_ container: Container) -> Row {

@@ -15,12 +15,12 @@ final class Linear: StackbarPlugin {
     static let manifest = Manifest(
         id: "io.navbytes.stackbar.plugins.linear",
         name: "Linear",
-        version: "1.10.1",
+        version: "1.11.0",
         summary: "Your assigned Linear issues and inbox: change status and priority, start work, comment, and new issues from the palette.",
         surfaces: [.menuBar, .panel, .widget, .settings],
         triggers: [.launch, .minutes(5), .wake],
         capabilities: [.network("api.linear.app"), .secret(name: "LINEAR_API_KEY")],
-        minimumStackbar: "0.40.1",
+        minimumStackbar: "0.90.0",
         homepage: "https://github.com/navbytes/stackbar-plugins/tree/main/Developer/Linear",
         accent: .indigo,
         symbol: "circle.lefthalf.filled"
@@ -569,20 +569,6 @@ final class Linear: StackbarPlugin {
     var urgent: Int { assigned.filter { $0.priority == 1 }.count }
     /// No API key yet: a setup prompt, not a failure.
     var needsKey: Bool { (problem?.contains("LINEAR_API_KEY") ?? false) && !(problem?.contains("401") ?? false) }
-
-    /// In progress first, then the rest assigned; a click opens the issue.
-    var widget: ViewContent {
-        if needsKey {
-            EmptyState("Connect Linear", symbol: "key.fill", message: "Add your Linear API key in Stackbar.", theme: theme)
-        } else {
-            PanelHeader(inProgress.isEmpty ? "\(assigned.count) assigned" : "\(inProgress.count) in progress", subtitle: "Linear", symbol: "checklist", theme: theme)
-            if assigned.isEmpty {
-                EmptyState(problem == nil ? "Nothing assigned" : "Can't reach Linear", symbol: "checkmark.circle", theme: theme)
-            } else {
-                List(inProgress + assigned.filter { $0.state.type != "started" }) { issue in self.row(issue) }
-            }
-        }
-    }
 
     var menuBar: ViewContent {
         let count = menuBarCount == "All assigned" ? assigned.count : inProgress.count

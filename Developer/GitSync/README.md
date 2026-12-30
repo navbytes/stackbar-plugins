@@ -65,6 +65,10 @@ up the merged ones.
 A widget with what's behind and unpushed, and an Update button.
 <!-- preview: widget -->
 
+## What's new in 1.5.0
+
+- Dedicated small, medium and large desktop widgets with themed Update buttons and a needs-attention repository list on large.
+
 ## What's new in 1.4.2
 
 - Organized source into a multi-file folder plugin (`Plugin.swift`, `Git.swift`, `Surfaces.swift`, `Commands.swift`).

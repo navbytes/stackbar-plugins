@@ -35,6 +35,10 @@ and each project with Start all, Restart and Stop.
 - **Agent tool:** `containers` lists every container with its image, state,
   CPU and memory.
 
+## What's new in 1.13.0
+
+- Dedicated small, medium and large desktop widgets with compact status text and a container list with live CPU/memory on large.
+
 ## What's new in 1.12.0
 
 - While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later).

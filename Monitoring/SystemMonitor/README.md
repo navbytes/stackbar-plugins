@@ -55,6 +55,11 @@ fans.
 A widget shows your Mac's load without opening anything.
 <!-- preview: widget -->
 
+## What's new in 1.13.0
+
+- Compacted the large desktop widget with top alignment and tighter ring legends so CPU, memory, disk, sparkline, pressure, network and top processes never clip at the top or bottom edges.
+- Added color-coded indicators to small and medium desktop widgets.
+
 ## What's new in 1.12.1
 
 - Organized source into a multi-file folder plugin (`Plugin.swift`, `Parsing.swift`, `Surfaces.swift`).

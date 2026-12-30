@@ -32,6 +32,10 @@ at 90% or when credits run low.
   (5 dollars to start).
 - **Agent tool:** `usage_summary`.
 
+## What's new in 1.3.0
+
+- Dedicated small, medium and large desktop widgets using compact sparklines so metrics and credit meters never clip or overlap. Large adds week/month totals and top models.
+
 ## What's new in 1.2.0
 
 - While it checks for fresh data behind the list it shows, the palette's loading bar stays on, so you can tell the list may still change (Stackbar 0.41.0 and later).

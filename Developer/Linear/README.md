@@ -23,6 +23,10 @@ groups everything assigned to you by state, ordered by priority.
   default team for new issues.
 - **Agent tool:** `assigned` lists your open issues with their branch names.
 
+## What's new in 1.11.0
+
+- Dedicated small, medium and large desktop widgets so headers and issues never clip on small or medium sizes. Large adds status and urgent summary tiles.
+
 ## What's new in 1.10.1
 
 - Searches wait for a pause in typing through Stackbar's own debounce; the first search when the view opens is no longer delayed.
