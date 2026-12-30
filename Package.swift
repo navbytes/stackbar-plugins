@@ -9,10 +9,10 @@
 import Foundation
 import PackageDescription
 
-/// The Stackbar version every plugin here builds against (`v0.92.2` tag).
+/// The Stackbar version every plugin here builds against (`v0.92.3` tag).
 /// Raise it in its own pull request; a plugin may still set an older
 /// `minimumStackbar`.
-let stackbarVersion: Version = "0.92.2"
+let stackbarVersion: Version = "0.92.3"
 
 /// Category folders. The folder name is the category the store shows.
 let categories = ["System", "Developer", "Network", "Monitoring", "Productivity"]
